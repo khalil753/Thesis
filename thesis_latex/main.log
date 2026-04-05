@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.4.4)  4 APR 2026 19:15
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.4.4)  5 APR 2026 15:21
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1136,11 +1136,7 @@ File: mt-euf.cfg 2006/07/03 v1.1 microtype config. file: AMS Euler Fraktur (RS)
  [10
 
 
-]
-
-Package hyperref Warning: Suppressing empty link on input line 357.
-
-(paper1.tex [1
+] (paper1.tex [1
 
 
 ]
@@ -1245,7 +1241,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 [11]
 
 pdfTeX warning: pdflatex (file ./paper1/2_A_Complex_for_an_Instanton/Figures/branes_figure_cropped.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<paper1/2_A_Complex_for_an_Instanton/Figures/branes_figure_cropped.pdf, id=873, 425.07805pt x 382.85031pt>
+<paper1/2_A_Complex_for_an_Instanton/Figures/branes_figure_cropped.pdf, id=871, 425.07805pt x 382.85031pt>
 File: paper1/2_A_Complex_for_an_Instanton/Figures/branes_figure_cropped.pdf Graphic file (type pdf)
 <use paper1/2_A_Complex_for_an_Instanton/Figures/branes_figure_cropped.pdf>
 Package pdftex.def Info: paper1/2_A_Complex_for_an_Instanton/Figures/branes_figure_cropped.pdf  used on input line 91.
@@ -1489,7 +1485,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [37]
-<paper2/Figures/Dualities.png, id=1227, 799.35pt x 1032.366pt>
+<paper2/Figures/Dualities.png, id=1226, 799.35pt x 1032.366pt>
 File: paper2/Figures/Dualities.png Graphic file (type png)
 <use paper2/Figures/Dualities.png>
 Package pdftex.def Info: paper2/Figures/Dualities.png  used on input line 107.
@@ -1712,7 +1708,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [62]
-<paper2/Figures/Open_modifications.png, id=1514, 457.71pt x 104.463pt>
+<paper2/Figures/Open_modifications.png, id=1513, 457.71pt x 104.463pt>
 File: paper2/Figures/Open_modifications.png Graphic file (type png)
 <use paper2/Figures/Open_modifications.png>
 Package pdftex.def Info: paper2/Figures/Open_modifications.png  used on input line 690.
@@ -2354,7 +2350,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [118]
-<paper2/Figures/Bracket_QL_plus.png, id=2070, 1112.082pt x 323.463pt>
+<paper2/Figures/Bracket_QL_plus.png, id=2069, 1112.082pt x 323.463pt>
 File: paper2/Figures/Bracket_QL_plus.png Graphic file (type png)
 <use paper2/Figures/Bracket_QL_plus.png>
 Package pdftex.def Info: paper2/Figures/Bracket_QL_plus.png  used on input line 2314.
@@ -2363,7 +2359,7 @@ Package pdftex.def Info: paper2/Figures/Bracket_QL_plus.png  used on input line 
 
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
-<paper2/Figures/Planar_L.png, id=2072, 723.357pt x 502.386pt>
+<paper2/Figures/Planar_L.png, id=2071, 723.357pt x 502.386pt>
 File: paper2/Figures/Planar_L.png Graphic file (type png)
 <use paper2/Figures/Planar_L.png>
 Package pdftex.def Info: paper2/Figures/Planar_L.png  used on input line 2351.
@@ -2383,7 +2379,7 @@ Overfull \hbox (5.08041pt too wide) in paragraph at lines 2361--2363
 \T1/cmr/m/n/12 We de-note the re-sult-ing com-plex as the ``pla-nar Hochschild co-ho-mol-ogy com-plex'' $[][]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 V; Q\OT1/cmr/m/n/12 )$
  []
 
-<paper2/Figures/Tree_modules_bracket.png, id=2083, 868.116pt x 322.806pt>
+<paper2/Figures/Tree_modules_bracket.png, id=2082, 868.116pt x 322.806pt>
 File: paper2/Figures/Tree_modules_bracket.png Graphic file (type png)
 <use paper2/Figures/Tree_modules_bracket.png>
 Package pdftex.def Info: paper2/Figures/Tree_modules_bracket.png  used on input line 2398.
@@ -2399,7 +2395,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-<paper2/Figures/Planar_modules_L.png, id=2096, 420.699pt x 235.644pt>
+<paper2/Figures/Planar_modules_L.png, id=2095, 420.699pt x 235.644pt>
 File: paper2/Figures/Planar_modules_L.png Graphic file (type png)
 <use paper2/Figures/Planar_modules_L.png>
 Package pdftex.def Info: paper2/Figures/Planar_modules_L.png  used on input line 2431.
@@ -2801,9 +2797,9 @@ Here is how much of TeX's memory you used:
  1141 hyphenation exceptions out of 8191
  98i,19n,108p,1357b,1009s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\alopezraven\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcti1200.pk> <C:\Users\alopezraven\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1200.pk> <C:\Users\alopezraven\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecti1000.pk> <C:\Users\alopezraven\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0600.pk> <C:\Users\alopezraven\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\alopezraven\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1095.pk> <C:\Users\alopezraven\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\alopezraven\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0700.pk> <C:\Users\alopezraven\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0800.pk> <C:\Users\alopezraven\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecti1200.pk> <C:\Users\alopezraven\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\alopezraven\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx2488.pk> <C:\Users\alopezraven\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1200.pk> <C:\Users\alopezraven\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1440.pk> <C:\Users\alopezraven\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\alopezraven\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx8.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cmextra/cmex8.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr17.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr5.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/doublestroke/dsrom12.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/euler/eufm10.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/euler/eufm7.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/euler/eusm10.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/latxfont/line10.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msam10.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb><C:/Users/alopezraven/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm7.pfb>
-Output written on main.pdf (173 pages, 2347023 bytes).
+Output written on main.pdf (173 pages, 2345664 bytes).
 PDF statistics:
- 3559 PDF objects out of 3580 (max. 8388607)
+ 3557 PDF objects out of 3580 (max. 8388607)
  1030 named destinations out of 1200 (max. 500000)
  17896 words of extra memory for PDF output out of 20736 (max. 10000000)
 
