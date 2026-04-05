@@ -1,0 +1,394 @@
+In \cite{giant_gravitons_kasia}, the authors were able to match correlation functions of determinant operators to dual D1 branes. However, we believe that their construction has room for improvement in two aspects: First, the compatibility of their construction with the $SL_L(2)$ and $SL_R(2)$ symmetries of the problem could be made more manifest. Second, their construction for the dual D1 brane is not in terms of the natural object corresponding to branes in the B-model: Derived coherent sheaves. In this section we provide a construction that improves upon both these aspects.
+
+Additionally, one may enrich the chiral algebra with degrees of freedom in the fundamental representation of the gauge group (see section \ref{sec:with_fundamentals_come_baryons}). Holographically, this corresponds to adding space-filling D5 branes in $SL_2(\bC)$. If both determinants \emph{and} fundamentals are present, one could wonder whether the D1-D5 brane system could admit novel deformations akin to those that lead to instantons in Dp-D(p-4)-brane systems \cite{Witten:1994tz_instantons_D_brane_systems}\cite{Douglas:1996uz_gauge_fields_and_d_branes}\cite{Douglas:1995bn_branes_with_branes}. In Section \ref{sec:the_instanton_complex} we propose one such family of deformations involving correlation functions of operators that are both determinant and baryonic in nature. To these correlation functions we assign an ADHM like complex, which we propose as our candidate dual D-brane system. 
+
+Before showcasing the main constructions of this paper, we do a brief review of determinant operators and their correlation functions in the context of Twisted Holography.
+
+% It is standard holographic lore that introducing fundamental degrees of freedom in your boundary theory corresponds to the presence of D-branes in the bulk. In CITE TWISTED HOLOGRAPHY, they studied 
+
+% Holographically, the presence of flavours is expected to correspond to the presence of space-filling branes in the bulk. The brane created by standard determinant operators could simply be superimposed to these without any effect. 
+ 
+% The combined set of branes, though, admits novel deformations akin to the ones which can deform a 
+% D0-D4 system to a collection of instantons on the D4 brane world-volume. We expect these to map to 
+% modifications of determinant operators involving the $I$ and $J$ fields. Our objective in this section is to 
+% establish a dictionary \al{is it?} for such modifications and match the dual correlation functions in the planar approximation. 
+
+\subsection{Review of Determinants and Saddles}\label{sec:review_of_determinants_and_saddles}
+The basic determinant operators we make use of in this work take the form
+
+\begin{equation}\label{eq:det_definition}
+\det\left(m + Z(z;u) \right) \qquad\text{with} \qquad Z(z;u)=X(z) + u Y(z)
+\end{equation}
+
+Insertions of these correspond in the large N limit to the presence of probe D1-branes. This correspondence may be argued heuristically from a 't Hooft expansion perspective by writing the determinant as an integral:
+\begin{align}\label{eq:fermionized_determinant}
+	\int d \bar \psi d \psi e^{\bar \psi \left(m + Z \right)\psi}
+\end{align}
+with auxiliary fermionic degrees of freedom $\psi$ and $\psibar$ which, being in the fundamental and anti-fundamental representation of the gauge group, provide worldsheet boundaries in a large $N$ ribbon graph expansion.
+
+This correspondence was made precise in \cite{giant_gravitons_kasia}, where they were able to map a correlation function of determinant operators to a vector bundle supported on a 2d surface in $SL_2(\bC)$ i.e. the corresponding dual brane. 
+% In Section \ref{sec:a_brane_as_a_complex} we refine this proposal by mapping the correlation function to a vector bundle (more precisely a sheaf) defined cohomologically in terms of a complex of coherent sheaves \al{again, be wary of using this word}, a natural candidate for a brane in the B-model. Before doing so let's review the construction from \cite{giant_gravitons_kasia}.
+The first step in their proposal uses techniques developed by \cite{Komatsu_2020} that allow to recast expectation values of determinant operators as integrals over auxiliary matrix degrees of freedom which are then amenable to a saddle point analysis. We strongly recommend \cite{Komatsu_2020}'s section 3 as a pedagogical introduction to the determinant operator calculations used in \cite{giant_gravitons_kasia} and in this work. Moreover, in Appendix \ref{app:detailed_SO_Sp_calculation} we provide a very detailed account of how these calculations proceed for the chiral algebras with $SO$ and $Sp$ gauge group.
+
+To summarize briefly, the approach in \cite{Komatsu_2020} first expresses the determinants as fermionic integrals as in \eqref{eq:fermionized_determinant}, and subsequently integrates out the $X$ and $Y$ fields
+\begin{align}
+\left\langle\prod_\alpha :\det \left(m_\alpha + Z(z_\alpha;u_\alpha) \right): \right\rangle &= \left\langle \int d \bar \psi d \psi \,\prod_\alpha :e^{\bar \psi^\alpha \left(m_\alpha + Z(z_\alpha;u_\alpha) \right)\psi_\alpha }:\right\rangle\,\\
+&= \int d \bar \psi d \psi e^{- \sum_{\alpha<\beta} \frac{1}{N}\frac{u_\alpha-u_\beta}{z_\alpha - z_\beta}\bar \psi^\beta\psi_\alpha \, \bar \psi^\alpha\psi_\beta}
+\end{align}
+
+Afterwards, they ``factorize" the quartic $\psi$ interaction as one mediated by a cubic interaction through an auxiliary field $\rho^\alpha_\beta$, through what is called  a Hubbard-Stratonovich transformation:
+\begin{align}
+\biggl\langle\prod_\alpha :&\det \left(m_\alpha + Z(z_\alpha;u_\alpha) \right): \biggr\rangle = \\
+&\frac{1}{Z_\rho}\int d \bar \psi d \psi d \rho\,  e^{ \sum_{\alpha<\beta} N\frac{z_\alpha - z_\beta}{u_\alpha-u_\beta} \rho^\alpha_\beta \rho^\beta_\alpha + \sum_{\alpha\neq \beta} \rho^\alpha_\beta \bar \psi^\beta\psi_\alpha}
+\end{align}
+% \left[\prod_{\alpha < \beta} \frac{1}{2 \pi i } \frac{u_\alpha-u_\beta}{z_\alpha - z_\beta}\right]
+where
+\begin{align}
+Z_\rho = \int d \rho\,  e^{ \sum_{\alpha<\beta} N\frac{z_\alpha - z_\beta}{u_\alpha-u_\beta} \rho^\alpha_\beta \rho^\beta_\alpha }
+\end{align}
+
+Finally, they integrate out the fermions:
+
+\begin{align}\label{eq:integrate_out_psis}
+\left\langle\prod_\alpha :\det \left(m_\alpha + Z(z_\alpha;u_\alpha) \right): \right\rangle = 
+\frac{1}{Z_\rho}\int  d \rho \, e^{ \sum_{\alpha<\beta}N \frac{z_\alpha - z_\beta}{u_\alpha-u_\beta} \rho^\alpha_\beta \rho^\beta_\alpha + N \log \rho} 
+\end{align}
+
+Performing a saddle point analysis in the large $N$ limit, one finds this last integral is dominated by $\rho$'s which satisfy the saddle equation:
+
+\begin{equation}\label{eq:U(N)_saddle_eq_component_form}
+(z_\alpha - z_\beta) \rho^\alpha_\beta + (u_\alpha-u_\beta) (\rho^{-1})^\alpha_\beta = 0 
+\end{equation}
+
+which may be expressed in matrix form
+\begin{equation}\label{eq:U(N)_saddle_eq_matrix_form}
+[\zeta,\rho] + [\mu,\rho^{-1}] = 0
+\end{equation}
+
+in terms of the diagonal matrices: 
+\begin{equation}\label{eq:saddle_eq}
+\mu^\alpha_\beta = u_\alpha \delta^\alpha_\beta \qquad \text{and} \qquad \zeta^\alpha_\beta = z_\alpha \delta^\alpha_\beta
+\end{equation}
+
+We conclude with some remarks on how $\rho$ is acted by $SL_L(2)$ and $SL_R(2)$. There is some leeway on how one defines this transformation, as any action that preserves the saddle equation under the simultaneous change of \( z_\alpha \), \( u_\alpha \) and $\rho$, will do. We choose one of these and define the actions on $\rho$ to be
+\begin{align}
+\rho \xmapsto{SL_L(2)}(\beta \zeta +\alpha)\rho\,; \qquad \rho \xmapsto{SL_R(2)} \frac{1}{\gamma \mu + \alpha}\rho
+\end{align}
+
+\subsection{A Brane as a Spectral Curve}\label{sec:a_brane_as_a_curve}
+The holographic dictionary proposed by \cite{giant_gravitons_kasia} identifies the $\rho$ saddle with a complex curve in $SL_2(\bC)$. To do this, they built out of $\rho$ a set of commuting matrices, $B(a),C(a),D(a)$ whose eigenvalues span the complex curve as we vary $a$. To build these matrices they used the following facts:
+
+\begin{enumerate}
+\item The matrices should commute only when $\rho$ is a saddle, therefore, their commutator should be proportional to the saddle equation.
+
+\item The complex curve should asymptote as $a$ goes to infinity, to the locations of the determinant insertions as shown schematically in figure \ref{fig:Dbrane}. This means the eigenvalues $b_\alpha(a)$ of $B(a)$ behave for large $a$ as (recall Eq \eqref{eq:boundary_CP1_coordinates} which relates the $u,z$ boundary coordinates to the bulk $a,b,c,d$ ones) $\frac{b_\alpha(a)}{a} = u_\alpha + O(\frac{1}{a})$, while those of $C(a)$ asymptote to $\frac{c_\alpha(a)}{a} = z_\alpha + O(\frac{1}{a})$.
+
+\item The brane should live in $SL_2(\bC)$ which implies that the matrices should satisfy the contraint $aD(a) - B(a)C(a) = 1$. Essentially, this means one needs only find matrices $B(a)$ and $C(a)$ satisfying 1. and 2., and then define $D(a)\coloneqq \frac{1+B(a)C(a)}{a} = \frac{1+C(a)B(a)}{a}$.
+\end{enumerate}
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width = 0.5\textwidth]{paper1/2_A_Complex_for_an_Instanton/Figures/branes_figure_cropped.pdf}
+    \caption{Schematic representation of the brane as a complex curve in $SL_2(\bC)$. The complex curve asymptotes to the boundary determinant insertions.}
+    \label{fig:Dbrane}
+\end{figure}
+
+Expressing the equations from point 2. in matrix form and multiplying by $a$, we can conclude
+\begin{align}
+B(a) = a\mu + O(1)\\
+C(a) = a\zeta + O(1)
+\end{align}
+Furthermore, if we denote the respective \( O(1) \) corrections as \( F_B(a) \) and \( F_C(a) \), point 1 imposes:
+\begin{align}
+[B(a),C(a)] &= a([\mu,F_C(a)] + [F_B(a), \zeta]) + [F_B,F_C] 
+\\&\propto[\mu, \rho^{-1}] + [\zeta,\rho] 
+\end{align}
+for which an obvious solution is $F_B(a) = -\rho$ and $F_C(a) = \rho^{-1}$.
+This gives the matrices
+\begin{align}\label{eq:B,C,D}
+B(a) &= \mu a - \rho \cr
+C(a) &= \zeta a + \rho^{-1} \cr
+D(a) &= \mu \zeta a - \zeta \rho +  \rho^{-1} \mu = \mu \zeta a - \rho \zeta +  \mu \rho^{-1} 
+\end{align}
+
+constructed in \cite{giant_gravitons_kasia} which satisfy all the desired properties. Note that no $1/a$ pole survived in defining $D(a)$, implying the matrix is well-defined over all of the curve, and hinting at the validity of the construction.
+
+\subsection{A Brane as a Complex}\label{sec:a_brane_as_a_complex}
+
+The previous presentation of the brane slightly obfuscates the $SL(2)_L \times SL(2)_R$ symmetries of the problem, simply because it gives the $a$ coordinate a preferential treatment. It is one of the main results of this work to provide a construction that respects these symmetries.
+
+To do so let's rewrite the condition that the $B,C,D$ matrices have a common eigenvector as the statement that the set of matrices 
+\begin{align}
+B(a)-b &= \mu a -b - \rho \cr
+C(a)-c &= \zeta a -c + \rho^{-1} \cr
+D(a)-d &= \mu \zeta a -d - \zeta \rho + \rho^{-1} \mu 
+\end{align}
+
+have a common null vector. If we multiply the second matrix by $\mu$ on the right and subtract it from the third we get a more symmetric pair of matrices 
+\begin{align}\label{eq:new_matrices}
+M_1 &\coloneqq \mu a -b - \rho \cr
+M_2 &\coloneqq \mu c -d - \zeta \rho 
+\end{align}
+which are co-variant under $SL(2)_L \times SL(2)_R$ and have a common null vector on the spectral curve. Alternatively, if we use the equivalent expression for \( D(a) = \mu \zeta a - \rho \zeta + \mu \rho^{-1} \) and multiply \( C - c \) by \( \mu \) from the left, we obtain the matrix 
+\begin{align}
+M_2' \coloneqq \mu c -d - \rho \zeta
+\end{align}
+
+We will use \( M_2' \) later in the construction of the complex associated with the brane. For now, observe that if \( M_1 \) and \( M_2 \) share a common null vector, then \( B \) and \( C \) must share common eigenvectors. This conclusion arises from the definition of \( M_1 \) for \( B \), and for \( C \), it follows from the relation:  
+\begin{equation}	
+cM_1 - aM_2  = c(\mu a - b - \rho ) - a(\mu c - d - \zeta \rho) = (\zeta a - c + \rho^{-1})\rho = (C(a) - c)\rho
+\end{equation}
+where in the equality we used the fact that $ad-bc = 1$.
+
+We conclude that the two presentations of the spectral curve are fully equivalent, with the one in terms of $M_1$ and $M_2$, providing a more symmetric construction. 
+
+Finally, a D-brane in the B-model is not uniquely characterized by its support: that information should be supplemented by a line bundle or vector bundle on the worldvolume. A candidate line bundle was guessed in \cite{giant_gravitons_kasia}, however, a better way to present a D-brane is as the cohomology of some chain complex. There is a way to do this starting from the spectral curve $B(a), C(a), D(s)$ matrices. Denote as $l$ the number of determinant insertions. We define the brane in terms of the complex  
+\begin{equation}\label{eq:brane_complex}
+\bC^{l} \xrightarrow{d_1(A)} \bC^{l} \oplus \bC^{l} \xrightarrow{d_2(A)} \bC^{l}
+\end{equation}
+with differentials given by
+\begin{align}
+d_1 = {B(a)-b\choose C(a)-c } ; \qquad
+d_2 = \left(-C(a)+c \quad  B(a)-b\right) 
+\end{align}
+% where $A$ refers to the point in $SL_2(\bC)$
+% \begin{equation*}
+% A = \begin{pmatrix}
+% a & b\\
+% c & \frac{1+bc}{a}
+% \end{pmatrix}  \in SL_1(\bC)
+% \end{equation*}
+In this way, at every point $A= \begin{pmatrix}
+ a & b\\
+ c & \frac{1+bc}{a}
+\end{pmatrix}  $ in $SL_2(\bC)$ we can define the fiber of the Chan-Paton bundle as the cohomology $H_A \coloneqq \ker d_2(A) / \text{Im } d_1(A)$. Note that the differentials square to zero precisely when $B$ and $C$ commute, $d_2 d_1 = [B(a), C(a)]$. Furthermore, the cohomology is non-trivial only when the kernel of $d_2$ is non-trivial, which happens only when $b$ and $c$ are eigenvalues of $B(a)$ and $C(a)$ respectively. Therefore, our Chan-Paton bundle is non-trivial only over the spectral curve of \cite{giant_gravitons_kasia}.
+% so the complex is well-defined precisely when the matrices are commuting. 
+% The fiber of the Chan-Paton bundle at point $A$
+% is defined as the cohomology of this complex $H_A \coloneqq \ker d_2(A) / \text{Im } d_1(A)$. Observe that for the kernel of $d_2(A)$ to be non-trivial, $b$ and $c$ must be eigenvalues of $B(a)$ and $C(a)$ respectively. So we see that the cohomology, and therefore the fiber of the vector bundle, has the desired property of being non-trivial only for points $A$ living on the spectral curve described in the previous section.
+
+
+% with differentials that are functions over $SL_2\bC$
+% \begin{align}
+% d_1(A) = {B(a)-b\choose C(a)-c } ; \qquad
+% d_2(A) = \left(-C(a)+c \quad  B(a)-b\right) 
+% \end{align}
+% where $A$ refers to the point in $SL_2(\bC)$
+% \begin{equation*}
+% A = \begin{pmatrix}
+% a & b\\
+% c & \frac{1+bc}{a}
+% \end{pmatrix}  \in SL_1(\bC)
+% \end{equation*}
+
+% The differentials are designed so that their composition is proportional to the commutator between $B$ and $C$
+% \begin{align}
+% d_2 d_1 = [B(a), C(a)]
+% \end{align}
+% so the complex is well-defined precisely when the matrices are commuting. 
+% The fiber of the Chan-Paton bundle at point $A$
+% is defined as the cohomology of this complex $H_A \coloneqq \ker d_2(A) / \text{Im } d_1(A)$. Observe that for the kernel of $d_2(A)$ to be non-trivial, $b$ and $c$ must be eigenvalues of $B(a)$ and $C(a)$ respectively. So we see that the cohomology, and therefore the fiber of the vector bundle, has the desired property of being non-trivial only for points $A$ living on the spectral curve described in the previous section.
+
+Furthermore, just as $M_1$, $M_2$ and $M_2'$ provide a more symmetric presentation of the spectral curve, they also may be used to construct a complex that preserves the $SL_L(2)$ and $SL_R(2)$ symmetries of the problem. The new differentials are
+\begin{align}
+d_1 = {M_1\choose  M_2'} ; \qquad
+d_2 = \left(M_2\rho^{-1}  \quad  -M_1\rho^{-1} \right) 
+\end{align}
+
+which can be written explicitly as
+\begin{align}%\label{eq:brane_differentials}
+d_1 &= {\mu a - b - \rho \choose \,\,\mu c -d - \rho\zeta} \label{eq:brane_d1}\\
+d_2 &= \left((\mu c - d)\rho^{-1} - \zeta \quad -(\mu a- b)\rho^{-1} + 1\right)\label{eq:brane_d2}
+\end{align}
+
+The condition $d_2 d_1=0$ is guaranteed by the fact that $\rho$ is a saddle 
+\begin{align}\label{eq:d2d1=0}
+d_2 d_1 = -M_1\rho^{-1}M_2' + M_2 \rho^{-1} M_1 = [\zeta, \rho]+[\mu, \rho^{-1}]
+\end{align}
+
+We propose this complex as a very natural candidate to define the D1 brane dual to a given saddle, which additionally transforms covariantly under the $SL_L(2)$ 
+\begin{align}
+d_1 \mapsto 
+\begin{pmatrix}
+\alpha & \beta \\
+\gamma & \delta
+\end{pmatrix}
+d_1; \qquad
+d_2 \mapsto \frac{1}{\beta \zeta + \alpha} d_2 
+\begin{pmatrix}
+\alpha & \beta \\
+\gamma & \delta
+\end{pmatrix}^{-1}
+\end{align}
+and $SL_R(2)$
+\begin{align}
+d_1 \mapsto d_1\frac{1}{\gamma \mu + \alpha} ; \qquad 
+d_2 \mapsto d_2
+\end{align}
+
+\subsection{With Fundamentals come Baryons}\label{sec:with_fundamentals_come_baryons}
+
+Our chiral algebras admit interesting modifications where we add fundamental fields $J$ and anti-fundamentals $I$. % with action:% \begin{align}
+% \int \dd^2z \, I\bar\partial J
+% \end{align}
+The classical BRST transformations act on $I$ and $J$ by gauge transformations with parameter $c$. This translates into an extra term in the BRST charge $\oint\Tr IcJ$ which may spoil nilpotency of $Q_{\text{BRST}}$ quantum mechanically. 
+In order to cancel such anomalies, we need to add both bosonic and fermionic fields in equal number \cite{costello2021twistedholography}. We denote the number of fundamental fields of each type as $F$ so that the resulting chiral algebra classically has $U(F|F)$ global symmetry. When necessary, we can denote individual components as $J^a_A$ and $I^b_j$ with $A,B$ the $U(F|F)$ flavor indices and  $a,b$ gauge indices.
+It is a bit tedious to keep track of signs from Grassmann parity, so to lighten expressions we will treat the $I$ and $J$ fields as if they were Grassmann odd. 
+
+Their OPE is given by  
+\begin{equation}
+J^a_A(z) I^B_b(w) \sim \frac{\delta^a_b \delta^B_A}{z-w}
+\end{equation}
+
+% The BRST current now has an extra $\Tr c J I$ term. The tree-level BRST charge acts on $I$ and $J$ by gauge transformations with parameter $c$. 
+
+% The currents for the $U(F|F)$ symmetry are just $j^A_B \equiv I^A J_B$. They are $Q$-closed in the $SU(N)$ theory. In a $U(N)$ theory they would have an anomaly forcing them to be traceless and the diagonal current would be $Q$-exact. 
+
+% This sort of anomaly affects the mesonic operators 
+% \begin{equation}
+% 	E^A_B(u;z) \equiv  I^A (X + u Y)^n J_B
+% \end{equation}
+% These are $Q$-closed at tree level, but at 1-loop we can contract $I$ and $J$ to get something like $\delta^A_B \Tr \partial c (X + u Y)^n$. Furthermore,
+% $Q_0 \Tr b (X + u Y)^n = N^{-1} E^A_A(u;z)$. Hence only the traceless part of the mesons is $Q$-closed and the meson proportional to $\delta^A_B$ can be rewritten in terms of traces \al{To do: elaborate further upon this so I can see more crisply which operators are Q-closed and which fail to be}. 
+
+% The action of $Q$ on operators built from $X$ and $Y$ is unaffected by the extra flavours, so that correlation functions of 
+% $A_n$'s or determinant operators are unchanged. 
+
+% There is a great deal of holographic information that can be extracted from these \al{COMPLETE} 
+Holographically, the presence of flavours is expected to correspond to
+the presence of space-filling branes in the bulk \cite{costello2021twistedholography}. The brane created by standard determinant operators could simply be superimposed to these 
+ without any effect. 
+ 
+The combined set of branes, though, admits novel deformations akin to the ones which can deform a 
+D0-D4 system to a collection of instantons on the D4 brane world-volume \cite{Witten:1994tz_instantons_D_brane_systems}\cite{Douglas:1996uz_gauge_fields_and_d_branes}\cite{Douglas:1995bn_branes_with_branes}. We expect these to map to 
+modifications of determinant operators involving the $I$ and $J$ fields. Our objective in this section is to establish a dictionary between such modifications and a candidate bulk brane system. 
+
+% Modifications mixing both branes, should involve both the fundamental dofs introduced by the determinants $\bar\psi, \psi$ and the fundamental flavors $I,J$. Obvious deformation candidates, are deformations to the action of our theory by the terms $\bar\psi J(z) \epsilon$ and $\bar\epsilon I(z)\psi$, with $z$ the location of the determinant insertion, and $\epsilon$ and $\bar\epsilon$ some couplings. \al{improve}. These correspond to insertion of baryonic 
+% % These modifications will be a mixture of the determinant operators of the previous section and baryonic operators such as 
+% \begin{equation}
+% \label{eq:baryonic}
+% \int [d\bar\psi] e^{\psi J \epsilon} = \varepsilon_{i_1 \cdots i_N} J^{i_1}_{A_1}\epsilon^{A_1} \cdots J^{i_n}_{A_n}\epsilon^{A_n}
+% \end{equation}
+% and correspondingly antibaryonic operators
+% \begin{equation}
+% \label{eq:anti-baryonic}
+% \int [d\bar\psi] e^{ \bar\epsilon I \psi}
+% \end{equation}
+
+% However, for these to be $Q$-closed, we'll need for the gauge group of our chiral algebra to be  $SU(N)$ and not $U(N)$. A few remarks about this new chiral algebra are then in order.
+
+Modifications that mix both branes should involve the fundamental degrees of freedom introduced by the determinants, \( \bar\psi \) and \( \psi \), as well as the fundamental flavors \( I \) and \( J \). Natural candidates for such deformations include terms such as \( \bar\psi J(z) \epsilon \) and \( \bar\epsilon I(z) \psi \), where \( z \) denotes the location of the determinant insertion and \( \epsilon \), \( \bar\epsilon \) are coupling parameters. These correspond to the insertion of baryonic operators
+\begin{equation}
+\label{eq:baryonic}
+\int [d\bar\psi] e^{\psi J \epsilon} = \varepsilon_{i_1 \cdots i_N} J^{i_1}_{A_1}\epsilon^{A_1} \cdots J^{i_n}_{A_n}\epsilon^{A_n}
+\end{equation}
+and the corresponding antibaryonic ones
+\begin{equation}
+\label{eq:anti-baryonic}
+\int [d\bar\psi] e^{ \bar\epsilon I \psi}
+\end{equation}
+For these operators to be \( Q \)-closed, the gauge group of the chiral algebra must be \( SU(N) \) rather than \( U(N) \). Consequently, a few remarks about this new chiral algebra are in order.  
+
+The new OPE in the $SU(N)$ theory is modified to 
+\begin{equation}
+Y^a_b(z) X^c_d(w) \sim \frac{1}{N}\left[\delta^a_d \delta^c_b-\frac{\delta^a_b \delta^c_d}{N}\right]\frac{1}{z-w}
+\end{equation}
+Gauge invariant functions of $Z(z;u)=X(z)+uY(z)$ are still $Q$-closed as the reasoning used for $U(N)$ still holds, so determinant operators of $Z$ are still in cohomology.  However, their correlation functions acquire subleading corrections
+\begin{align}
+\Biggl<\prod_i &\det \left(m_i + Z(z_i;u_i)\right) \Biggr> = \cr &= \int d \bar \psi d \psi e^{- N\sum_{i<j} \frac{u_i-u_j}{z_i - z_j}\bar \psi_j\psi^i \, \bar \psi_i\psi^j-\frac{1}{N^2} \sum_{i<j} \frac{u_i-u_j}{z_i - z_j}\bar \psi_j\psi^j \, \bar \psi_i\psi^i + \sum_i m_i\psibar_i\psi^i }%:\,e^{\sum_i \bar \psi^i \left(m_i + X(z_i) + u_i Y(z_i) \right)\psi_i }\,:
+\end{align}
+We can account for them by acting with  
+\begin{equation}
+	e^{-\frac{1}{N^2} \sum_{i<j} \frac{u_i-u_j}{z_i - z_j}\partial_{m_i} \partial_{m_j}}
+\end{equation}
+but this does not affect the semi-classical saddle and contributes only to subleading contributions beyond the scope of this work.
+
+% Returning to the baryons, we can express them as fermionic integrals
+% \begin{equation}
+% \varepsilon_{i_1 \cdots i_N} J^{i_1}_{A_1}\epsilon^{A_1} \cdots J^{i_n}_{A_n}\epsilon^{A_n} = \int d \bar \psi e^{\bar \psi J \epsilon}
+% \end{equation}
+% where $\epsilon^A$ are parameters. We can similarly fermionize an anti-baryon:
+% \begin{equation}
+% 	\int d\psi e^{\bar \epsilon I\psi}
+% \end{equation}
+% with parameters $\bar \epsilon_A$. 
+
+% For example, the correlation function of a baryon and an anti-baryon is 
+% \begin{equation}
+% \left\langle \int d \bar \psi d\psi  e^{\bar \psi J(z) \epsilon+\bar \epsilon I(w) \psi}\right\rangle =\int d \bar \psi d\psi  \,e^{\frac{1}{z-w}  \bar \epsilon \epsilon \bar \psi \psi} 
+% \end{equation}
+
+Returning to our previous discussion, we can try to construct a local operator that combines a baryon and an anti-baryon: 
+\begin{equation}
+\int d \bar \psi d \psi e^{\bar \psi J \epsilon+\bar \epsilon I \psi}
+\end{equation}
+This operator is no longer $Q$-closed however; there is a 1-loop anomaly proportional to $\bar \epsilon \epsilon$, that we can nevertheless cancel by requiring $\bar \epsilon \epsilon =0$.
+
+% Such an operator can be expanded into a polynomial in $IJ$ currents, in the same way as a determinant can be expanded into traces \al{don't say this if you're not saying it about determinants}. 
+% We can also deform it to
+% \begin{equation}
+% \int d \bar \psi d \psi e^{m \bar \psi \psi + \bar \psi J \epsilon+\bar \epsilon I \psi} = m^N e^{\frac{\bar \epsilon IJ \epsilon}{m}}
+% \end{equation}
+More interestingly, we can combine these with the determinant operators
+\begin{equation}\label{eq:det_baryon_operator}
+\mathcal{O}(m,z,u,\epsilon,\bar\epsilon) \coloneqq\int d \bar \psi d \psi e^{\bar \psi \left(m +Z(z;u) \right)\psi+ \bar \psi J \epsilon+\bar \epsilon I \psi}
+\end{equation}
+so that we have a deformation that interpolates between a determinant and a product of a baryon and an anti-baryon. We need again  $\bar \epsilon \epsilon =0$ in order to avoid an anomaly. These are natural candidates to describe a deformation of the bulk brane system. 
+
+\subsection{A Complex for a D-Brane System}\label{sec:the_instanton_complex}
+
+The expectation value of normal ordered products of these generalized determinant operators \eqref{eq:det_baryon_operator} can be computed as before. The contractions between $I$'s and $J$'s will now contribute the extra terms: 
+\begin{equation}
+	\bra\prod_\alpha \mathcal{O}_\alpha\ket = \int[\dd\psibar][\dd\psi]  e^{\cdots \,+ \sum_{\alpha\neq \beta} \frac{1}{z_\alpha-z_\beta}    \bar\epsilon_\beta\epsilon^\alpha \psibar_\alpha  \psi^\beta }
+\end{equation}
+one then may perform the same Hubbard-Stratonovich transformation and integrate out the $\psibar \psi$'s
+
+\begin{equation}
+\bra\prod_\alpha \mathcal{O}_\alpha\ket = \frac{1}{Z_\rho}\int [\dd\rho ]\exp\left(\frac{N}{2}\sum_{\alpha\neq \beta}\frac{z_\alpha - z_\beta}{u_\alpha - u_\beta}\rho^\alpha_\beta\rho^\beta_\alpha + N\Tr\left(\ln \left(\rho + \frac{1}{z-z}\epsilon\bar\epsilon\right)\right)\right)\\
+\end{equation}
+which after a shift $\rho^\alpha_\beta \mapsto \rho^\alpha_\beta - \frac{1}{z_\alpha - z_\beta} \epsilon^\alpha\bar\epsilon_\beta$, leads to a modified saddle equation:
+\begin{equation}
+(z_\alpha - z_\beta)\rho^\alpha_\beta + (u_\alpha- u_\beta)(\rho^{-1})^\alpha_\beta  = \epsilon^\alpha\bar\epsilon_\beta 
+\end{equation}
+
+which can be expressed in matrix form
+\begin{align}
+[\zeta,\rho] + [\mu, \rho^{-1}] = \epsilon\bar\epsilon
+ \label{eq:SEflavour}
+\end{align}
+
+with $\zeta$ and $\mu$ the same diagonal matrices with eigenvalues $z_\alpha$ and $u_\alpha$ respectively. Note that the consistency of the equations for $\alpha=\beta$ only holds if the BRST condition $\epsilon^\alpha\bar\epsilon_\alpha = 0$ (with no summation over $\alpha$) is in place.
+
+If we write as before 
+\begin{align}
+B(a) &= a \mu -  \rho\\
+C(a) &= a \zeta + \rho^{-1} 
+\end{align}
+then $B$ and $C$ no longer commute. Instead, they satisfy 
+\begin{equation}\label{eq:F-term_constraint}
+[B(a), C(a)] = a \epsilon\bar\epsilon
+\end{equation}
+which resembles the F-term constraints on the data of an ADHM construction of an instanton configuration. The corresponding ADHM  construction would use a complex of the form 
+\begin{equation}
+	\bC^l \xrightarrow{d_1} \bC^{l} \oplus \bC^{l} \oplus \bC^{F} \xrightarrow{d_2} \bC^l
+\end{equation}
+with maps $d_1$ and $d_2$
+\begin{align}
+d_1 = \begin{pmatrix}
+B(a)-b \\
+C(a)-c \\
+a\bar\epsilon
+\end{pmatrix} ; \qquad
+d_2 = \left(-C(a)+c \quad  B(a)-b \quad -\epsilon\right) 
+\end{align}
+satisfying $d_2d_1 = 0$ thanks to the F-term constraint \eqref{eq:F-term_constraint}.
+We find that there is also a natural extension of the $SL_L(2)$ and $SL_R(2)$ covariant differentials, \eqref{eq:brane_d1} \eqref{eq:brane_d2}, that incorporates the new deformation:
+\begin{align}\label{eq:instanton_complex}
+d_1 &= 
+\begin{pmatrix}
+-\rho^{-1}(\mu c - d) + \zeta \\
+\,\,\,\,\,\rho^{-1}(\mu a -b) - 1\\
+-\bar\epsilon
+\end{pmatrix}\\
+d_2 &= \left(\mu a - b -\rho \quad \mu c -d -\zeta\rho \quad \epsilon\right)
+\end{align}
+We therefore propose this as our candidate D-brane system holographic dual to a specific saddle for the correlation function of generalized determinants. 

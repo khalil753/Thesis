@@ -1,0 +1,170 @@
+\section{Determinants in $\bC \times \bC^2/\Gamma$}
+If now we replace the transverse directions to the D1-branes with a 2d Calabi-Yau cone ${\mathcal X}_2 = \bC^2/\Gamma$, where $\Gamma$ is a finite subgroup of $\text{SL}_2(\bC)$ the generating field turns into
+
+%, i.e.~we introduce an ADE singularity,
+% \begin{equation}
+%     \Phi_{ij}(\theta^1,\theta^2,\zeta_3) = \delta_{ij}\, c_i(\zeta_3) + a_{ij}\, X_{i}(\zeta_3) \, \theta^1 + a_{ji}\, Y_{i}(\zeta_3) \, \theta^2 + \delta_{ij}\, b_i(\zeta_3) \, \theta^1 \theta_2
+% \end{equation}
+% where $X_i$ runs from the $i$-th node to the $(i+1)$-th node, and $Y_i$ runs from the $(i+1)$-th node to the $i$-th node. \hs{Notation only for $\hat{A}_k$ quivers.} $a_{ij}$ is the directed adjacency matrix for the $X$-fields. 
+\begin{equation}
+    \mathbf{\Phi}(\theta^1,\theta^2,\zeta_3) = \mathbf{c}(\zeta_3) + \mathbf{X}(\zeta_3) \, \theta^1 + \mathbf{Y}(\zeta_3) \, \theta^2 + \mathbf{b}(\zeta_3) \, \theta^1 \theta^2
+\end{equation}
+where $\mathbf{c} = \text{diag}(c_1, \dots, c_{|\Gamma|})$ and $\mathbf{b} = \text{diag}(b_1, \dots, b_{|\Gamma|})$. The symplectic bosons $\mathbf{X},\mathbf{Y}$ are defined in terms of their respective (directed) adjacency matrix $a^X_{ij}$ and $a^Y_{ij}$ on the associated ADE quiver: 
+\begin{equation}
+    \mathbf{X}_{ij} = a^X_{ij} X_{ij} \text{  and  } \mathbf{Y}_{ij} = a^Y_{ij} Y_{ij}\,,
+\end{equation}
+where $i,j = 1, \dots, |\Gamma|$. Here, $X_{ij}$ runs from the $i$th node to the $j$th node, and $Y_{ij}$ runs from the $j$th node to the $i$th node. To keep up with notation, recall that $X_{ij}$ and $Y_{ij}$ are themselves $\mathfrak{gl}_N$-valued fields. \\ 
+
+%They transform in the bifundamental representations $(\mathbf{N},\mathbf{\overline{N}})$ and $(\mathbf{\overline{N}},\mathbf{N})$ respectively.\\
+%where $X_{ij}: i \to j, Y_{ij}: j \to i$ and $a^X_{ij} = a^Y_{ji}$.\\
+%where $X_e: s(e) \to t(e), Y_e: t(e) \to s(e)$ and $a^X_{ij} = a^Y_{ji}$.\\
+
+\noindent \textbf{Example}: $\Gamma = \bZ_2$
+\begin{equation}
+       a^X = 
+       \begin{bmatrix}
+        0 & 1\\ 1 & 0
+       \end{bmatrix}\, = a^Y
+\end{equation} 
+\begin{center}
+    $\Downarrow$
+\end{center}
+\begin{equation}
+       \Phi = 
+       \begin{bmatrix}
+        c_1 + b_1 \,\theta_1\theta_2  & X_{12}\, \theta_1 + Y_{12}\, \theta_2\\ X_{21}\, \theta_1 + Y_{21} \,\theta_2 & c_2 + b_2 \,\theta_1\theta_2 
+       \end{bmatrix}\,.
+\end{equation} 
+One can check that, as before, this satisfies $Q_0 \Phi \sim \Phi \Phi$...
+\hs{check notation} \\
+
+
+The boundary local operators form the algebra $A_{\Gamma} = (\bC[\theta_1,\theta_2] \otimes \text{Mat}_{|\Gamma|\times |\Gamma|})^\Gamma$ with $|\Gamma|$ the order of the group $\Gamma$. With boundary conditions as before, this means the single-trace operators are now captured by the (relative) cyclic cohomology 
+\begin{equation}
+    \text{HC}^{\bullet}(A_{\Gamma}) = \text{HC}^{\bullet}(\bC[\theta^1,\theta^2,\zeta_3])^\Gamma= \text{HC}^{\bullet}(\bC[\theta^1,\theta^2,\zeta_3]^\Gamma )\,.
+\end{equation}
+\hs{Can you still take the $\Gamma$-invariance out of the cyclic cohomology in the relative case; i.e.~is it true that
+\begin{equation}
+    \text{HC}^{\bullet}(A_{\Gamma}|\mathfrak{gl}_N) = \text{HC}^{\bullet}(A|\mathfrak{gl}_N)^\Gamma \,?
+\end{equation}}{\bf Davide: I think so. The complex can be decomposed into irreps of $\Gamma$ and the differential does not mix them.} {\bf Davide: Perhaps we can comment that the expected holographic dual $SL(2,\bC)/\Gamma$ has no fixed points and so we do not expect twisted sector closed strings?.}
+
+This corresponds to $\Gamma$-invariant rotation-equivariant bulk local operators in the B-model, which are again polynomial in the $\zeta_1,\zeta_2$ directions and distributional in the $\zeta_3$ direction \hs{Is this true?}. To make more explicit how this differs from the non-ADE case, take for example the element $\theta^1 \otimes \overset{n}{\dots} \otimes \theta^1 \in \text{HC}^{\bullet}(\bC[\theta^1,\theta^2,\zeta_3])$ and $\Gamma = \bZ_2$. This element can only be in $\text{HC}^{\bullet}(A_{\bZ_2})$ if $n$ is even, otherwise the acquired minus signs through the $\bZ_2: \theta^1 \to -\theta^1$ action do not cancel. Instead of the towers $\mathcal{A}_{a,b}$ from before, we thus conclude that in the $\hat{A}_2$ quiver case we for example get
+\begin{equation}
+    {\cal A}_{a,b}^{\bZ_2} \equiv \frac{1}{2(a+b)\hbar} \,\STr X^{2a} Y^{2b} \,.
+\end{equation}
+{\bf Davide: I think only $a+b$ needs to be even.}
+\hs{On second thought, possibly true for $X$ but not for $\mathbf{X}$}.\\
+For general $\hat{A}_k$, analogously
+\begin{equation}
+    {\cal A}_{a,b}^{\bZ_k} \equiv \frac{1}{k(a+b)\hbar} \,\STr X^{k a} Y^{k b} \,.
+\end{equation}
+\hs{To think about: how do the other towers change? I assume we'll probably just have to replace the elementary fields by their bold counterpart in the expressions for the towers, and see what comes out.}% Homology vs.~cohomology
+
+%\substack{n \\ \dots} 
+
+\subsection{Space-filling branes}
+{\bf add vectors $I$ and $J$ with a piece per each node, describe corresponding modules, formulate mesons. We should find space-filling branes in the orbifold. Describe algebra of open strings, including back-reaction}
+
+\subsection{Determinant operators}
+{\bf add auxiliary fermions for each node. Linear couplings to all $X$, $Y$. BRST anomaly! dg-algebra of mesons? Open mesons as module for space-filling branes? Orbifold ADHM construction? We have the calculations already done, fill in.} \\
+\hs{Copied \& reworked some things from the Giant Graviton Galore draft.} \\
+In the quiver case, we introduce an extended definition of the determinant operator
+\begin{equation}
+	\cD[p,r,s] \equiv \int dm' d\psi d \bar \psi\, \exp \left[N\Tr  p m + \Tr  m  \bar \psi  \psi + \Tr  r  \bar \psi  X  \psi + \Tr  s  \bar \psi  Y  \psi \right] \,.
+\end{equation}
+Here $X$ and $Y$ are $N \times N$ matrices, $\psi$ is a $N \times f$ matrix, $\bar \psi$ is an $f \times N$ matrix and $p$, $m$, $r$, $s$ are $f \times f$ matrices. We used a symbol $dm'$ 
+to denote the fact that we may integrate over a subspace of the possible values of $m$ or insert a non-trivial measure for the $m$ integral. We will treat $\psi$ and $\bar \psi$ as Grassmann-odd to lighten the notation, but in practice the $1, \dots, f$ indices should label a basis of a super-vector space
+to allow for Grassmann-even auxiliary variables and inverse determinants unless we are willing to insert some convergence factor for the $dm'$ integral and allow for sub-leading BRST anomalies. 
+
+Such an operator is not obviously BRST-closed. The action of $Q_0$ is essentially a gauge transformation of parameter $c$ 
+and thus can be re-absorbed in a re-definition of the $\psi$ and $\bar \psi$ integration variables. 
+We thus only need to deal with the one-loop term \textcolor{blue}{I added a factor of 1/N; there should be two 1/N's coming from the two wick contractions and one N from the BRST charge, so I suspect we should have a one 1/N left}: 
+\begin{align}
+	Q \cD[p,r,s] &= \int dm d\psi d \bar \psi \,\Tr -\frac{\partial_z c}{N} \left[\psi  s  \bar \psi  \psi  r  \bar \psi - \psi  r  \bar \psi  \psi  s  \bar \psi\right] \cr& \exp \left[N \Tr  p m + \Tr  m  \bar \psi  \psi + \Tr  r  \bar \psi  X  \psi + \Tr  s  \bar \psi  Y  \psi \right] 
+\end{align}
+The $m$ integral allows us to replace $\bar \psi  \psi \to -N\,p$: 
+\begin{align}
+	Q \cD[p,r,s] &= \int dm d\psi d \bar \psi\, \Tr -\partial_z c \left[-\psi  s  p  r  \bar \psi + \psi  r p s  \bar \psi\right] \cr & \exp \left[N \Tr  p m + \Tr  m  \bar \psi  \psi + \Tr  r  \bar \psi  X  \psi + \Tr  s  \bar \psi  Y  \psi \right] 
+\end{align}
+We can thus define a Q-closed operator by imposing the constraints
+\begin{equation}
+	s p r = r p s
+\end{equation}
+This constraint is linear in $p$. If $p=0$ is the only solution, we will need to integrate over all the components of $m$ in order to make this work. This may lead to some challenges with integration contours and/or sub-leading BRST anomalies. If the chosen $r$ and $s$ allows for a space of solutions for $p$, we will only need to integrate over a linear subspace of $m$'s which annihilates that solution space. \\
+
+% ...
+% Correlation functions of the extended determinant operators
+% \begin{equation}
+% 	\langle \prod_{\alpha=1}^n \cD[p_\alpha,r_\alpha,s_\alpha](z_\alpha) \rangle
+% \end{equation}
+% now result in saddle equations
+% \begin{align}
+% 	\lambda &+ \rho^{-1}=0 \\
+% 	\rho^\alpha_\beta &= \frac{1}{z_\alpha-z_\beta} \left[s_\alpha \lambda^\alpha_\beta r_\beta - r_\alpha \lambda^\alpha_\beta s_\beta \right] \qquad \qquad \alpha \neq \beta
+%  \label{eq:SErho}
+% \end{align}
+% where $\lambda$ is... \\
+
+We can now compute 
+\begin{equation}
+	\langle \prod_{\alpha=1}^n \cD[p_\alpha,r_\alpha,s_\alpha](z_\alpha) \rangle
+\end{equation}
+similarly as before. The chiral algebra path integral gives 
+\begin{align}
+	&\langle \prod_\alpha \cD[p_\alpha,r_\alpha,s_\alpha](z_\alpha) \rangle= \int \prod_\alpha\left[dm_\alpha d\psi_\alpha d \bar \psi^\alpha\right] \, \cdot \cr & \exp \left[\sum_\alpha \left[N\Tr  p_\alpha m_\alpha + \Tr  m_\alpha  \bar \psi^\alpha  \psi_\alpha\right] -N^{-1} \sum_{\alpha\neq \beta} \frac{1}{z_\alpha-z_\beta} \Tr  s_\alpha  \bar \psi^\alpha  \psi_\beta r_\beta  \bar \psi^\beta \psi_\alpha \right] 
+\end{align}
+We now insert a factor of  
+\begin{equation}
+	1= \prod_{\alpha \neq \beta} N \int d\rho^\alpha_\beta \,d\lambda^\beta_\alpha  \,\exp \left[ \Tr \rho^\alpha_\beta \left(N \lambda^\beta_\alpha + \bar \psi^\beta   \psi_\alpha\right) \right]\,,
+\end{equation}
+where $\rho^\alpha_\beta$ and $\lambda^\alpha_\beta$ are $f_\beta \times f_\alpha$ matrices. 
+ 
+We then replace fermion bilinears with $\lambda$ entries. It is also convenient to define $\rho^\alpha_\alpha \equiv m_\alpha$ and  $\lambda^\alpha_\alpha \equiv p_\alpha$.
+The collection of $\rho^\alpha_\beta$ can be identified with blocks of an $f \times f$ matrix $\rho$, where $f = \sum_\alpha f_\alpha$. The same is true for $\lambda^\alpha_\beta$. The fermions can be similarly collected into $N \times f$ and $f \times N$ matrices $\psi$ and $\bar \psi$:
+\begin{align}
+	&\langle \prod_\alpha \cD[p_\alpha,r_\alpha,s_\alpha](z_\alpha) \rangle=N^{n(n-1)} \int d\psi d \bar \psi \, d\rho \,d\lambda|_{\lambda^\alpha_\alpha = p_\alpha}\, \cdot \cr & \exp \left[\Tr \rho \left(N \lambda +  \bar \psi  \psi\right)-N \sum_{\alpha\neq \beta} \frac{1}{z_\alpha-z_\beta} \Tr  s_\alpha \lambda^\alpha_\beta r_\beta \lambda^\beta_\alpha \right] 
+\end{align}
+where the notation for the $\lambda$ measure indicates that $\lambda^\alpha_\alpha$ is not integrated over. %\hs{(If we use this notation here, then perhaps we should also use this for $d\rho$ in Equation 1.20? There we used a prime to say the same thing. Furthermore, in the extended definition of the determinant operator the prime is also used for dm' to denote something completely different than "not integrated over the diagonal elements".)}
+
+The fermion integral then gives
+\begin{align}
+	&\langle \prod_\alpha \cD[p_\alpha,r_\alpha,s_\alpha](z_\alpha) \rangle= N^{n(n-1)} \int \, d\rho \,d\lambda|_{\lambda^\alpha_\alpha = p_\alpha}\, \cdot \cr & \exp N\left[ \Tr \rho \lambda  +  \Tr \log \rho-\sum_{\alpha\neq \beta} \frac{1}{z_\alpha-z_\beta} \Tr  s_\alpha \lambda^\alpha_\beta r_\beta \lambda^\beta_\alpha \right] 
+\end{align}
+The saddle equations are
+\begin{align}
+	\lambda &+ \rho^{-1}=0 \\
+	\rho^\alpha_\beta &= \frac{1}{z_\alpha-z_\beta} \left[s_\alpha \lambda^\alpha_\beta r_\beta - r_\alpha \lambda^\alpha_\beta s_\beta \right] \qquad \qquad \alpha \neq \beta
+ \label{eq:SErho}
+\end{align}
+
+If we multiply the latter equation by $z_\alpha-z_\beta$ and use the BRST constraints $s_\alpha p_\alpha r_\alpha = r_\alpha p_\alpha s_\alpha$, we arrive at a neat matrix equation:
+\begin{align}
+	[\zeta,\rho] &+s \rho^{-1} r - r \rho^{-1} s =0
+\end{align}
+where we defined new matrices with blocks 
+\begin{align}
+\zeta^\alpha_\beta &\equiv \delta^\alpha_\beta z_\alpha \mathbf{1}_{f_\alpha \times f_\alpha} \cr
+s^\alpha_\beta &\equiv \delta^\alpha_\beta s_\alpha \cr
+r^\alpha_\beta &\equiv \delta^\alpha_\beta r_\alpha 
+\end{align}
+Notice that $\zeta$ commutes with $s$ and $r$. \\
+
+\noindent \textbf{Example}: $\Gamma = \bZ_k$
+\begin{align*}
+    r &= \begin{pmatrix}
+    0 & \boxed{r_1} &      0 & \cdots & 0\\
+    0 & 0 &      \boxed{r_2} & \cdots & 0\\
+    0 & 0 &      \ddots & \cdots & 0\\
+    \vdots & \vdots & \ddots &      0 & \boxed{r_{k-1}}\\
+    \boxed{r_k} & 0 &      \cdots & 0 & 0
+  \end{pmatrix}, &
+   s &= \begin{pmatrix}
+    0 & 0 &      0 & \cdots & \boxed{s_k}\\
+    \boxed{s_1} & 0 &      0 & \cdots & 0\\
+    0 & \boxed{s_2} &      \ddots & \cdots & 0\\
+    \vdots & \vdots & \ddots & 0&0     \\
+    0 & 0 &      \cdots & \boxed{s_{k-1}} & 0
+  \end{pmatrix}\,.
+\end{align*}\\
+
+...

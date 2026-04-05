@@ -1,0 +1,94 @@
+
+Our chiral algebras admit interesting modifications where we add fundamental fields $J$ and anti-fundamentals $I$ with action:
+
+\begin{align}
+\int \dd^2z \, I\bar\partial J
+\end{align}
+
+The classical BRST transformations act on $I$ and $J$ by gauge transformations with parameter $c$. This translates into an extra term in the BRST charge $\pm\oint\Tr IcJ$ which may spoil nilpotency of $Q_{\text{BRST}}$ quantum mechanically. 
+In order to cancel such anomalies, we need to add both bosonic and fermionic fields in equal number. We denote the number of fundamental fields of each type as $F$ so that the resulting chiral algebra classically has $U(F|F)$ global symmetry. When necessary, we can denote individual components as $J^i_A$ and $I^A_j$ with $A,B$ the $U(F|F)$ flavor indices and  $i,j$ gauge indices.
+It is a bit tedious to keep track of signs from Grassmann parity so to lighten expressions we will treat the $I$ and $J$ fields as if they were Grassmann odd. 
+
+Another point of convention is how to normalize the $IJ$ OPE. The choice is pretty immaterial \al{Maybe add $\hbar$}.  
+\begin{equation}
+	J^a_A(z) I^B_b(w) \sim %\textcolor{red}{\frac{1}{N}?}
+ \frac{\delta^a_b \delta^B_A}{z-w}\,.
+\end{equation}
+
+% The BRST current now has an extra $\Tr c J I$ term. The tree-level BRST charge acts on $I$ and $J$ by gauge transformations with parameter $c$. 
+
+% The currents for the $U(F|F)$ symmetry are just $j^A_B \equiv I^A J_B$. They are $Q$-closed in the $SU(N)$ theory. In a $U(N)$ theory they would have an anomaly forcing them to be traceless and the diagonal current would be $Q$-exact. 
+
+% This sort of anomaly affects the mesonic operators 
+% \begin{equation}
+% 	E^A_B(u;z) \equiv  I^A (X + u Y)^n J_B
+% \end{equation}
+% These are $Q$-closed at tree level, but at 1-loop we can contract $I$ and $J$ to get something like $\delta^A_B \Tr \partial c (X + u Y)^n$. Furthermore,
+% $Q_0 \Tr b (X + u Y)^n = N^{-1} E^A_A(u;z)$. Hence only the traceless part of the mesons is $Q$-closed and the meson proportional to $\delta^A_B$ can be rewritten in terms of traces \al{To do: elaborate further upon this so I can see more crisply which operators are Q-closed and which fail to be}. 
+
+% The action of $Q$ on operators built from $X$ and $Y$ is unaffected by the extra flavours, so that correlation functions of 
+% $A_n$'s or determinant operators are unchanged. 
+
+There is a great deal of holographic information that can be extracted from these \al{COMPLETE}  Holographically, the presence of flavours is expected to correspond to
+the presence of space-filling branes in the bulk. The brane created by standard determinant operators could simply be superimposed to these 
+ without any effect. 
+ 
+The combined set of branes, though, admits novel deformations akin to the ones which can deform a 
+D0-D4 system to a collection of instantons on the D4 brane world-volume. We expect these to map to 
+modifications of determinant operators involving the $I$ and $J$ fields. Our objective in this section is to establish a dictionary between such modifications
+ \al{in the planar limit?} and a candidate bulk instanton. 
+
+These modifications will be a mixture of the determinant operators of the previous section and baryonic operators such as 
+\begin{equation}
+\label{eq:baryonic}
+\varepsilon_{i_1 \cdots i_N} J^{i_1}_{A_1} \cdots J^{i_n}_{A_n}
+\end{equation}
+
+However, for these to be Q-closed, we'll need for our chiral algebra to have $SU(N)$ and not $U(N)$ gauge group. A few remarks about this new chiral algebra are in order.
+
+The new OPE in the $SU(N)$ theory is modified to 
+\begin{equation}
+	Y^a_b(z) X^c_d(w) \sim \left[\frac{\delta^a_d \delta^c_b}{N}-\frac{\delta^a_b \delta^c_d}{N^2}\right]\frac{1}{z-w}
+\end{equation}
+Gauge invariant functions of $Z(z;u)=X(z)+uY(z)$ are still Q-closed as the reasoning used in the $U(N)$ case still holds. Our determinant operators fall into this category.  However, their correlation functions acquire subleading corrections
+\begin{align}
+	\Biggl<\prod_i &\det \left(m_i + Z(z_i;u_i)\right) \Biggr> = \cr &= \int d \bar \psi d \psi e^{-\frac{1}{N} \sum_{i<j} \frac{u_i-u_j}{z_i - z_j}\bar \psi_j\psi^i \, \bar \psi_i\psi^j-\frac{1}{N^2} \sum_{i<j} \frac{u_i-u_j}{z_i - z_j}\bar \psi_j\psi^j \, \bar \psi_i\psi^i + \sum_i m_i\psibar_i\psi^i }%:\,e^{\sum_i \bar \psi^i \left(m_i + X(z_i) + u_i Y(z_i) \right)\psi_i }\,:
+\end{align}
+We can account for that by acting with  
+\begin{equation}
+	e^{-\frac{1}{N^2} \sum_{i<j} \frac{u_i-u_j}{z_i - z_j}\partial_{m_i} \partial_{m_j}}
+\end{equation}
+\al{Is there a physical interpretation for this expression? It seems like one is wick contracting m's as if they were a field themselves} but this gives a change of order $1$ and does not affect the semi-classical saddle. \al{check details of this}
+
+Returning to the baryons, we can fermionize them as 
+\begin{equation}
+\varepsilon_{i_1 \cdots i_N} J^{i_1}_{A_1} \cdots J^{i_n}_{A_n} = \int d \bar \psi e^{\bar \psi J \epsilon}
+\end{equation}
+where $\epsilon^A$ are parameters. We can similarly fermionize an anti-baryon:
+\begin{equation}
+	\int d\psi e^{ \bar \epsilon I \psi}
+\end{equation}
+with parameters $\bar \epsilon_A$. 
+
+For example, the correlation function of a baryon and an anti-baryon is 
+\begin{equation}
+	\left\langle \int d \bar \psi d\psi  e^{ \bar \psi J(z) \epsilon+\bar \epsilon I(w) \psi}\right\rangle =\int d \bar \psi d\psi  e^{\frac{1}{z-w}  \bar \epsilon \epsilon \bar \psi \psi} 
+\end{equation}
+
+We can try to combine a baryon and an anti-baryon at the same point: 
+\begin{equation}
+	\int d \bar \psi d \psi e^{\bar \psi J \epsilon+\bar \epsilon I \psi}
+\end{equation}
+but there is a 1-loop anomaly proportional to $\bar \epsilon \epsilon$. We can cancel by requiring $\bar \epsilon \epsilon =0$.
+
+Such an operator can be expanded into a polynomial in $IJ$ currents, in the same way as a determinant can be expanded into traces. 
+We can also deform it to
+\begin{equation}
+	\int d \bar \psi d \psi e^{m \bar \psi \psi + \bar \psi J \epsilon+\bar \epsilon I \psi} = m^N e^{\frac{\bar \epsilon IJ \epsilon}{m}}
+\end{equation}
+More interestingly, we can consider
+\begin{equation}
+	\mathcal{O}(m,z,u,\epsilon,\bar\epsilon) \coloneqq\int d \bar \psi d \psi e^{\bar \psi \left(m + X(z) + u Y(z) \right)\psi+ \bar \psi J \epsilon+\bar \epsilon I \psi}
+\end{equation}
+interpolating between a determinant and a product of a baryon and an anti-baryon. We need again  $\bar \epsilon \epsilon =0$ in order to avoid an anomaly. These are natural candidates to describe a deformation of the bulk brane system. 
+

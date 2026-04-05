@@ -1,0 +1,189 @@
+\section{Generalizing to Symmetric and Anti-symmetric matrices}
+
+We wish to generalize the chiral algebra construction to the case where our fields are now valued in symmetric or anti-symmetric matrices.
+
+It will prove useful to construct a $\bZ_2 $ action that commutes with the tree level BRST charge $Q_0$. Depending on the symmetry properties of the matrices, the $\bZ_2$ action in question will be different. Let's explore the different cases.
+
+\begin{itemize}
+\item  $\Phi(z) \in A \otimes \bigwedge^2\bC^N \cong A \otimes \mathfrak{so}(N)$ \\
+
+We interpret these fields as living in the adjoint representation of an $SO(N)$ symmetry that has been gauged.
+Here, the transposition operation commutes with $Q_0$ for free:
+
+\begin{equation}
+    Q_0 \Phi^T = Q_0 (-\Phi) = - \Phi \Phi
+\end{equation}
+
+while
+
+\begin{equation}
+    (Q_0 \Phi)^T = (\Phi \Phi)^T = - (\Phi)^T (\Phi)^T = - \Phi \Phi \label{eq:ad_commutation_of_Phis}
+\end{equation}
+
+where the minus sign in equation \eqref{eq:ad_commutation_of_Phis} arose from commuting one $\Phi$ past the other.
+
+So we see:
+\begin{equation}
+    Q_0(\Phi)^T = (Q_0\Phi)^T 
+\end{equation}
+
+\item $\Phi(z) \in A \otimes \Sym^2\bC^N \cong A \otimes \mathfrak{sp}(N)$ \\
+
+We interpret these fields as living in the adjoint representation of an $Sp(N)$ symmetry that has been gauged. If we define our field with one index up and one down, $\Phi^1_b$, where the symplectic form $\Omega_ab$ was used to lower what naturally would've been to upper indices, then its transposition symmetry reads:
+
+\begin{equation}
+    \Phi^T = - \Omega^{-1} \Phi \Omega
+\end{equation}
+
+% {\bf It may be better to re-define $\Omega \Phi \to \Phi$ below so that $Q_0\Phi = \Phi \Phi$ and $\Phi^T = - \Omega^{-1} \Phi \Omega$.}
+
+$Q_0$ also commutes with transposition. The proof of this is completely analogous to the previous one but for some extra $\Omega$'s.
+
+% \begin{equation}
+%     Q_0 (\Phi)^T =  Q_0 \Phi = \Phi \Omega \Phi
+% \end{equation}
+
+% which equals
+
+% \begin{equation}
+%     (Q_0 \Phi)^T =  (\Phi\Omega\Phi)^T = -\Phi^T\Omega^T\Phi^T = \Phi\Omega\Phi
+% \end{equation}
+
+\item Matter Fields valued in symmetric matrices and ghosts in antisymmetric: $\Phi(z) \in \underbrace{A_0 \otimes \mathfrak{so}(N)}_{b \text{ ghosts}} \oplus \underbrace{A_1 \otimes \Sym^2\bC^N}_{Z\text{ fields}} \oplus \underbrace{A_2 \otimes \mathfrak{so}(N)}_{c\text{ ghosts}}$.\\
+
+Here we interpret the $Z$ fields as living in the symmetric representation of an $SO(N)$ gauge symmetry. In this case transposition is equivalent to multiplying ghost even elements by minus one:
+
+\begin{equation}
+    \Phi^T = (-1)^{g+1} \Phi = -c + Z - b
+\end{equation}
+
+Again, transposition commutes with $Q_0$:
+\begin{align}
+    Q_0 (\Phi)^T &= Q_0(-c+Z-b)\\
+    &= -cc+[c,Z]-[c,b]-ZZ \\
+    &= -(-c+Z-b)(-c+Z-b)\\
+    &= -(c+Z+b)^T(c+Z+b)^T\\
+    &= ((c+Z+b)(c+Z+b))^T\\
+    &= (Q_0\Phi)^T
+\end{align}
+
+% \al{Naively I would've thought that $(-1)^g$ commutes with $Q_0$ by increasing the ghost number:$Q_0(-1)^g = (-1)^g Q_0$. However, following a derivation as the one above one finds they just commute:}
+
+% \al{$Q_0 (-1)^g \Phi = Q_0(c - Z + b) 
+%  = cc - [c,Z] + [b,c] + ZZ = (-1)^g (cc + [c,Z] + [b,c] + ZZ) = (-1)^g \Phi^2 = (-1)^g Q_0 \Phi$ }
+
+% \al{I presume my naive intuition was wrong?}
+
+%In the line that follows we momentarily use the notation $(\Phi, \Phi)$ to denote the algebra product $\Phi \Phi$, and also use the compatibility between this product and ghost number $((-1)^g\Phi, (-1)^g\Phi) = (-1)^g(\Phi, \Phi) $: 
+
+%\begin{equation}
+%     (Q_0 \Phi)^T =  (\Phi, \Phi)^T = -(\Phi^T, \Phi^T) = - ((-1)^{g+1}\Phi, (-1)^{g+1}\Phi) = (-1)^{g+1}(\Phi, \Phi) 
+% \end{equation}
+
+\item Matter Fields valued in antisymmetric matrices and ghosts in $\mathfrak{sp}(N)$: {\bf With the changes I proposed in the $Sp$ gauge field case, the same definition would give matter which satisfies $\phi^T = \Omega^{-1} \phi \Omega$, so that $\Omega^{-1} \phi$ is anti-symmetric.}
+
+Using the same convention to raise and lower indices with the symplectic form, $\Omega$ as with the $Sp$ case, the transposition operation reads:
+
+\begin{equation}
+    \Phi^T = (-1)^{g+1} \Omega^{-1}\Phi\Omega
+\end{equation}
+
+$Q_0$ also commutes with this operation and the proof is identical to the previous one except for the extra $\Omega$'s.
+
+\item Mixture of $SO$ and $Sp$ fields, half-hypermultiplet matter
+
+{\bf This may require replacing $A$ with a category. It is a generalization which is also useful in discussing quivers anyway. So there are some objects $B_a$ and $A_{ab} = \mathrm{Hom}(B_b,B_a)$,
+with operations $A_{ab} \otimes A_{bc} \to A_{bc}$. The definitions of cyclic cohomology, etc. still work with minor modifications.}
+\end{itemize}
+
+
+
+An involution on $A$ extended to $A$ valued matrices $\mathfrak{gl}(N)\otimes A$ via the following
+\begin{equation}
+	(\Phi^t)_{ij} = \bar{\Phi}_{ji}
+\end{equation}
+Then, we can define the following two Lie algebra
+\begin{itemize}
+	\item Skew symmetric matrices $\mathfrak{so}_N(A)$:
+	\begin{equation}
+		\mathfrak{so}_N(A) :\{\Phi \in \mathfrak{gl}(N)\otimes A\mid \Phi^t = -\Phi\}
+	\end{equation}
+	\item Symplectic matrices $\mathfrak{sp}_N(A)$:
+		\begin{equation}
+		\mathfrak{sp}_N(A) :\{\Phi \in \mathfrak{gl}(2N)\otimes A\mid \Phi^t  = -\Omega^{-1}\Phi\Omega\}
+	\end{equation}
+\end{itemize}
+
+We can verify that if we take the involution to be trivial, this construction produce the first and second cases as above. If we take the involution to be $(-1)^g$, this construction produce the third and fourth cases as above.
+
+\paragraph{Relation with Dihedral cohomology}
+The involution on $A$ induces a $\bZ_2$ action on the Hochschild complex $A^{\otimes n}$. 
+\begin{equation}
+	\omega(a_1,\dots,a_n) = (\pm1)(\bar{a}_n,\bar{a}_{n-1},\dots, \bar{a_1})
+\end{equation}
+This action, together with the cyclic $\bZ_n$ action on $A^{\otimes n}$, forms a action of the Dihedral group $D_n = \langle t,\omega \mid t^{n} = \omega^2 =  1, \omega t \omega^{-1} = t^{-1} \rangle$ on $A^{\otimes n}$. In both the $\mathfrak{so}_N(A)$ and $\mathfrak{sp}_N(A)$ cases, we consider $D_n$ invariant multilinear maps to build single trace operators
+\begin{equation}
+	(C|\bullet,\dots,\bullet): (A[[s]]\otimes \dots\otimes A[[s]])^{D_n} \to \bC
+\end{equation}
+This identify the single trace operators with the Dihedral cohomology $HD^{\bullet}(A[[s]])$ (which depends on our choice of the involution).
+
+\subsection{Chiral algebra associated to a Calabi-Yau category}
+Our chiral algebra construction for $2$ Calabi-Yau algebra $A$ can be generalized to $2$ Calabi-Yau category $\mathcal{A}$. A $D$-dimensional Calabi-Yau category $\mathcal{A}$ (over base field $\bC$) is a $\bC$-linear category with a trace map
+\begin{equation}
+	\Tr_a: \mathrm{Hom}_{\mathcal{A}}(a,a) \to \bC[D]
+\end{equation}
+for each object $a \in \mathcal{A}$. The associated pairing
+\begin{equation}
+	(\bullet,\bullet): \mathrm{Hom}_{\mathcal{A}}(a,b)\otimes \mathrm{Hom}_{\mathcal{A}}(b,a) \to \bC[D]
+\end{equation}
+given by $(\alpha\beta) = \Tr(\alpha\beta)$ is required to be symmetric and non-degenerate. For our construction, we require that there is only a finite number of objects in the category and each $\mathrm{Hom}_{\mathcal{A}}(a,b)$ is finite dimensional.
+
+More explicitly, a $D$-dimensional Calabi-Yau category $\mathcal{A}$ is the same as the following data
+\begin{itemize}
+	\item A super algebra $A_a = A_{aa} = \mathrm{End}_{\mathcal{A}}(a)$ for each object $a$.
+	\item A $A_a-A_b$ bi-module $A_{ab} = \mathrm{Hom}_{\mathcal{A}}(a,b)$ for each pair of objects $a,b$.
+	\item A collections of maps $A_{ab}\otimes A_{bc} \to A_{ac}$ satisfying some compatibility conditions.
+	\item A trace map $\Tr: A_a \to \bC[D]$ for each object $a$, such that the pairing $(\bullet,\bullet): A_{ab}\otimes A_{ba} \to \bC[D]$ is symmetric and non-degenerate.
+\end{itemize}
+
+Then one can consider matrix fields $\Phi(z)$ valued in $\bigoplus_{a,b\in\mathcal{A}} A_{ab}$. We can define the OPE and BRST current as we did for CY algebra. However, for $SU(N)$ or $GL(N)$ matrices, this "generalization" does not gives us anything new, as we can define the algebra
+\begin{equation}
+	A[\mathcal{A}] = \bigoplus_{a,b}\mathrm{Hom}_{\mathcal{A}}(a,b)
+\end{equation}
+We can see that our chiral algebra construction for the Calabi-Yau category $\mathcal{A}$ is the same as the chiral algebra associated to the Calabi-Yau algebra $A[\mathcal{A}]$.
+
+On the contrary, the notion of Calabi-Yau category does produce us non-trivial generalization when we consider mixture of $SO$ and $Sp$ fields. 
+
+We first introduce the notion of involution on a category. An involution on a category $\mathcal{A}$ is a collection maps
+\begin{equation}
+	\alpha \in \mathrm{Hom}_{\mathcal{A}}(a,b) \to \bar{\alpha} \in  \mathrm{Hom}_{\mathcal{A}}(b,a) 
+\end{equation} 
+for each pair of objects $a,b$. It satisfy the condition that 
+\begin{equation}
+	\bar{\bar{\alpha}} = \alpha,\quad \bar{\alpha\beta} = (-1)^{|\alpha||\beta|}\bar{\beta}\bar{\alpha}
+\end{equation}
+
+Now we consider a chiral algebra with a mixture of $SO$ and $Sp$ fields. We give the set of objects of $\mathcal{A}$ two labeling $\mathbf{o}$ and $\mathbf{p}$. Then we consider the following fields
+\begin{itemize}
+    	\item For any object $a$ labeled by $\mathbf{o}$, we consider field $\Phi_{a}(z) \in \mathfrak{so}_N(A_a)$. Recall that this is given by the condition
+	\begin{equation}
+		\Phi_{a}^t = -\Phi_a
+	\end{equation}
+		\item For any object $a$ labeled by $\mathbf{p}$, we consider field $\Phi_{a}(z) \in \mathfrak{sp}_N(A_a)$. Recall that this is given by the condition
+	\begin{equation}
+		\Phi^t  = -\Omega^{-1}\Phi\Omega
+	\end{equation}
+	\item For any pair of objects $a,b$ labeled by $\mathbf{o}$, we consider a pair fields $\Phi_{ab}(z) \in \mathfrak{gl}(N)\otimes A_{ab}$ and  $\Phi_{ba}(z) \in \mathfrak{gl}(N)\otimes A_{ba}$, subject to the following equation
+	\begin{equation}
+		\Phi_{ab}^t = -\Phi_{ba}
+	\end{equation}
+	\item For any pair of objects $a,b$ labeled by $\mathbf{p}$, we consider a pair fields $\Phi_{ab}(z) \in \mathfrak{gl}(2N)\otimes A_{ab}$ and  $\Phi_{ba}(z) \in \mathfrak{gl}(2N)\otimes A_{ba}$, subject to the following equation
+	\begin{equation}
+		\Phi_{ab}^t = -\Omega^{-1}\Phi_{ba}\Omega
+	\end{equation}
+	\item For an object $a$ labeled by $\mathbf{o}$ and an object $b$ labeled by $\mathbf{p}$, we consider a pair fields $\Phi_{ab}(z) \in \mathrm{Hom}(\bC^N,\bC^{2N})\otimes A_{ab}$ and  $\Phi_{ba}(z) \in \mathrm{Hom}(\bC^{2N},\bC^N)\otimes A_{ba}$, subject to the following equation
+	\begin{equation}
+		\Phi_{ab}^t = -\Omega^{-1}\Phi_{ba}
+	\end{equation}
+	\kz{I'm confused here since the above condition is not equivalent to $\Phi_{ba}^t = -\Phi_{ab}\Omega$}
+\end{itemize}

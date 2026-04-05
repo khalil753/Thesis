@@ -1,0 +1,156 @@
+% The chiral algebras we'll consider consist of two matrix-valued fields,  $X(z),Y(z)$, with conformal weight $h=\frac{1}{2}$, with a gauged $U(N)$, $SO$ or $Sp$ symmetry. To fix ideas, in what follows we'll refer only to the $U(N)$ case, but similar considerations follow identically in all other cases.
+
+Here we give a brief review on some properties of the chiral algebras we study in the bulk of this paper, and give some remarks about their BRST cohomologies.
+
+Our chiral algebras will always consist of two matrix-valued fields,  $X(z),Y(z)$, with conformal weight $h=\frac{1}{2}$, with a gauged $U(N)$, $SO(N)$ or $Sp(N)$ symmetry. In the $U(N)$ case, $X$ and $Y$ will live in the adjoint representation, while in the $SO$ and $Sp$ chiral algebras of section \ref{sec:SO_Sp}, we'll study both the case when they live in the symmetric or antisymmetric reps for each gauge group.
+
+In all these theories, up to normalization factors, the action is given by:
+\begin{equation}
+S = N\int \dd^2 z \,\Tr X\bar{D}Y% = \int \dd^2 z \,\Tr \frac{1}{2} \omega_{\alpha\beta}Z^\alpha\bar{D} Z^\beta
+\end{equation}
+
+% with $\omega = {\,\,\,\,0 \quad 1\choose -1 \quad 0}$  and 
+where $\bar{D}$ is an anti-holomorphic covariant derivative $\bar{D} = \bar\partial + [\bar{A}, \,\cdot\,\,]$, and $\bar{A}$ the corresponding gauge field.
+
+Since the gauge field has only one spacetime component, we may gauge fix it away (i.e use the gauge fixing condition $\bar{A}=0$), which after some BRST gymnastics, leads to the action: 
+\begin{equation}\label{eq_ad:chiral algebra action}
+S = N\int \dd^2 z \,\Tr X\dbar Y  + \Tr b\dbar c
+\end{equation}
+
+Note that at this point there is no interacting term in our theory, instead the only remnant of the interaction with $\bar A$ is that we must work in BRST cohomology. 
+
+% Additionally, observe that the theory has an $SL(2,\bC)$. symmetry, which rotates $X$ and $Y$ \al{say something about $SL_{2R}$ and their holographic interpretation}:
+
+% \begin{equation}
+% \begin{pmatrix}
+% X\\
+% Y
+% \end{pmatrix}
+% \mapsto g 
+% \begin{pmatrix}
+% X\\
+% Y
+% \end{pmatrix}
+% \text{with } g\in SL_2(\bC)
+% \end{equation}
+
+The OPEs of the $U(N)$ chiral algebra are given by:
+\begin{align}\label{eq_ad:OPEs_U(N)}
+\tsr{X}{^{a}_b}(z) \tsr{Y}{^{c}_d}(z') &\sim
+\frac{1}{N}\dfrac{1}{z - z'}\; \delta^a_d \delta ^b_c  \\
+\tsr{b}{^{a}_b}(z) \,\tsr{c}{^{c}_d}(z') &\sim
+\frac{1}{N}\dfrac{1}{z - z'}\; \delta^a_d \delta ^b_c  
+\end{align}
+
+% where the $\hbar$ is introduced as a parameter that counts wick contractions. We'll sometimes use a 't Hooft parameter $ \lambda \coloneqq \hbar N $ as the wick contraction counting parameter so $\frac{1}{N}$ 
+
+% The $\hbar$ parameter is introduced to be able to distinguish the classical limit ($\hbar \rightarrow 0 $ and $N$ fixed) from the 't Hooft limit ($\hbar \rightarrow 0$ and $N \rightarrow \infty$ with 't Hooft coupling $\lambda \coloneqq \hbar N$ fixed). We elaborate on this choice of scaling in Section \ref{sec:brief_remarks_on_factors_of_hbar}. \al{maybe elaborate}
+
+Holographically, we interpret the $X,Y$ fields as living in the first boundary $\bC P^1$, and spanning the second. By the latter statement, we mean that given a linear combination
+\begin{align}
+p_1X + p_2 Y    
+\end{align}
+
+we interpret the $p_1,p_2$ coefficients as homogeneous coordinates of the second $\bC P^1$. In this way, one can define the operator
+\begin{align}\label{eq:definition_Z(z;u)}
+Z(z;u) \coloneqq X(z) + uY(z)
+\end{align}
+
+so that insertions of $Z(z;u)$\footnote{More accurately, insertions of operators which are $Q$-closed functions of $Z(z;u)$.} correspond holographically to boundary correlators with insertions at $z$ and $u$ of the respective $\bC P^1$.
+
+From the considerations of the previous section, we know there are the $SL_L(2)$ and $SL_R(2)$ symmetries of the bulk that act separately on each $\bC P^1$. In the chiral algebra, these correspond respectively, to global conformal transformations and an $SL(2)$ R-symmetry mixing $X$ and $Y$ \cite{costello2021twistedholography}
+\begin{align}\label{eq:R-symmetry}
+{X \choose Y} \mapsto 
+\begin{pmatrix}
+\alpha & \beta\\
+\gamma & \delta
+\end{pmatrix}
+{X \choose Y}; \qquad 
+\begin{pmatrix}
+\alpha & \beta\\
+\gamma & \delta
+\end{pmatrix} \in SL(2,\bC)
+\end{align}
+
+
+Expressed in terms of $Z(z;u)$, a global conformal transformations that maps $z \mapsto \frac{\delta z + \gamma}{\beta z +\alpha}$ acts on $Z$ as
+\begin{align}
+    Z(z;u) \mapsto \frac{1}{\beta z + \alpha} Z\left(\frac{\delta z + \gamma}{\beta z +\alpha};u\right)
+\end{align}
+
+Meanwhile, the R-symmetry \eqref{eq:R-symmetry} acts as
+\begin{align}
+    Z(z;u) \mapsto (\gamma u + \alpha)Z\left(z; \frac{\delta u + \beta}{\gamma u +\alpha}\right)
+\end{align}
+
+From these expressions, it is easy to see that these transformations act on $z$ and $u$ as the bulk $SL_L(2)$ and $SL_R(2)$ actions from equations \eqref{eq:SL2L_definition} and \eqref{eq:SL2R_definition}. Given this correspondence, we will henceforth refer to these chiral-algebra actions as their bulk counterparts $SL_L(2)$ and $SL_R(2)$.
+
+As a final remark, we leave note of the OPEs of the $Z(z;u)$ fields
+\begin{align}
+Z^a_b (z_1;u_1)Z^c_d(z_2;u_2) \sim \frac{1}{N} \frac{u_1-u_2}{z_1-z_2}\, \delta^a_d \delta ^b_c  
+\end{align}
+
+% This intuition finds a nice holographic correspondence with the $SL_L(2)$, \eqref{eq:SL2L_definition} and $SL_R(2)$ \eqref{eq:SL2R_definition} actions of the previous section. More specifically, the $SL_2(\bC)$ of global conformal transformations of the chiral algebra with the $SL_L(2)$ action on the bulk, while the $SL_2(\bC)$ R-symmetry\footnote{This symmetry is a remnant of the physical theory's R-symmetry \cite{costello2021twistedholography}.} mixing $X$ and $Y$:
+% \begin{align}
+% {X \choose Y} \mapsto \begin{pmatrix}
+% \alpha &\beta\\
+% \gamma & \delta
+% \end{pmatrix} {X \choose Y}; \quad \begin{pmatrix}
+% \alpha &\beta\\
+% \gamma & \delta
+% \end{pmatrix}\in SL_2(\bC)
+% \end{align}
+
+% As $N$ goes to infinity, we'll take $\hbar$ to scale as  $1/N$ so that our OPE's have the appropriate $1/N$ scaling. \al{is there a more pedagogical or cleaner way to justify this? why is this the appropriate scaling?.}
+
+
+\subsection{An easy way to build Q-closed operators}
+
+The BRST transformation of our fields are:
+\begin{align}
+&Q X = [c,X] \label{eq_ad:QX}\\
+&Q Y = [c,Y] \label{eq_ad:QY}\\
+&Q c = \frac{1}{2}[c,c] = cc \label{eq_ad:Qc}\\
+&Q b = [c,b] + [X,Y] \label{eq_ad:Qb}
+\end{align}
+
+which are generated by the BRST charge:
+\begin{align}\label{eq_ad:BRST_charge}
+Q &= N\oint  \dd z \,\Tr c[X,Y] + \frac{1}{2} \Tr b[c,c]
+\end{align}
+
+Given these transformations, one would naively expect that gauge invariant functions of $X$ and $Y$ would be an easy guess for $Q$-closed operators. Perhaps counter-intuitively, this expectation is wrong. To illustrate the point, let's take as an example the normal ordered operator $\mathcal{O}(z)=\Tr XYXY(z)$. We introduce momentarily a factor of $\hbar$ in propagators to keep track of wick contractions. The BRST action $[Q,\mathcal{O}]$ can be calculated knowing $Q$, \eqref{eq_ad:BRST_charge}, knowing the OPEs, \eqref{eq_ad:OPEs_U(N)}, and going through standard free 2d CFT calculations:
+\begin{align}
+[Q,\Tr XYXY(z)] &= \oint \frac{\dd z'}{2\pi i} \, \frac{1}{\hbar}\Tr c[X,Y](z')\, \Tr XYXY(z) \nonumber\\
+&= \oint \frac{\dd z'}{2\pi i} \, \frac{1}{\hbar}\wick{\Tr c[X,\c1 Y](z')\, \Tr \c1 XYXY(z)} + \dots\text{(other one-wick-contraction terms)}+\nonumber\\
+&\quad \oint \frac{\dd z'}{2\pi i} \, \frac{1}{\hbar}\wick{\Tr c[\c2 X,\c1 Y](z')\, \Tr \c1 X \c2 YXY(z)}+ \dots\text{(other two-wick-contraction terms)}\nonumber\\
+&= 0 + 2 \hbar (\partial cYX - \partial cXY)
+\end{align}
+
+% \begin{align}
+% [Q,\Tr X^3Y(z)] &= \oint \frac{\dd z'}{2\pi i} \, \frac{1}{\hbar}\Tr c[X,Y](z')\, \Tr XYXY(z) \nonumber\\
+% &= \oint \frac{\dd z'}{2\pi i} \, \frac{1}{\hbar}\wick{\Tr c[X,\c1 Y](z')\, \Tr \c1 XYXY(z)} + \dots\text{(other one-wick-contraction terms)}+\nonumber\\
+% &\quad \oint \frac{\dd z'}{2\pi i} \, \frac{1}{\hbar}\wick{\Tr c[\c2 X,\c1 Y](z')\, \Tr \c1 X \c2 YXY(z)}+ \dots\text{(other two-wick-contraction terms)}\nonumber\\
+% &= 0 + 2 \hbar (\partial cYX - \partial cXY)
+% \end{align}
+
+At tree level indeed we get that the action of $Q$ is 0. However, we see that quantum corrections in the form of a two-contraction term spoil the $Q$-closedness. This makes the problem of finding $Q$-closed operators somewhat non-trivial. There is however an obvious family of such operators: any gauge invariant function $f(X)$ of the $X$ field alone must be $Q$-closed since in
+
+\begin{equation}
+[Q,f(X)] \propto \int \dd z' \, \wick{\Tr c[X,\c1 Y](z')\, f(\c1 X)}\nonumber
+\end{equation}
+one cannot have more than one wick contraction.
+
+Moreover, the $SL_R(2)$ symmetry \eqref{eq:R-symmetry} commutes with $Q$ so we can use it to rotate $X(z) \mapsto Z(z;u) = X(z)+uY(z) $ and $f(Z)$ will still be $Q$-closed. The determinant operators studied in this paper are of the class $f(Z(z;u))$.
+
+% \subsection{Brief remarks on factors of \texorpdfstring{$\hbar$}{hbar}}\label{sec:brief_remarks_on_factors_of_hbar}
+
+% Throughout this work, we introduce additional factors of $\hbar$ compared to the previous literature \cite{costello2021twistedholography},\cite{giant_gravitons_kasia}. In particular, not only OPEs but the argument of the determinant operators (Section \ref{sec:defining_determinants}) and baryons (Section \ref{sec:with_fundamentals_come_baryons}) will carry $\frac{1}{\hbar}$ factors
+% \begin{align}
+% \det\left(\frac{1}{\hbar}Z(z;u)\right) \qquad \varepsilon_{i_1\cdots i_N}\frac{J^{i_1}}{\hbar}\cdots\frac{J^{i_N}}{\hbar}
+% \end{align}
+
+% These factors, allow us to distinguish between the classical limit $\hbar \rightarrow 0$ and the 't Hooft limit $\hbar \rightarrow 0$ \emph{and} $N\rightarrow \infty$... \al{Elaborate}
+
+
+% To the unwarned reader may seem an arbitrary cause of clutter

@@ -1,0 +1,164 @@
+In Section \ref{sec:planar_symmetry_algebra} we defined the expression for the planar action of modes $O_{n;C}$ on a tensor product of fields. In this appendix we provide a more detailed expression for said action \al{improve}. We noted that the planar action is a polynomial in the 't Hooft coupling $\lambda$. 
+\begin{align}
+[O_{n;C} \Phi(s_1)\otimes \cdots\Phi(s_k)] &= O^{(0)}_{n;C}(\Phi(s_1)\otimes \cdots\Phi(s_k)) + \lambda O^{(1)}_{n;C}(\Phi(s_1)\otimes \cdots\Phi(s_k)) +\cdots\\
+&+ \lambda^m O^{(m)}_{n;C}(\Phi(s_1)\otimes \cdots\Phi(s_k))
+\end{align}
+where the $O^{(m)}_{n;C}$ contains $m+1$ wick contractions and is given by
+\begin{align}
+&O^{(m)}_{n;C},(\Phi(s_1) \otimes \cdots \otimes \Phi(s_{m+1})) = \nonumber\\
+&\oint \frac{dz}{2 \pi i} z^n \left(C|\Phi(z+s),\cdots, \frac{\eta^{(1)}_{m+1}}{z+s-s_{m+1}},\cdots,\frac{\eta^{(1)}_{1}}{z+s-s_{1}}\right) \eta^{(2)}_1 \otimes \cdots \eta^{(2)}_{m+1}\label{eq:planar_action_m_contractions_appendix}
+\end{align}
+
+% in particular, the case with two wick contractions reads
+% \begin{equation}\label{eq:planar_action_2_contractions}
+% O^{(1)}_{n;C}(\Phi(s_1) \otimes \Phi(s_{2})) = \oint \frac{dz}{2 \pi i} z^n \left(C|\Phi(z+s),\cdots, \frac{\eta^{(1)}_{2}}{z+s-s_{2}},\frac{\eta^{(1)}_{1}}{z+s-s_{1}}\right) \eta^{(2)}_1 \otimes \eta^{(2)}_{2}
+% \end{equation}
+
+Here we provide a different expression for the contour integral of the RHS of \eqref{eq:planar_action_m_contractions_appendix}. It proves useful to rename the $s$ variables to keep track of the slot they belong to. We'll refer to them as $l_i$, where $l_i$ is the variable associated to the $i$th  slot in $(C|...)$ counting from right to left. In this way, expression \eqref{eq:planar_action_m_contractions_appendix} becomes
+\begin{align}\label{eq:planar_action_m_contractions_with_ls}
+&O^{(m)}_{n;C},(\Phi(s_1) \otimes \cdots \otimes \Phi(s_{m+1})) =\nonumber\\
+&\oint \frac{dz}{2 \pi i} z^n \left(C|\Phi(z+l_{|C|}),\cdots, \frac{\eta^{(1)}_{m+1}}{z+l_{m+1}-s_{m+1}},\cdots,\frac{\eta^{(1)}_{1}}{z+l_1-s_{1}}\right) \eta^{(2)}_1 \otimes \cdots \eta^{(2)}_{m+1}
+\end{align}
+To provide an expression for this contour integral we note that integrals of the form
+\begin{align}
+\oint dz \frac{f(z)}{(z-z_1)(z-z_2)\cdots(z-z_m)}
+\end{align}
+where all poles are enclosed by the contour, can be expressed in terms of a ratio of Vandermonde-like determinants
+\begin{align}
+\int dz \frac{f(z)}{(z-z_1)(z-z_2)\cdots(z-z_m)} = \frac{D_m(f(z))}{D_m(z^{m-1})}
+\end{align}
+
+With $D_{m+1}(f(z))$ the determinant
+\begin{align}
+D_{m+1}(f(z)) \equiv 
+\begin{vmatrix}
+     & f(z_m) & z_m^{m-2} & z_m^{m-3} & \cdots & z_m & 1\\
+     & f(z_{m-1}) & z_{m-1}^{m-2} & z_{m-1}^{m-3} & \cdots & z_{m-1} & 1\\
+     & \vdots &           &\ddots     &        &     & \vdots\\
+     & f(z_1) & z_1^{m-2} & z_1^{m-3} & \cdots & z_1 & 1
+\end{vmatrix}
+\end{align}
+
+We will call this ratio $R_m(f(z)) \equiv \frac{D_{m+1}(f(z))}{D_{m+1}(z^{m-1})}$. In \eqref{eq:planar_action_m_contractions_with_ls} the corresponding $f(z)$ is
+\begin{align}
+f(z) = z^n \Phi(z+l_{|C|})\otimes\cdots\otimes \Phi(z+l_{m+2})
+\end{align}
+and the poles are at $z_i = s_i - l_i$ for $i=1,..,m+1$
+Therefore, after performing the contour integral we get
+\begin{align}
+&O^{(m)}_{n;C},(\Phi(s_1) \otimes \cdots \otimes \Phi(s_{m+1})) =\nonumber\\
+&\left(C|R_m\left(z^n \Phi(z+l_{|C|}),\cdots, \Phi(z+l_{m+2})\right), \eta^{(1)}_{m+1},\cdots,\eta^{(1)}_{1}\right) \eta^{(2)}_1 \otimes \cdots \eta^{(2)}_{m+1}
+\end{align}
+
+To give a more concrete idea of the meaning of this expression, let's give an example with two wick contractions and and a $C$ that takes three arguments, $|C| = 3$. This action is given by
+\begin{align}
+&O^{(1)}_{n;C},(\Phi(s_1) \otimes \Phi(s_{2})) =\nonumber\\
+&\left(C|R_2\left(z^n \Phi(z+l_{3})\right), \eta^{(1)}_{2},\eta^{(1)}_{1}\right) \eta^{(2)}_1 \otimes \eta^{(2)}_{2}
+\end{align}
+with
+\begin{align}
+R_2(z^n\Phi(z+l_{3})) &= \frac{
+\begin{vmatrix}
+(s_2-l_2)^n\Phi(s_2-l_2+l_{3}) & \quad 1\\
+(s_1-l_1)^n\Phi(s_1-l_1+l_{3}) & \quad 1
+\end{vmatrix}
+}{
+\begin{vmatrix}
+s_2-l_2 & \quad 1\\
+s_1-l_1 & \quad 1
+\end{vmatrix}
+}\\
+&=\frac{(s_2-l_2)^n\Phi(s_2-l_2+l_{3}) - (s_1-l_1)^n\Phi(s_1-l_1+l_{3})}{(s_2-l_2)- (s_1-l_1)} 
+\end{align}
+
+The planar action of single trace modes on mesons and of mesons on mesons can be similarly expressed in terms of $R_m$. We'd find correspondingly
+\begin{align}
+&O^{(m)}_{n;C},(I(s_0)\otimes\Phi(s_1) \otimes \cdots \otimes J(s_{m+2})) =\nonumber\\
+&I(s_0)\otimes\left(C|R_m\left(z^n \Phi(z+l_{|C|}),\cdots,\Phi(z+l_{m+2})\right), \eta^{(1)}_{m+1},\cdots,\eta^{(1)}_{1}\right) \eta^{(2)}_1 \otimes \cdots \eta^{(2)}_{m+1} \otimes J(s_{m+2})
+\end{align}
+and
+\begin{align}
+&O^{(m)}_{n;P}(I(s_1)\otimes\Phi(s_2) \otimes \cdots \otimes J(s_{m+2})) =\nonumber\\
+&I(s_1)\otimes\left(C|R_m\left(z^n I(z+l_{|C|}),\cdots,\Phi(z+l_{m+2})\right), \eta^{(1)}_{m+1},\cdots,\mu^{(1)}_{1}\right) \mu^{(2)}_1 \otimes \cdots \eta^{(2)}_{m+1} \otimes J(s_{m+1})
+\end{align}
+
+% i.e. 
+% \begin{equation}
+%     \Phi(s_1) \otimes \cdots \otimes \Phi(s_{m+1}) \to \sum_{n_i|n=m+\sum_i n_i}\left(C|\Phi(s),\cdots, E^{(1)}_{n_{m+1}},\cdots,E^{(1)}_{n_{1}}\right) E^{(2)}_{n_{1}} \otimes \cdots E^{(2)}_{n_{m+1}}
+% \end{equation}
+% gives the action of $O^{(m)}_{n;C}$.
+
+% Recall that at the tree-level the action of $O_{C,n}$ on products of fields could be determined by knowing its action on a single field $\Phi(s)$. Generalizing to higher products through the leibniz rule. Something analogous happens at at higher orders in Wick contractions. Say we know the term of the action of $O_{C,n}$ on $\Phi^2$ coming from 2 Wick contractions. We'll denote it by $[O_{C,n},\Phi^2]^{(2)}$. 
+
+% The planar complex can be studied at fixed number of wick contractions. That is, for a given $O_{C,n}$ we see that the action on a product of fields $\Phi^m$ decomposes by number of Wick contractions
+
+% For this purpose, we first study the action of a mode $O_{n} \equiv \int dz \,z^n\, \Phi(z+s_1)\ot\Phi(z+s_2)\ot\dots\ot\Phi(z + s_l)$ on a collection of fields $\Phi(u_1)\ot...\ot\Phi(u_l)$ \al{Maybe I should not call these derivative symbols $u$}:
+
+% \begin{align}
+% &[O_n, \Phi(u_1)\ot...\Phi(u_l)] =\nonumber\\
+% &\int dz\, \frac{z^n}{z + s_l -u_1} \Phi(z+s_1)\ot\dots\ot\Phi(z + s_{l-1})\ot\eta_1\ot\Phi(u_2)\ot...\Phi(u_l)+\nonumber\\
+% &+ \frac{z^n}{(z+s_l-u_1)(z+s_{l-1}-u_2)} \Phi(z+s_1)\ot\dots\ot\Phi(z + s_{l-2})\ot\eta_2^{(1)}\ot\eta_1\ot\eta_2^{(2)}\ot\Phi(u_2)\ot...\Phi(u_l)+\nonumber\\
+% & +\dots \text{(further contractions)}
+% \end{align}
+
+% One can find a closed form expression for the above integrals in terms of a ratio of Vandermonde-like determinants, by noting:
+
+% \begin{align}
+%     \int dz \frac{f(z)}{(z-z_1)(z-z_2)\cdots(z-z_m)} = \frac{D_m(f)}{D_m(z^{m-1})}
+% \end{align}
+
+% Where $D_m(f)$ is a determinant that depends on the function $f$:
+
+% \begin{align}
+% D_m(f) \equiv 
+% \begin{pmatrix}
+%      & f(z_m) & z_m^{m-2} & z_m^{m-3} & \cdots & z_m & 1\\
+%      & f(z_{m-1}) & z_{m-1}^{m-2} & z_{m-1}^{m-3} & \cdots & z_{m-1} & 1\\
+%      & \vdots &           &\ddots     &        &     & \vdots\\
+%      & f(z_1) & z_1^{m-2} & z_1^{m-3} & \cdots & z_1 & 1
+% \end{pmatrix}
+% \end{align}
+
+% We will call this ratio $R_m(f) \equiv \frac{D_m(f)}{D_m(z^{m-1})}$
+
+
+% \al{Maybe one could worry that these fractions od $D_m(...)/D_m(...)$ are not well defined power series on the $s$'s. However, it turns out al the terms going as powers of $1/s$'s cancel, leaving us with a well defined power series. Maybe it's worth remarking that.} So, focusing on terms with a fixed number of contractions, the expression for the action of $O_n$ on $\Phi^{\ot l}$ with $m$ contractions becomes:
+
+% \begin{align}
+% &R_m(z^n \Phi(z-s_1)\ot\dots\ot\Phi(z-s_{l-m}))\ot\nonumber\\
+% &\qquad\quad\ot\eta^{(1)}_m\ot\eta^{(1)}_{m-1}\ot\dots\ot\eta^{(1)}_2\ot\eta_1\ot\eta^{(2)}_2\ot\dots\ot\eta_m^{(2)}\ot\nonumber\\
+% &\qquad\qquad\qquad\Phi(u_{m+1})\ot\dots\ot\Phi(u_{l})
+% \end{align}
+
+% Where the poles in the $D_m$ determinants are at $z_i = u_i-s_{l-i+1} $
+
+% We will sometimes write this expression with the very lossy notation \al{I'm meditating whether I will, but at least it's a readable expression}:
+
+% \begin{align}
+% R_m(z^n\Phi^{\ot l-m})\ot\eta^{(1)\ot m}\ot\eta^{(2)\ot m}\ot \Phi^{\ot l-m} 
+% \end{align}
+
+% So now, if we act with the mode $O_{C;n} = \frac{1}{\hbar}\int dz z^n (C|\Phi(z+s_1),\dots,\Phi(z+s_l))$ on the product of fields of fields $\Phi(u_1)\ot...\Phi(u_l)$, we get:
+
+% \begin{align}
+% [O_{C;n},\Phi^{\ot l}] = \sum_{m=1}^l \lambda^{m-1} \left(C\left| R_m(z^n\Phi^{\ot l-m})\ot\eta^{(1)\ot m}\right.\right)\eta^{(2)\ot m}\ot \Phi^{\ot l-m} 
+% \end{align}
+
+% \textbf{Closed String modes on Mesons:}
+% \begin{align}
+% [O_{C;n}, I\ot\Phi^{\ot l}\ot J] = \pm \sum_{m=1}^{l}\lambda^{m-1} I\ot \left(C\left| R_m(z^n\Phi^{\ot l-m})\ot\eta^{(1)\ot m}\right.\right)\eta^{(2)\ot m}\ot \Phi^{\ot l-m} \ot J
+% \end{align}
+
+% \textbf{Meson modes on Mesons:} ($O_{p;n} = \int dz z^n \left(p|I,\Phi^{\ot l},J\right) $)
+
+% \begin{align}
+% [O_{p;n}, I\ot\Phi^{\ot l}\ot J] &= \sum_{m=0}^{l}\lambda^{m} \left(p\left| R_{m+1}(z^nI\ot\Phi^{\ot l-m})\ot\eta^{(1)\ot m}\ot q^{(1)}\right.\right)q^{(2)}\ot\eta^{(2)\ot m}\ot \Phi^{\ot l-m} \ot J\nonumber\\
+% &\qquad+ \lambda^{m+1} \left(p\left| R_{l+2}(z^n)q_2^{(2)}\ot\eta^{(1)\ot m}\ot q_1^{(1)}\right.\right)q_1^{(2)}\ot\eta^{(2)\ot m}\ot \Phi^{\ot l-m} \ot q_2^{(1)}\nonumber\\
+% &\pm\sum_{m=0}^{l}\lambda^{m} I\ot\Phi^{l-m}\eta^{(1)\ot m}\ot q^{(1)}\left(p\left|q^{(2)}\ot\eta^{(2)\ot m} \ot R_{m+1}(z^n\Phi^{\ot l-m}\ot J)\right.\right)\nonumber
+% \end{align}
+
+% \textbf{Meson modes on Closed String:}
+
+% \begin{align}
+% [O_{p;n}, \left(C\left|\Phi^{\ot l}\right.\right)] = \sum_{i=1}^l\sum_{m=1}^{l-i+1}\pm \lambda^{m-1} \left(p\left| R_m(z^n I\ot \Phi^{\ot l-m})\ot\eta^{(1)\ot m}\left(C\left|\eta^{(2)\ot m}\ot \Phi^{\ot l-m} \right.\right)\ot\Phi^{\ot i} \ot J\right.\right)
+% \end{align}

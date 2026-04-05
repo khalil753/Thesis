@@ -1,0 +1,251 @@
+In this appendix, we show the in-detail calculation of expectation values of products of determinant operators, using the Hubbard-Stratonovich transformation and the saddle point approximation. We'll do this for both gauge groups $SO(N)$ and $Sp(N)$, and for both $Z$ symmetric and antisymmetric for each gauge group. The OPE's for the theories in question are
+\begin{equation}\label{eq:Z_OPE}
+    Z(z ; u)^{ab} Z(z' ; u')^{cd} \sim \begin{cases}
+    -\dfrac{1}{N}\dfrac{u - u'}{z - z'}\;\dfrac{\delta^{ac}\delta^{bd} \pm \delta^{ad}\delta^{bc}}{2} & \text{for $SO(N)$}\\[9pt]
+    \,\,\,\,\dfrac{1}{N}\dfrac{u - u'}{z - z'}\; \dfrac{\Omega^{ac}\Omega^{bd} \pm \Omega^{ad}\Omega^{bc}}{2} & \text{for $Sp(N)$}
+    \end{cases}
+\end{equation}
+where $\pm$ is plus for $Z$ symmetric and minus when antisymmetric. We also chose a different sign in front of the OPE for each gauge group. This decision is merely cosmetic, as it guarantees the expression for saddle point equation we find below are the same for all chiral algebras.
+
+The determinant operators are constructed from fields $\psi^a_i$ with an extra index $i$. As mentioned in Section \ref{subsec:dets_SO_Sp}, we interpret this to mean that the determinant brane is now a stack with, say, $k$ branes and where $i$ is its Chan-Paton index. In very explicit detail, the determinant operators we study in this appendix are of the form
+\begin{align}
+&\int [d\psi] \,\exp\biggl(\frac{1}{2}\psi_{ai}m^{ij}\delta^{ab}\psi_{bj} + \frac{1}{2}\psi_{ai}Z^{ab}P^{ij}\psi_{bj}\biggr)\,\, \text{ for gauge group $SO$}\\
+&\int [d\psi] \,\exp\biggl(\frac{1}{2}\psi_{ai}m^{ij}\Omega^{ab}\psi_{bj} + \frac{1}{2}\psi_{ai}Z^{ab}P^{ij}\psi_{bj}\biggr) \text{ for gauge group $Sp$}
+\end{align}
+
+% \begin{align}
+% \int [d\psi] \,\exp\biggl(\frac{1}{2}\psi_{ai}m^{ij}\delta^{ab}\psi_{bj} + \frac{1}{2}\psi_{ai}Z^{ab}\delta^{ij}\psi_{bj}\biggr)&\text{ for gauge group } SO \text{ and $Z$ antisymmetric}\\
+% \int [d\psi] \,\exp\biggl(\frac{1}{2}\psi_{ai}m^{ij}\Omega^{ab}\psi_{bj} + \frac{1}{2}\psi_{ai}Z^{ab}\Omega^{ij}\psi_{bj}\biggr) &\text{ for gauge group } Sp \text{ and $Z$ symmetric}\\
+% \int [d\psi] \,\exp\biggl(\frac{1}{2}\psi_{ai}m^{ij}\delta^{ab}\psi_{bj} + \frac{1}{2}\psi_{ai}Z^{ab}\delta^{ij}\psi_{bj}\biggr)&\text{ for gauge group } SO \text{ and $Z$ symmetric}\\
+% \int [d\psi] \,\exp\biggl(\frac{1}{2}\psi_{ai}m^{ij}\Omega^{ab}\psi_{bj} + \frac{1}{2}\psi_{ai}Z^{ab}\Omega^{ij}\psi_{bj}\biggr) &\text{ for gauge group } Sp \text{ and $Z$ antisymmetric}
+% \end{align}
+
+where $m^{ij}$ is antisymmetric (respectively, symmetric) for the gauge group $SO$ (respectively, $Sp$). Similarly, for $Z$ symmetric, the bilinear form $P^{ij}$ must be antisymmetric and we set it to the symplectic form $\Omega^{ij}$ without loss of generality. In the case of $Z$ antisymmetric, we instead set $P^{ij} = \delta^{ij}$. 
+We will treat all cases in parallel by expressing all of the above as
+\begin{align}
+\int [d\psi] \,\exp\biggl(\frac{1}{2}\psi_{ai}m^{ij}\tsr{\psi}{^a_j} + \frac{1}{2}\psi_{ai}Z^{ab}\tsr{\psi}{_b^i}\biggr)
+\end{align}
+
+However, one must keep careful track of which bilinear form one is using to raise and lower the different indices.
+
+Now we proceed to calculate expectation value of their product:
+
+\begin{align}\label{eq:prods_of_dets_SO_Sp}
+\biggl< \prod_\alpha :\int [d\psi_\alpha] \,\exp\biggl(\frac{1}{2}\psi_{\alpha ai}\tsr{m}{_\alpha^{ij}}\tsr{\psi}{_\alpha^a_j} + \frac{1}{2}\psi_{\alpha ai}Z_\alpha^{ab}\tsr{\psi}{_\alpha_b^i}\biggr): \biggr>
+\end{align}
+% \biggl<\prod_\alpha \mathcal{O}_\alpha\biggr> = \
+where  $Z_\alpha\coloneqq Z(z_\alpha,u_\alpha)$.
+
+\subsection{Wick Contracting the \texorpdfstring{$Z$}{Z} fields}
+
+The first step is to perform the wick contractions of the $Z$ fields in Eq \eqref{eq:prods_of_dets_SO_Sp}. To do so, we rewrite the interaction between the $Z$ and $\psi$ fields in Eq. \eqref{eq:prods_of_dets_SO_Sp} as:
+
+\begin{equation}
+Z_\alpha^{ab} \tensor{J}{^\alpha_a_b} %  + \frac{\tensor{\psi}{_\alpha_a} \tensor{m}{_\alpha} \tensor{\psi}{_\alpha^a}}{2}
+\end{equation}
+
+where
+\begin{equation}\label{eq:J}
+    J_{\alpha a b} \coloneqq \frac{\tensor{\psi}{_\alpha_a_i} \tensor{\psi}{_\alpha_b^i}}{2}
+\end{equation}
+
+Wick contracting the $Z$'s in these products of exponentials we get:
+
+\begin{align}
+\biggl<\prod_\alpha:&\exp\left(Z_\alpha^{ab} J^\alpha_{ab} + \frac{\tensor{\psi}{_\alpha_a_i} \tensor{m}{_\alpha^{ij}} \tensor{\psi}{_\alpha^a_j}}{2}\right): \biggr>=\\
+&= \exp\left(\sum_{\alpha \neq \beta} \frac{1}{2}J^\alpha_{ab} \left\langle Z_\alpha^{ab}  Z_\beta^{cd} \right\rangle J^\beta_{cd} + \sum_\alpha\frac{\tensor{\psi}{_\alpha_a_i} \tensor{m}{_\alpha^{ij}} \tensor{\psi}{_\alpha^a_j}}{2}\right)\nonumber\\
+&\;\;\vdots\nonumber\\
+&= \exp\left(\mp\frac{1}{2N} \sum_{\alpha\neq\beta} \frac{z_\alpha -z_\beta}{u_\alpha - u_\beta}J^\alpha_{ab} J^{\beta a b} + \sum_\alpha \frac{\tensor{\psi}{_\alpha_a_i} \tensor{m}{_\alpha^{ij}} \tensor{\psi}{_\alpha^a_j}}{2}\right) 
+\end{align}
+where the $-$ is for the $SO$ chiral algebras and $+$ for the $Sp$ ones.
+
+Defining $d_{\alpha\beta} \coloneqq \frac{z_\alpha -z_\beta}{u_\alpha - u_\beta}$ and plugging back the expression for $J$ from Eq \eqref{eq:J}, we conclude that the problem of calculating expectation values of determinant operators reduces to the problem of calculating the partition function of a fermionic theory:
+% \left\langle\prod_\alpha :\pf( Z_\alpha +m_\alpha):\right\rangle = 
+\begin{equation}
+\int [\dd\psi\dd\psibar] \,e^{S_F}
+\end{equation}
+
+with $S_F$ is defined as
+
+\begin{equation}
+    S_F \coloneqq \mp\frac{1}{2N}\sum_{\alpha\neq\beta} d_{\alpha\beta}\frac{\tensor{\psi}{_\alpha_a_i}  \tensor{\psi}{_\alpha_b^i}}{2} \frac{\tensor{\psi}{_\beta^a_j}\tensor{\psi}{_\beta^b^j}}{2} + \sum_\alpha \frac{\tensor{\psi}{_\alpha_a_i} \tensor{m}{_\alpha^{ij}} \tensor{\psi}{_\alpha^a_j}}{2}
+\end{equation}
+
+To remove the clutter caused by the myriad of indices of the quartic term, we introduce a couple definitions. First, we leave the contraction of the gauge indices $a/b$ implicit by defining a bilinear product $(\cdot)$
+\begin{align}
+\mp\frac{1}{2N}\sum_{\alpha\neq\beta} d_{\alpha\beta}\frac{\tensor{\psi}{_\alpha_a_i}  \tensor{\psi}{_\alpha_b^i}}{2} \frac{\tensor{\psi}{_\beta^a_j}\tensor{\psi}{_\beta^b^j}}{2} &= \mp\frac{1}{2N}\sum_{\alpha\neq\beta} d_{\alpha\beta}\left(-\frac{\tensor{\psi}{_\alpha_a_i}\tensor{\psi}{_\beta^a_j}}{2} \frac{\tensor{\psi}{_\alpha_b^i}\tensor{\psi}{_\beta^b^j}}{2} \right)\nonumber\\
+&= \pm\frac{1}{2N}\sum_{\alpha\neq\beta} d_{\alpha\beta}\frac{(\tensor{\psi}{_\alpha_i}\cdot\tensor{\psi}{_\beta_j})}{2} \frac{(\tensor{\psi}{_\alpha^i}\cdot\tensor{\psi}{_\beta^j})}{2}\nonumber\\
+&= -\frac{1}{2N}\sum_{\alpha\neq\beta} d_{\alpha\beta}\frac{(\tensor{\psi}{_\alpha_i}\cdot\tensor{\psi}{_\beta_j})}{2} \frac{(\tensor{\psi}{_\beta^j}\cdot\tensor{\psi}{_\alpha^i})}{2} \label{eq:manipulating_quartic_fermions}
+\end{align}
+
+The definition of $(\cdot)$ naturally depends on the gauge group under consideration:
+\begin{align}\label{eq:cdot_def}
+    \psi \cdot \psi \coloneqq \psi_a\psi^a = \begin{cases}
+        \psi_a \delta^{ab} \psi_b \qquad& \text{for SO}\\
+        \psi_a \Omega^{ab} \psi_b \qquad& \text{for Sp}
+    \end{cases}
+\end{align}
+
+The second notation change will be to define new indices $I, J$ that subsume both the $i,j$ and the $\alpha, \beta$ indices:
+\begin{equation}
+    I \coloneqq (i,\alpha), \qquad J \coloneqq (j,\beta)
+\end{equation}
+
+So that the fermionic action takes the form:
+\begin{align}\label{eq:fermion_action}
+    S_F &= -\frac{1}{2N}\sum_{\substack{I,J \\ \alpha\neq\beta}} d_{IJ}\frac{\psi_I\cdot\psi_J}{2} \frac{\psi^J\cdot\psi^I}{2} + \sum_\alpha \frac{\tensor{\psi}{_\alpha_a_i} \tensor{m}{_\alpha^{ij}} \tensor{\psi}{_\alpha^a_j}}{2} \\
+\end{align}
+
+In doing this change one must keep in mind that, 1) the summation over $I, J$ is s.t. they have $\alpha\neq\beta$, and 2) that $d_{IJ} = d_{\alpha\beta}$. \\
+
+% Before proceeding to perform the Hubbard-Stratonovich transformation, it is worth mentioning that the $(\cdot)$ operation we just defined turns out to be anti-symmetric for SO and symmetric for Sp; this will end up defining the symmetry properties of the indices of the bosonic fields that will be introduced in the following section.
+
+\subsection{Applying the Hubbard-Stratonovich transformation}
+
+By integrating in a $\rho$ field into the action, we may remove the quartic``$\psi$-$\psi$" interaction and re-express it as an interaction mediated through a bosonic $\rho$ field: 
+\begin{align}
+S_F \rightarrow S_{HS} &= \sum_{\substack{I,J \\ \alpha\neq\beta}} \frac{N}{d_{IJ}} \frac{\rho_{IJ}\rho^{JI}}{2} - \frac{d_{IJ}}{2N}\frac{(\psi_I \cdot \psi_J)}{2} \frac{(\psi^J \cdot \psi^I)}{2}  + \sum_\alpha \frac{\tensor{\psi}{_\alpha_a_i} \tensor{m}{_\alpha^{ij}} \tensor{\psi}{_\alpha^a_j}}{2} 
+\end{align}
+
+which after making the shift $\rho_{IJ} \mapsto \rho_{IJ} + \frac{d_{IJ}}{N}\frac{(\psi_{I} \cdot \psi_J)}{2}$, becomes: 
+\begin{align}
+ S_{HS} &\rightarrow  \sum_{\substack{I\,J\\\alpha\neq\beta}}  \frac{N}{d_{IJ}} \dfrac{(\rho_{IJ} + d_{IJ}\frac{(\psi_{I} \cdot \psi_J)}{2N})(\rho^{JI} + d_{JI}\frac{(\psi^{J} \cdot \psi^I)}{2N})}{2} - \frac{d_{IJ}}{2N}\frac{(\psi_I \cdot \psi_J)}{2} \frac{(\psi^J \cdot \psi^I)}{2}  +\nonumber\\
+&\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad   + \sum_\alpha \frac{\tensor{\psi}{_\alpha_a_i} \tensor{m}{_\alpha^{ij}} \tensor{\psi}{_\alpha^a_j}}{2} \nonumber\\
+ &= \sum_{\substack{I\,J\\\alpha\neq\beta}} \frac{N}{d_{IJ}} \frac{\rho_{IJ}\rho^{JI}}{2} + \sum_{\substack{I\,J\\\alpha\neq\beta}} \rho^{IJ}\;\frac{\psi_I \cdot \psi_J}{2} + \sum_\alpha \frac{\tensor{\psi}{_\alpha_a_i} \tensor{m}{_\alpha^{ij}} \tensor{\psi}{_\alpha^a_j}}{2}\nonumber\\
+ &= \sum_{\substack{I\,J\\\alpha\neq\beta}} \frac{N}{d_{IJ}} \frac{\rho_{IJ}\rho^{JI}}{2} + \sum_{I,J} \rho^{IJ}\;\frac{\psi_I \cdot \psi_J}{2}
+\end{align}
+
+Where in the last line we absorbed the mass term into the definition of $\rho$ by setting:
+\begin{equation}
+    \tensor{\rho}{^\alpha^i^\alpha^j} \coloneqq \tensor{m}{_\alpha^{ij}}
+\end{equation}
+
+for those $I, J$ that have $\alpha=\beta$.\\
+
+Observe that the matrix $\rho_{IJ}$ has different symmetry properties for each gauge group. These are inherited from the symmetry properties of the $(\cdot)$ product defined in Eq. \eqref{eq:cdot_def} and from the fact that the $\psi$'s anti-commute:
+\begin{align}\label{eq:rho_symmetries}
+    \rho_{IJ} &= - \rho_{JI} \quad\text{ for } SO\\
+    \rho_{IJ} &= + \rho_{JI} \quad\text{ for } Sp
+\end{align}
+
+\subsection{Integrating out the fermions}
+
+\subsubsection{integrating out the fermions for SO(N)}
+To integrate out the fermions, we rewrite the interaction terms of the new action:
+\begin{align}
+(S_{HS})_{\text{int}} &= \rho^{IJ} \frac{\psi_I \cdot \psi_J}{2} \nonumber\\
+&= \frac{1}{2}\;\psi_{Ia}\rho^{IJ}\delta^{ab} \psi_{Jb}\nonumber\\
+&= \frac{1}{2}\;\psi^T (\rho\otimes \1)\psi
+\end{align}
+
+So that, integrating out the fermions we get:
+\begin{align}
+\int [\dd \psi\dd\psibar] e^{(S_{HS})_{\text{int}}} &= \pf\left(\rho\otimes\mathds{1}\right) \nonumber\\
+&= \det\left(\rho\otimes\mathds{1}\right)^{\frac{1}{2}}\nonumber\\
+&= \det(\rho)^{\frac{N}{2}}\nonumber\\
+&= e^{\frac{N}{2}\Tr\ln(\rho)}
+\end{align}
+
+\subsubsection{Integrating out the fermions for Sp(N)}
+
+To integrate out the fermions, we rewrite the interaction terms of the new action as we did for SO(N):
+
+\begin{align}
+(S_{HS})_{\text{int}} &= -\rho^{IJ} \frac{\psi_I \cdot \psi_J}{2} \nonumber\\
+&= -\frac{1}{2}\;\psi_{Ia}\rho^{IJ}\Omega^{ab} \psi_{Jb}\nonumber\\
+&= -\frac{1}{2}\;\psi^T (\rho\otimes \Omega)\psi
+\end{align}
+
+So that, integrating out the fermions we get:
+
+\begin{align}
+\int [\dd \psi\dd\psibar] e^{(S_{HS})_{\text{int}}} &= \pf\left(\rho\otimes\Omega\right) \nonumber\\
+&= \det\left(\rho^2\otimes\cancelto{-\1}{\Omega^2}\right)^{\frac{1}{4}}\nonumber\\
+&= (\cancel{(-1)^{k N}})^{\frac{1}{4}}\det(\rho)^{\frac{N}{2}}\nonumber\\
+&= e^{\frac{N}{2}\Tr\ln(\rho)}
+\end{align}
+
+Where in going from the first to the second line we raised the Pfaffian to the fourth power and took a fourth root, and in the third line we canceled the ${(-1)^{k N}}$ factor because $N$ is even for $Sp(N)$.
+
+\subsection{The Final \texorpdfstring{$\rho$}{\textrho} Action}
+
+% The final action for the $\rho$ field becomes
+% \begin{align}
+%     S_\rho &= N \sum_{\substack{I, J\\\alpha\neq\beta}} -\frac{\rho_{IJ}\rho^{IJ}}{2d_{IJ}} + \frac{N}{2}\Tr\ln(\rho)
+% \end{align}
+
+We conclude that the problem of calculating the expectation value of products of determinant operators reduces to the problem of calculating the integral:
+
+\begin{align}
+\biggl< \prod_\alpha :\int [d\psi_\alpha] \,\exp\biggl(\frac{1}{2}\psi_{\alpha ai}\tsr{m}{_\alpha^{ij}}\tsr{\psi}{_\alpha^a_j} + \frac{1}{2}\psi_{\alpha ai}Z_\alpha^{ab}\tsr{\psi}{_\alpha_b^i}\biggr): \biggr> = \frac{1}{\mathcal{Z}_\rho}\int[\dd\rho] e^{S_\rho}
+\end{align}
+
+where
+\begin{align}
+\mathcal{Z}_\rho &\coloneqq \int[\dd\rho] \exp\left(N\sum_{\substack{I, J\\\alpha\neq\beta}}\frac{\rho_{IJ}\rho^{JI}}{2d_{IJ}}\right)\\
+S_\rho &\coloneqq N \sum_{\substack{I, J\\\alpha\neq\beta}} \frac{\rho_{IJ}\rho^{JI}}{2d_{IJ}} + \frac{N}{2}\Tr\ln(\rho)\label{eq:final_action_without_indices}
+\end{align}
+
+We rescale $\rho \mapsto \frac{1}{\sqrt{2}} \rho$ to make the final saddle equation look the same as the on for $U(N)$ chiral algebras. After this cosmetic change, the action for $\rho$ (modulo an unimportant additive constant coming from the log) becomes
+\begin{align}
+S_\rho &\coloneqq N \sum_{\substack{I, J\\\alpha\neq\beta}}\frac{\rho_{IJ}\rho^{JI}}{4d_{IJ}} + \frac{N}{2}\Tr\ln(\rho)\label{eq:final_action_without_indices_0}
+\end{align}
+
+and in the large $N$ limit we arrive at the saddle equation
+\begin{align}
+(z_\alpha - z_\beta)\rho_{\alpha i \beta j} + (u_\alpha - u_\beta)(\rho^{-1})_{\alpha i \beta j} = 0
+\end{align}
+
+Despite satisfying the same saddle point equation, what distinguishes the gauge group and the representation for $Z$ we started from is
+\begin{enumerate}
+\item The symmetry properties of $\rho$:
+\begin{align}\label{eq:rho_symmetries_again}
+    \rho_{\alpha i \beta j} &= - \rho_{\beta j\alpha i} \quad\text{ for } SO\\
+    \rho_{\alpha i \beta j} &= + \rho_{\beta j\alpha i} \quad\text{ for } Sp
+\end{align}
+
+\item What bilinear form we use to raise the $i,j$ indices:
+\begin{align}
+\Omega^{ij} &\text{ for $Z$ in the symmetric representation}\\
+\delta^{ij} &\text{ for $Z$ in the antisymmetric representation}
+\end{align}
+
+\end{enumerate}
+
+\subsection{Including Flavors}
+
+Adding fermionic flavors to our chiral algebra with OPE
+\begin{align}
+I^a_A(z) I^b_B(z') \sim 
+\begin{cases}
+\frac{1}{z-z'} \delta^{ab}\,\delta_{AB} \text{ for gauge group $SO$}\\
+\frac{1}{z-z'} \Omega^{ab}\,\Omega_{AB} \text{ for gauge group $Sp$}
+\end{cases}
+\end{align}
+
+The determinant/baryon correlators have the form
+\begin{align}\label{eq:prods_of_det_bar_SO_Sp}
+\biggl< \prod_\alpha :\int [d\psi_\alpha] \,\exp\biggl(\frac{1}{2}\psi_{\alpha ai}\tsr{m}{_\alpha^{ij}}\tsr{\psi}{_\alpha^a_j} + \frac{1}{2}\psi_{\alpha ai}Z_\alpha^{ab}\tsr{\psi}{_\alpha_b^i} + \tsr{\psi}{_\alpha^i_a} I^a_A(z_\alpha) \tsr{\epsilon}{_\alpha^A_i}\biggr): \biggr>
+\end{align}
+
+where the $a$ indices in $\psi_a I^a$ are contracted with $\delta^{ab}$ or $\Omega^{ab}$ depending on the gauge group.
+
+Performing the wick contractions of the $I$ fields adds to Eq \eqref{eq:fermion_action} the term
+\begin{align}
+\sum_{\alpha\neq\beta}\frac{1}{2} \tsr{\psi}{_\alpha_a^i}\tsr{\psi}{_\beta_b^j}\tsr{\epsilon}{_\alpha^A_i}\tsr{\epsilon}{_\beta^B_j}\bigl<I^a_A I^b_B \bigr>
+\end{align}
+which for both $SO(N)$ and $Sp(N)$ gauge group equals
+\begin{align}
+&\sum_{\alpha\neq\beta}\frac{1}{2} \frac{1}{z_\alpha - z_\beta}\tsr{\psi}{_\alpha_a^i}\tsr{\psi}{_\beta^a^j}\tsr{\epsilon}{_\alpha^A_i}\tsr{\epsilon}{_\beta_A_j}
+\end{align}
+
+Once we integrate out the fermions we arrive at the new action for $\rho$
+\begin{align}
+S_\rho = N \sum_{\substack{I, J\\\alpha\neq\beta}}\frac{\rho_{IJ}\rho^{JI}}{4d_{IJ}} + \frac{N}{2}\Tr\ln\left(\rho_{IJ} + \frac{1}{z_I-z_J}\epsilon_{IA}\tsr{\epsilon}{_J^{A}}\right)
+\end{align}
+
+which after shifting $\rho_{IJ} \mapsto \rho_{IJ} -\frac{1}{z_I-z_J}\epsilon_{IA}\tsr{\epsilon}{_J^{A}}$, leads to the saddle equation
+\begin{align}
+(z_\alpha - z_\beta)\rho^{\alpha i \beta j} + (u_\alpha - u_\beta)(\rho^{-1})_{\alpha i \beta j} = \epsilon_{\alpha iA}\tsr{\epsilon}{_\beta _j^{A}}
+\end{align}
+

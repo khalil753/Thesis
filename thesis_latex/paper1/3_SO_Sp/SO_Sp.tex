@@ -1,0 +1,236 @@
+Now we proceed to apply the tools developed in the previous section to the chiral algebras with gauge group $SO(N)$ and $Sp(2N)$. We focus on the $Sp$ case for the sake of narrative, since the construction for the $SO$ case is completely analogous. 
+
+To get intuitions about their holographic duals, we may look momentarily at their untwisted counterparts. When the scalars are in the adjoint representation of $Sp(2N)$, the chiral algebra arises from the twist of $\mathcal{N} = 4$ SYM with gauge group $Sp(2N)$. This last theory is holographically dual to an orientifold of Type IIB String Theory in $AdS_5\times\bR\bP^5$ \cite{Witten_1998_baryons_and_branes}. This leads to the conjecture of \cite{Jake_Abajian:2024rjq} that the holographic dual to these $Sp(2N)$ chiral algebras with adjoint matter is an orientifold of Kodaira Spencer theory with background $SL_2(\bC)/\bZ_2$.
+
+% Instead, when $X$ and $Y$ live in the \emph{antisymmetric} representation, we find a different holographic dual. This chiral algebra arises from the twist of a superconformal $\mathcal{N}=2$ supersymmetric $Sp(2N)$ gauge theory with a hypermultiplet in the antisymmetric representation of $Sp(2N)$ and eight hypermultiplets in the fundamental representation of the gauge group. The holographic dual to this theory is Type IIB on a different orientifold of $AdS_5\times S^5$ where on reflects under the $\bZ_2$ action only a subset of the directions orthogonal to the brane. This leads to the conjecture that the holographic dual to the $Sp(2N)$ chiral algebras with antisymmetric matter should be the Type I topological string \cite{costello2020anomalycancellationtopologicalstring} (that is, the twist of Type I String Theory) in $SL_2\bC$.
+
+Instead, when $X$ and $Y$ live in the \emph{antisymmetric} representation, we find a different holographic dual. The chiral algebra arises from the twist of an $\mathcal{N}=2$ theory with antisymmetric matter (plus some additional matter to make the theory super-conformal). In the bulk, one has an orientifold where only two of the six directions orthogonal to the brane are flipped. The twist of Type IIB happens to localize entirely on the fixed locus of this reflection, meaning the twisted theory doesn't see any $\bZ_2$ reflections of the orientifold, only the gauging of parity. This leads to the conjecture of \cite{Jake_Abajian:2024rjq} that the holographic dual to this chiral algebra is the Type I String \cite{costello2020anomalycancellationtopologicalstring} on $SL_2(\bC)$.   
+
+% . However, one may find a conjecture for the holographid dual  \cite{costello2020anomalycancellationtopologicalstring} in $SL_2\bC$. \al{Should i elaborate?}
+
+Note that the orientifold of Kodaira Spencer on $SL_2\bC/\bZ_2$ is not the same theory as the Type I Topological String, in particular, the Type I theory contains fewer fields. This is due to the fact that the Type I strings arises from gauging parity in the worldsheet B-model. In this way, one must drop from the spectrum all the fields that are charged under this $\bZ_2$ action. In contrast, no field is dropped in the Kodaira Spencer orientifold, instead, their values at points related by the orbifold $\bZ_2$ action are identified.
+
+Our brane constructions provide evidence for the previous conjectures. However, before describing them we make some introductory remarks about these chiral algebras with gauge group $Sp(2N)$.
+
+\subsection{Chiral Algebras with \texorpdfstring{$SO$ and $Sp$}{SO and Sp} Gauge Group}
+
+% The main difference in going from $U(N)$ to $SO(N)/Sp(2N)$ is the change in how indices are paired in the OPEs
+
+% \begin{align}
+% Y^{ab}(z) X^{cd}(z') \sim
+% \begin{cases}
+%     \dfrac{\hbar}{z - z'}\;\dfrac{\delta^{ac}\delta^{bd} \pm \delta^{ad}\delta^{bc}}{2} & \text{for $SO(N)$}\\[9pt]
+%     \dfrac{\hbar}{z - z'}\; \dfrac{\Omega^{ac}\Omega^{bd} \pm \Omega^{ad}\Omega^{bc}}{2} & \text{for $Sp(2N)$}
+%     \end{cases}
+% \end{align}
+
+% with the $\pm$ depending on whether $X^{ab}$ and $Y^{ab}$ are symmetric, $X^{ab}=X^{ba}$, or anti-symmetric, $X^{ab}=-X^{ba}$, matrices.
+
+% $b$ and $c$ see a similar modification of their OPEs:
+
+% \begin{align}\label{eq_ad:OPEs}
+%     b^{ab}(z) c^{cd}(z') \sim
+% \begin{cases}
+%     \dfrac{\hbar}{z - z'}\;\dfrac{\delta^{ac}\delta^{bd} - \delta^{ad}\delta^{bc}}{2} & \text{for $SO(N)$}\\[9pt]
+%     \dfrac{\hbar}{z - z'}\; \dfrac{\Omega^{ac}\Omega^{bd} + \Omega^{ad}\Omega^{bc}}{2} & \text{for $Sp(2N)$}
+%     \end{cases}
+% \end{align}
+
+% where we have no $\pm$ freedom since they must live in the adjoint representation of the respective gauge group.
+
+Here we review some of properties of chiral algebras with gauge group $SO(N)$ and $Sp(2N)$, where again we focus on the $Sp(2N)$ chiral algebra to avoid redundancy. Having fixed the gauge group, we describe two possible representations for the $X$ and $Y$ fields: adjoint (aka symmetric) and antisymmetric.
+
+The main difference in these new chiral algebras with respect to the $U(N)$ case is how indices pair up
+\begin{align}
+Y^{ab}(z) X^{cd}(z') \sim \frac{1}{N}\dfrac{1}{z - z'}\;\dfrac{\Omega^{ac}\Omega^{bd} \pm \Omega^{ad}\Omega^{bc}}{2} 
+\end{align}
+with the $\pm$ depending on whether $X^{ab}$ and $Y^{ab}$ are symmetric, $X^{ab}=X^{ba}$, or anti-symmetric, $X^{ab}=-X^{ba}$.
+
+The expressions of the BRST transformations are identical to those of the $U(N)$ case and so is the BRST charge
+\begin{align}
+Q &= N\oint  \dd z \,\Tr c[X,Y] + \frac{1}{2} \Tr b[c,c]
+\end{align}
+
+If $X,Y$ are in the adjoint representation, the BRST charge is nilpotent at the quantum level. The same cannot be said for their antisymmetric counterparts; quantum mechanically there is a BRST anomaly
+\begin{align}\label{eq:BRST_anomaly}
+Q^2 =  -4\oint \Tr(\partial c c)
+\end{align}
+Not all is lost for these theories, however. The situation can be ameliorated by introducing additional dofs whose own BRST anomaly cancels the one arising from the chiral algebra. In particular, we can add fundamentals $I^a_A$, where $a$ is a gauge index and $A$ a flavor index, with OPE
+\begin{align}\label{eq:II_OPE}
+I^a_A(z) I^a_B(z') \sim \dfrac{1}{z - z'}\;\Omega^{ab}\eta_{AB}  
+\end{align}
+Consistency of the OPE demands that the bilinear pairing $\eta_{AB}$ must be symmetric (antisymmetric) for $I$ bosonic (resp. fermionic).
+
+To cancel the anomaly \eqref{eq:BRST_anomaly} we introduce 8 of these bosonic flavors. Furthermore, we may introduce additional flavors in pairs, one bosonic and one fermionic, whose anomalies mutually cancel as in the $U(N)$ case. All and all, we end up with an $OSp(k+8|k)$ flavor symmetry, with $k$ the number of extra flavor pairs introduced beyond the 8 bosonic ones necessary to cancel the anomaly coming from the chiral algebra.
+
+This business of anomaly cancellation finds a neat correspondence in the bulk. As already alluded, for chiral algebras with fields $X,Y$ in the antisymmetric representation of $Sp(N)$, we expect the holographic dual to be the Type I topological string defined in \cite{costello2020anomalycancellationtopologicalstring}. However, for this theory to be quantized consistently, one must introduce 8 space-filling branes, that is, couple the Type I theory to Holomorphic-Chern Simons with gauge group $SO(8)$. These branes are holographically dual to the eight flavors we must add in the boundary chiral algebra.
+
+Moreover, corresponding anomaly cancellation mechanisms can be identified in the untwisted theories. In the physical \(\mathcal{N}=2\) theory, a sufficient number of hypermultiplets must be introduced to cancel the beta function and preserve conformal symmetry. Similarly, in the bulk, the specific orientifold of Type IIB introduces an \(O7\)-plane that generates an RR flux, which must be canceled by introducing eight \(D7\)-branes. This stack has an $SO(8)$ gauge symmetry, which becomes the $SO(8)$ gauge group in the Type I string after the twist.  
+
+A similar story occurs in the chiral algebras with gauge group $SO(N)$; when $X,Y$ are in the adjoint, the theory is anomaly-free. In contrast, when they are in the antisymmetric representation, one must also introduce 8 additional \textit{fermionic} flavors to have a nilpotent BRST charge. In this case, however, the untwisted theory is not well studied as the associated ``physical" \(\mathcal{N}=2\) theory is non-unitary, requiring hypermultiplets that violate spin-statistics to maintain conformal symmetry. It is mainly due to this fact that our presentation focuses on the $Sp(2N)$ chiral algebra.
+
+% This fact doesn't have a neat correspondence in the physical theories simply because one would have to introduce field content that violates spin-statistics and therefore unitarity. 
+
+\subsection{Determinants and Baryons for \texorpdfstring{$SO$ and $Sp$}{SO and Sp} } \label{subsec:dets_SO_Sp}
+
+Regarding $Q$-closed operators, gauge invariant functions $f(Z(z;u))$ still pass the test. Determinants become:
+\begin{align}
+\det(Z) = \int [d\psi d\psibar] \exp(\psibar_a Z^a_b \psi^b )
+\end{align}
+Focusing momentarily on the case with $Z^{ab}$ symmetric, we can use  our capacity to raise and lower $a,b$ indices with the symplectic form to re-express the right-hand side in the suggestive manner
+\begin{align}
+\int [d\psi] \exp\left(\frac{1}{2}\psi_{ai} Z^{ab}\omega^{ij} \psi_{bj} \right)
+\end{align}
+with  $\psi_{a1} = \psi_a$ and $\psi_{a2} = \psibar_a$, and with $\omega^{ij}$ the $2\times2$ obvious antisymmetric matrix. Having introduced the new $i,j$ indices, we might as well let them run from $2$ to $2k$. This means the determinant branes became dual to a stack with $2k$ branes. The anti-symmetric form $\omega^{ij}$, tells us the Chan-Paton bundle on this brane has gauge group $Sp(2k)$. Conversely, if $Z^{ab}$ is antisymmetric, the bilinear form pairing $i,j$ indices must be symmetric. We set it to be $\delta^{ij}$ w.l.o.g, in which case the determinant operators become
+\begin{align}
+\int [d\psi] \exp\left(\frac{1}{2}\psi_{ai} Z^{ab}\delta^{ij} \psi_{bj} \right)
+\end{align}
+We write both cases as 
+\begin{align}
+\int [d\psi] \exp\left(\frac{1}{2}\psi_{ai} Z^{ab} \tsr{\psi}{_b^i} \right)
+\end{align}
+where one must be careful to keep track of which bilinear form one is using to lower and raise the $i,j$ indices.
+
+The mass term in the determinants of the $U(N)$ case (Eq. \eqref{eq:det_definition}) now becomes a matrix
+\begin{align}
+\int [d\psi] \exp\left(\frac{1}{2}\psi_{ai}m^{ij}\Omega^{ab}\psi_{bj} + \frac{1}{2}\psi_{ai} Z^{ab}\tsr{\psi}{_{b}^i} \right)
+\end{align}
+which is symmetric, as the antisymmetric part decouples.
+
+Finally, we can combine the determinant with the $I$ fields to form our determinant-baryon mixture
+\begin{align}
+\int [d\psi] \exp\left(\frac{1}{2}\psi_{ai}m^{ij}\Omega^{ab}\psi_{bj} + \frac{1}{2}\psi_{ai} Z^{ab}\tsr{\psi}{_{b}^i} + \tsr{\psi}{^i_a} I^a_A \tsr{\epsilon}{^A_i}\right)
+\end{align}
+% \begin{align}
+% \int d\psi e^{\psi \left(m + Z(z;u) \right)\psi+ \psi I \epsilon}
+% \end{align}
+
+In this case, the operator is $Q$-closed as long as we impose
+\begin{align}
+\eta_{AB}\tsr{\epsilon}{^A_i}\tsr{\epsilon}{^B_j}=0
+\end{align}
+with $\eta_{AB}$ the pairing of the $II$ OPE \eqref{eq:II_OPE}.
+% \begin{equation}
+% \epsilon_A\epsilon_B \delta^{AB}=0
+% \end{equation}
+
+\subsection{A Complex for an \texorpdfstring{$SO/Sp$}{SO/Sp} Brane System}
+
+We proceed to construct the complex for the brane system dual to the expectation value of generalized determinant operators. We again focus on the gauge group $Sp(2N)$, the construction for $SO$ being completely analogous.
+
+In both the cases where $X$, $Y$ are symmetric or antisymmetric the calculation of the expectation values proceeds almost identically to the $U(N)$ case and is shown in detail in Appendix \ref{app:detailed_SO_Sp_calculation}. When the dust settles, correlation functions of determinant/baryon operators can be recast into the by-now-familiar form
+\begin{align}
+\left\langle\prod_\alpha \right.&\left.\int [d\psi] :e^{\psi_\alpha \left(m_\alpha + Z(z_\alpha;u_\alpha) \right)\psi_\alpha+ \psi_\alpha I(z_\alpha) \epsilon_\alpha}:\right\rangle = \\
+&\frac{1}{Z_\rho}\int [\dd\rho ]\exp\left(\frac{N}{4}\sum_{\alpha\neq \beta}\frac{z_\alpha - z_\beta}{u_\alpha - u_\beta}\rho_{\alpha i\beta j}\rho^{\beta j\alpha i} + \frac{N}{2}\Tr\left(\ln \left(\rho_{i\alpha j\beta} + \frac{1}{z_\alpha-z_\beta}\epsilon_{i\alpha A}\tsr{\epsilon}{_j_\beta^{A}}\right)\right)\right)
+\end{align}
+where we raise and lower $\alpha,\beta$ indices with the pairing $\delta^{\alpha\beta}$. 
+
+This integral is dominated by the saddle
+\begin{equation}
+(z_\alpha - z_\beta)\rho_{\alpha i\beta j} + (u_\alpha- u_\beta)(\rho^{-1})_{\alpha i\beta j}  = \epsilon_{\alpha i A}\epsilon_{\beta j B}\Omega^{AB} %\quad \text{equivalently} \quad [\zeta,\rho] + [\mu, \rho^{-1}] = \epsilon \Omega^{-1}\epsilon^T
+ \label{eq:saddle_equation_SO_Sp}
+\end{equation}
+which can be expressed in matrix form as
+\begin{align}
+[\zeta, \rho] + [\mu, \rho] = \epsilon \Omega^{-1} \epsilon^T 
+\end{align}
+with 
+\begin{align}
+\tsr{\zeta}{^{i\alpha}_{j\beta}} &= z_\alpha \delta^i_j \delta^\alpha_\beta\\
+\tsr{\mu}{^{i\alpha}_{j\beta}} &= u_\alpha \delta^i_j \delta^\alpha_\beta
+\end{align}
+The main difference w.r.t. the $U(N)$ case is that now $\rho$ has symmetry properties: 
+\begin{align}
+\rho_{\beta j\alpha i} = \rho_{\alpha i \beta j} 
+\end{align}
+
+If we raise the $i$ and $\alpha$ indices, this expression can be written in matrix notation as 
+\begin{align}
+-\omega^{-1} \rho^T \omega &= \rho \qquad \text{for $X,Y$ symmetric} \label{eq:rho_syms_1}\\
+\rho^T &= \rho \qquad  \text{for $X,Y$ antisymmetric}\label{eq:rho_syms_2}
+\end{align} 
+% $$, for $X,Y$ symmetric, and $\rho^T = \rho$, for $X,Y$ antisymmetric.
+
+% when $X,Y$ are in the adjoint of $Sp(2N)$, $\rho$ satisfies, $\rho^T = -\omega\rho\omega^{-1}$ \al{elaborate a bit here} \al{also, what bilinear form did I use to raise the $\alpha$ and $\beta$ indices???}. Otherwise, when $X,Y$ are antisymmetric matrices, $\rho$ is symmetric, $\rho^T = \rho$.
+
+% Note that $\omega$ commutes with $\zeta$ and $\mu$ since they act non-trivially on different indices. This point is worth keeping in mind to prove that the diagrams defined below commute.
+
+Note that \(\omega\) commutes with \(\zeta\) and \(\mu\) as they act on different indices. This is a helpful detail to remember when verifying that the diagrams defined below \ref{eq:commuting_diagrams} commute.
+
+As discussed in the previous section, it is conjectured in \cite{Jake_Abajian:2024rjq} that each chiral algebra corresponds to a distinct holographic dual: The adjoint one is dual to an orientifold of the B-model on $SL_2(\bC)/\bZ_2$, while the antisymmetric one is dual to the Topological Type I string in $SL_2(\bC)$. The relevant distinction between the two is that the latter gauges parity, the former gauges parity \textit{and} orbifolds. Gauging parity means the Chan-Paton bundle should be identified with its dual. The additional orbifold implies this identification happens over points related by the orbifold $\bZ_2$ action. Now we show how the corresponding brane complexes have precisely these identifications. 
+
+Define the spaces $V^{-2} \coloneqq \bC^{l\times k} \eqqcolon V^{0}$ and $V^{-1} \coloneqq \bC^{l\times k}\oplus \bC^{l\times k}\oplus\bC^{F}$, where $l$ is the number of determinant insertions, $k$ is the size of the stack of the probe branes (i.e. the range of the $i,j$ indices), and $F$ the number of flavors. Then, the instanton complex for both reads:
+\begin{equation}
+V^{-2} \xrightarrow{d_{-1}(A)} V^{-1} \xrightarrow{d_{0}(A)} V^{0}
+\end{equation}
+where $A$ refers to the pointis the matrix in $SL_2(\bC)$ the differentials are evaluated at. 
+The differentials for the adjoint chiral algebra, are given by:
+\begin{align}
+d_{-1}(A) &= 
+\begin{pmatrix}
+-\rho^{-1}(\mu c - d) + \zeta \\
+\,\,\,\,\,\rho^{-1}(\mu a -b) - 1\\
+-\epsilon
+\end{pmatrix}\\
+d_{0}(A) &= \left(\mu a - b -\rho \quad \mu c -d -\zeta\rho \quad \epsilon^T\Omega\right)
+\end{align}
+
+For the antisymmetric one, there is an extra $\omega^{-1}$ in $d_2$ to raise the $\epsilon^T$ indices
+\begin{align}
+d_{-1}(A) &= 
+\begin{pmatrix}
+-\rho^{-1}(\mu c - d) + \zeta \\
+\,\,\,\,\,\rho^{-1}(\mu a -b) - 1\\
+-\epsilon
+\end{pmatrix}\\
+d_{0}(A) &= \left(\mu a - b -\rho \quad \mu c -d -\zeta\rho \quad \omega^{-1}\epsilon^T\Omega\right)
+\end{align}
+
+The symmetry properties of $\rho$, \eqref{eq:rho_syms_1}, \eqref{eq:rho_syms_2}, imply there is an isomorphism between these chain complexes and their duals. We can write this isomorphism as a commuting diagram. Denote as $V_i$ the dual vector space $(V^i)^*$. Then for the adjoint chiral algebra, we find the following diagram commutes
+\begin{equation}\label{eq:commuting_diagrams}
+\begin{tikzcd}
+ V^{-2} \arrow[r,"d_{-1}(A)"] \arrow[d,"K_{-2}"] & V^{-1} \arrow[r,"d_{0}(A)"] \arrow[d,"K_{-1}"] & V^{0} \arrow[d,"K_{0}"] \\
+V_0 \arrow[r,"d_0^T(-A)"] & V_{-1} \arrow[r,"d_{-1}^T(-A)"] & V_{-2} 
+\end{tikzcd}    
+\end{equation}
+with
+\begin{equation}
+K_{-2} = \omega\,; \qquad
+K_{-1} =\begin{pmatrix}
+   0 & -\omega\rho & 0   \\
+\omega\rho &   0   & 0   \\  
+   0 &   0   & -\Omega
+\end{pmatrix};\qquad
+K_{0} = \omega 
+\end{equation}
+
+This implies
+\begin{align}
+(V^\bullet,d(A)) \cong (V_\bullet,d^T(-A)) 
+\end{align}
+So we see it's compatible with an orientifold; It identifies the Chan-Paton bundle at $A$ with the dual Chan-Paton bundle at $-A$!
+
+For the antisymmetric one, we have instead
+\begin{equation}
+\begin{tikzcd}
+ V^{-2} \arrow[r,"d_{-1}(A)"] \arrow[d,"K_{-2}"] & V^{-1} \arrow[r,"d_0(A)"] \arrow[d,"K_{-1}"] & V^{0} \arrow[d,"K_{0}"] \\
+V_{0} \arrow[r,"d_0^T(A)"] & V_{-1} \arrow[r,"d_{-1}^T(A)"] & V_{-2} 
+\end{tikzcd}    
+\end{equation}
+with
+\begin{equation}
+K_{-2} = \1\,; \qquad
+K_{-1} =\begin{pmatrix}
+   0 & -\rho & 0   \\
+\rho &   0   & 0   \\  
+   0 &   0   & \Omega
+\end{pmatrix};\qquad
+K_{0} = \1 
+\end{equation}
+
+Therefore
+\begin{align}
+(V^\bullet,d(A)) \cong (V_\bullet,d^T(A)) 
+\end{align}
+
+from which we conclude, the Chan-Paton bundle is identified with its dual, with no orbifolding involved in the identification.

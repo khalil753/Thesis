@@ -1,0 +1,52 @@
+This is BibTeX, Version 0.99e
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: main.aux
+Reallocating 'name_of_file' (item size: 1) to 5 items.
+The style file: JHEP.bst
+Reallocating 'name_of_file' (item size: 1) to 5 items.
+Database file #1: mono.bib
+Warning--empty booktitle in Sharpe:2003dr_D_branes_and_sheaves
+Warning--can't use both author and editor fields in Segal1988
+Warning--can't use both volume and number fields in beem2020secondary
+You've used 101 entries,
+            2148 wiz_defined-function locations,
+            1115 strings with 17327 characters,
+and the built_in function-call counts, 28687 in all, are:
+= -- 3005
+> -- 705
+< -- 0
++ -- 285
+- -- 184
+* -- 2101
+:= -- 3894
+add.period$ -- 115
+call.type$ -- 101
+change.case$ -- 94
+chr.to.int$ -- 0
+cite$ -- 104
+duplicate$ -- 1623
+empty$ -- 2892
+format.name$ -- 184
+if$ -- 7403
+int.to.chr$ -- 0
+int.to.str$ -- 101
+missing$ -- 361
+newline$ -- 316
+num.names$ -- 101
+pop$ -- 389
+preamble$ -- 1
+purify$ -- 0
+quote$ -- 0
+skip$ -- 1064
+stack$ -- 0
+substring$ -- 1624
+swap$ -- 670
+text.length$ -- 0
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 0
+warning$ -- 3
+while$ -- 244
+width$ -- 104
+write$ -- 1019
+(There were 3 warnings)

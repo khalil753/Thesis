@@ -1,0 +1,628 @@
+\documentclass[12pt]{article}
+
+\usepackage{jheppub}
+\usepackage{mathtools}
+\newcommand\Tr{\mathrm{Tr}\,}
+\newcommand\bC{\mathbb{C}}
+\newcommand\cV{\mathbb{V}}
+\newcommand\bZ{\mathbb{Z}}
+\newcommand\cT{\mathcal{T}}
+\newcommand\cZ{\mathcal{Z}}
+\newcommand\cB{\mathcal{B}}
+\newcommand\cA{\mathcal{A}}
+\newcommand\cP{\mathcal{P}}
+\newcommand\cO{\mathcal{O}}
+\newcommand\cM{\mathcal{M}}
+\newcommand\cL{\mathcal{L}}
+\newcommand\fo{\mathfrak{o}}
+\newcommand\fc{\mathfrak{c}}
+\newcommand\ff{\mathfrak{f}}
+\newcommand\fh{\mathfrak{h}}
+\newcommand\fp{\mathfrak{p}}
+\newcommand\Sym{\text{Sym}}
+\newcommand{\ot}{\otimes}
+\newcommand{\BV}{\mathrm{BV}}
+%%%%%%%%%%%% Hanne
+\usepackage{amsthm}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{cancel}
+\usepackage{tikz-cd}
+\newtheorem{theorem}{Theorem}
+\newcommand\bN{\mathbb{N}}
+
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}[section]
+
+\title{Note}
+
+\newcommand{\dg}[1]{\textcolor{Green}{\textbf{Davide}: #1}}
+\newcommand{\al}[1]{\textcolor{blue}{\textbf{Adrian}: #1}}
+\newcommand{\kz}[1]{\textcolor{purple}{\textbf{Keyou}: #1}}
+\newcommand{\hs}[1]{\textcolor{Plum}{\textbf{Hanne}: #1}}
+\newcommand{\hsc}[1]{\textcolor{Plum}{#1}}
+
+\begin{document}
+
+\section{Things made very explicit}
+\subsection{Fun quiver stuff}
+
+\subsubsection{$\hat{A}_2$ quiver}
+
+\begin{theorem}
+    The algebra A for a chiral system based on an $\hat{A}_2$ quiver is 
+    \begin{equation}
+    A = (\bC[\theta_1,\theta_2]\otimes \mathrm{Mat}_{2\times 2})^{\bZ_2}\;.
+    \label{eq:algebra_A2quiver}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+    Let us discuss first what the elements of 
+    \begin{equation*}
+       \mathrm{Mat}_{2\times 2}[\theta_1,\theta_2] \equiv \bC[\theta_1,\theta_2]\otimes \mathrm{Mat}_{2\times 2} 
+    \end{equation*} 
+    look like. These are $2 \times 2$-matrices with entries of general form 
+    \begin{equation*}
+    \alpha_0 + \alpha_1 \theta_1 + \alpha_2 \theta_2 + \alpha_3 \theta_1 \theta_2 
+    \end{equation*}
+    with $\alpha_0, \alpha_1,\alpha_2,\alpha_3 \in \bC$. Very schematically, 
+    \begin{equation*}
+       \mathrm{Mat}_{2\times 2}[\theta_1,\theta_2] = \mathrm{ Span} \Biggl\{ 
+       \begin{bmatrix}
+        1,\theta_1,\theta_2,\theta_1\theta_2 & 1,\theta_1,\theta_2,\theta_1\theta_2 \\ 1,\theta_1,\theta_2,\theta_1\theta_2 & 1,\theta_1,\theta_2,\theta_1\theta_2
+       \end{bmatrix}
+       \Biggr\}
+    \end{equation*} 
+
+We would now like to find the subalgebra of matrices of the above kind that are invariant under the action of $\bZ_2$. Explicitly,
+... \hs{How to write formally the action of $\bZ_2$ on an element of $\mathrm{Mat}_{2\times 2}[\theta_1,\theta_2]$? Might be useful when trying to generalize to $\Gamma$.} \\
+
+This is to say, $\theta_{i} \to -\theta_i$ with $i\in {1,2}$. This is the result of the $\bZ_2$ action on the individual entries of the matrices, i.e.~the $\bZ_2$ action on $\bC[\theta_1,\theta_2]$. But there is also the $\bZ_2$ action on the matrices as a whole, i.e.~the $\bZ_2$ action on $\mathrm{Mat}_{2\times 2}$. 
+%\mathrm{Mat}_{2\times 2}[\theta_1,\theta_2]
+The latter gives each off-diagonal element a(nother) minus. Consequently, the $\bZ_2$-invariant matrices are given by, again very schematically,
+\begin{equation}
+       \mathrm{Mat}_{2\times 2}[\theta_1,\theta_2]^{\bZ_2} = \mathrm{Span} \Biggl\{ 
+       \begin{bmatrix}
+        1,\theta_1\theta_2 & \theta_1,\theta_2 \\ \theta_1,\theta_2 & 1,\theta_1\theta_2
+       \end{bmatrix}
+       \Biggr\}\,.
+       \label{eq:Z2_inv_mat}
+    \end{equation} 
+
+Now consider the general expression of a superfield $\Phi \in A = A_0 \oplus A_1 \oplus A_2$ based on an $\hat{A}_2$ quiver (see Figure~\ref{}):
+\begin{equation*}
+    \Phi = a^{(1)}_{0,u} c^u_1 + a^{(2)}_{0,u} c^u_2 + a_{12,\alpha} X^{\alpha} + a_{21,\alpha} Y^{\alpha} + a^{(1),v}_{3} b_{1,v} + a^{(2),v}_3 b_{2,v}\,.
+\end{equation*}
+
+Based on Equation~\eqref{eq:Z2_inv_mat} we make the identifications
+\begin{equation}
+    a^{(1)}_{0,u} = 1 = a^{(2)}_{0,u},  a_{12,\alpha} = \theta_{\alpha} = a_{21,\alpha} \text{ and } a^{(1),v}_{3} = \theta_1 \theta_2 = a^{(2),v}_3
+\end{equation}
+such that $\Phi$ can be written schematically as
+\begin{equation*}
+       \Phi = 
+       \begin{bmatrix}
+        c_1 + \theta_1\theta_2 b_1 & \theta_{\alpha}X^{\alpha} \\ \theta_{\alpha}Y^{\alpha} & c_2 + \theta_1\theta_2 b_2
+       \end{bmatrix}\,.
+\end{equation*} 
+
+To check if the $A$ we are looking for is, indeed, given by Equation~\eqref{eq:algebra_A2quiver}, we check if 
+\begin{equation*}
+    Q_0 \Phi = \Phi \Phi \,.
+\end{equation*}
+
+Recall that the tree level part of the BRST charge, i.e.~$Q_0$, acts upon the components of the chiral algebra as
+\begin{align*}
+    Q_0 c_i &= c_i c_i \\
+    Q_0 b_i & = c_i b_i + b_i c_i + \epsilon_{\alpha \beta} X^{\alpha} Y^{\beta} \\
+    Q_0 X^{\alpha} &= c_1 X^{\alpha} - X^{\alpha} c_2 \\
+    Q_0 Y^{\alpha} &= c_2 Y^{\alpha} - Y^{\alpha} c_1
+\end{align*}
+
+Consequently,
+\begin{equation*}
+    Q_0 \Phi = 
+    \begin{bmatrix}
+        c_1 c_1 + \theta_1\theta_2 (c_1 b_1 + b_1 c_1 + \epsilon_{\alpha \beta} X^{\alpha} Y^{\beta}) & -\theta_{\alpha}(c_1 X^{\alpha} - X^{\alpha} c_2) \\ -\theta_{\alpha}(c_2 Y^{\alpha} - Y^{\alpha} c_1) & c_2 c_2 + \theta_1\theta_2 (c_2 b_2 + b_2 c_2 + \epsilon_{\alpha \beta} X^{\alpha} Y^{\beta})
+       \end{bmatrix}\,.
+\end{equation*}
+
+Furthermore, if we denote $[\Phi \Phi]_{ij}$ the $ij$-th element of the matrix $\Phi \Phi$,
+\begin{align*}
+    [\Phi \Phi]_{11} &= (c_1 + \theta_1 \theta_2 b_1)(c_1 + \theta_1 \theta_2 b_1) + \theta_{\alpha} X^{\alpha} \theta_{\beta} Y^{\beta}\\
+    &=  c_1 c_1 + \theta_1 \theta_2 c_1 b_1 + \theta_1 \theta_2 b_1 c_1 + \cancel{\theta_1 \theta_2 \theta_2 \theta_1 b_1 b_2} \\&+ \cancel{\theta_1 \theta_1 X^1 Y^1} + \theta_1 \theta_2 X^1 Y^2 + \theta_2 \theta_1 X^2 Y^1 + \cancel{\theta_2 \theta_2 X^2 Y^2}\\
+    &= c_1 c_1 + \theta_1\theta_2 (c_1 b_1 + b_1 c_1 + \epsilon_{\alpha \beta} X^{\alpha} Y^{\beta})\\
+    & = [Q_0 \Phi]_{11}
+\end{align*}
+Similarly,
+\begin{equation*}
+    [\Phi \Phi]_{22} = [Q_0 \Phi]_{22}\,.
+\end{equation*}
+
+
+We also have
+\begin{align*}
+    [\Phi \Phi]_{12} &= (c_1 + \theta_1 \theta_2 b_1) \theta_{\alpha} X^\alpha + \theta_{\alpha} X^\alpha (c_2 + \theta_1 \theta_2 b_2)\\
+    &= -\theta_{\alpha} c_1 X^{\alpha} - \cancel{\theta_1 \theta_2 \theta_{\alpha} b_1 X^{\alpha}} + \theta_{\alpha} X^{\alpha} c_2 + \cancel{\theta_{\alpha} \theta_1 \theta_2 X^{\alpha} b_2}\\
+    &= -\theta_{\alpha} (c_1 X^{\alpha} - X^{\alpha} c_2)\\
+    &= [Q_0 \Phi]_{12}
+\end{align*}
+
+Similarly,
+\begin{equation*}
+    [\Phi \Phi]_{21} = [Q_0 \Phi]_{21}\,.
+\end{equation*}
+\end{proof}
+
+
+\section{Single trace operators}
+%\textit{How do the above definitions relate to our paper?}\\\\
+Suppose we would like to take linear combinations of single trace operators, e.g.
+\begin{equation}
+    \cO = \Tr \phi^1 + 7\, \Tr \phi^5 \phi^3 + \dots \,.
+\end{equation}
+In order to write expressions such as the one for $\cO$ more generally, we introduce $\bC$-multilinear functions
+\begin{equation}
+    C_n : A^{\otimes (n+1)} \to \bC \text{ with } i \in \bN \,.
+\end{equation}
+Or, in other words, $C_n \in \text{Hom}_\bC(A^{\otimes (n+1)},\bC) \cong \text{Hom}_\bC(A^{\otimes n},A^*) = CC^n(A)$. \\\\
+Let us make the behaviour of these $C_n$ very explicit. In the case of $\Tr \phi^1$:
+\begin{equation*}
+    C_1(a_1) \coloneqq 1 \text{ and } C_1(a_i) \coloneqq 0 \text{ for } i \neq 1 \,.
+\end{equation*}
+\hs{Or $C_0$?}\\
+In this way, we can write
+\begin{equation*}
+    \Tr \phi^1 = \Tr \phi^a C_1(a_a) = \Tr C_1(\phi^a a_a) = \Tr C_1(\Phi) =: \Tr (C_1 | \Phi) \,.
+\end{equation*}
+We have that $C_1 \in A^* = CC^1(A)$. \\\\
+% %The final step is because $C$ can be considered an element in the dual $A^*$ of A. Therefore, it can be argued $C$ and $\Phi$ are on the same level. By introducing this new notation, we emphasize the fact that we will treat them as such. \\
+Similarly, for $7\, \Tr \phi^5 \phi^3$:
+\begin{equation*}
+    C_2(a_5, a_3) \coloneqq 7 \text{ and } C_2(a_a, a_b) \coloneqq 0 \text{ for } (a,b) \neq (5,3) \,. %confusing notation
+\end{equation*}
+\hs{Or $C_1$?}\\
+As before, we can turn this into
+\begin{align*}
+   7\, \Tr \phi^5 \phi^3 &= \Tr \phi^a \phi^b C_2(a_a, a_b) = (-1)^{|a_a||\phi^b|} \Tr C_2(\phi^a a_a, \phi^b a_b) \\
+    &= (-1)^{|a_a||\phi^b|} \Tr C_2(\Phi, \Phi)\equiv (-1)^{|a_a||\Phi^b|} \Tr (C_2|\Phi, \Phi)
+\end{align*}
+Here, $C_2 \in \text{Hom}_{\bC}(A \otimes A, \bC) \cong \text{Hom}_{\bC}(A,A^*) = CC^2(A)$.\\\\
+Hence, a general term $\alpha_n \, \Tr \phi^{i_1} \phi^{i_2} \dots \phi^{i_n}$ where $\alpha_n \in \bC$ can be written as something like
+\begin{equation}
+    \propto \Tr (C_n|\Phi,\Phi, ..., \Phi)
+\end{equation}
+with $n$ superfields $\Phi$ and $C_n(a_{i_1},a_{i_2},\dots,a_{i_n}) \coloneqq \alpha_n$ and $0$ for all the other arguments.\\\\ BUT! The trace is cyclic, which we would like to see reflected in the $C_n$ as well. We therefore redefine $C_n$ as
+\begin{equation}
+    C_n : A^{\otimes (n+1);\bZ_n} \to \bC \text{ with } i \in \bN \,.
+\end{equation}
+\hs{Is this the correct notation to denote $\bZ_n$-invariance?}\\
+This is why the $C_n$ are not just be elements in a Hochschild cochain complex, but in a Connes cochain complex. And why the resulting homology taken with respect to $Q_0$ will be a cyclic cohomology and not just a Hochschild cohomology.\\\\
+Now, let us have another look at Equation~\eqref{eq:cyclic_Q0}:
+\begin{align}
+	&(Q_0\,C|a_1,\cdots, a_{n+1}) = (C|a_1 a_2, \cdots, a_{n+1}) - (C|a_1,a_2 a_3, \cdots, a_{n+1})+ \cr 
+	&+ (C|a_1,a_2, a_3 a_4, \cdots, a_{n+1}) + \cdots + \pm (C|a_{n+1} a_1,a_2, \cdots, a_n)\,.
+\end{align}
+
+\begin{proof} In the $n = 2$ case.\\
+    \begin{align*}
+\Tr (Q_0 C_2| \Phi, \Phi) &\coloneqq \Tr(C_2|Q_0(\Phi, \Phi)) \\&~= \Tr (C_2|(Q_0\Phi), \Phi) - \, \Tr (C_2|\Phi, (Q_0\Phi))
+\end{align*}
+The first term gives
+\begin{align*}
+\Tr (C_2|(Q_0\Phi), \Phi) &= \Tr (C_2| \Phi \Phi, \Phi) \\
+&= \Tr (C_2|\phi^b a_b \phi^c a_c, \phi^d a_d)\\
+& = (-1)^{|a_b||\phi_c| + (|a_b|+|a_c|)|\phi^d|} \,\Tr \phi^b \phi^c \phi^d (C_2|a_b a_c, a_d)
+\end{align*}
+Similarly, the second term gives
+\begin{align*}
+    \Tr (C_2|\Phi, (Q_0\Phi)) \propto \Tr \phi^b \phi^c \phi^d (C_2|a_b, a_c a_d)
+\end{align*}
+Because of the cyclicity of the trace, this will then give us something like
+\begin{equation*}
+    \Tr (Q_0 C_2|a_1,a_2) = \Tr (C_2|a_1 a_2, a_3) - \Tr (C_2|a_1,a_2 a_3) + \Tr (C_2| a_3 a_1, a_2)
+\end{equation*}
+\end{proof}
+
+
+\subsection{Hochschild (co)homology}
+\hs{Fix mistakes in definitions and put before Single Trace section.}
+\subsubsection{Definitions}
+
+\begin{definition} %nlab: https://ncatlab.org/nlab/show/cyclic+homology
+    Let $A$ be a $k$-algebra and $M$ an $A$-$A$ bimodule. We define the \textit{Hochschild chain complex} of $A$ with coefficients in $M$ as the chain complex $(C_{\bullet}(A,M), \partial_{\bullet})$ with $C_{\bullet}(A,M) \coloneqq M \otimes A^{\otimes \bullet}$ and
+ % https://en.wikipedia.org/wiki/Hochschild_homology
+    \begin{equation}
+        \partial_{\bullet} \coloneqq \sum^n_{i=0} (-1)^i \partial_{i,\bullet}
+    \end{equation}
+where
+\begin{equation}
+    \partial_{i,n}(m , a_1 \cdots , a_n) \coloneqq 
+    \begin{cases}
+     (m a_1 , a_2 , \cdots , a_n) & \text{if } i=0 \\
+     (m, a_1 , \cdots , a_i a_{i+1} , \cdots, a_n) & \text{if } 0<i<n \\
+     (a_n m, a_1 , \cdots , a_{n-1}) & \text{if } i=n
+    \end{cases}\,.
+\end{equation}
+More explicitly, this means that
+\begin{align}
+    \partial_n(m,a_1 ,\cdots, a_n) &= (ma_1, a_2, \cdots , a_n) - (m, a_1 a_2 , \cdots , a_n) \\
+    &+ \dots + (-1)^{n+1} (a_n m, a_1 , \cdots , a_{n-1}) \,.
+\end{align}
+This complex looks like
+\begin{equation}
+    0 \xleftarrow{\partial_{-1}} M \xleftarrow{\partial_0} M \otimes A \xleftarrow{\partial_1} M \otimes A \otimes A \xleftarrow{\partial_2} \dots
+\end{equation}
+\end{definition}
+
+\begin{definition} %An Introduction to Homological Algebra by Weibel
+Similarly, we define the \textit{Hochschild cochain complex} as the cochain complex $(C^{\bullet}(A,M), d^{\bullet})$ with $C^{\bullet}(A,M) \coloneqq \text{Hom}_k(A^{\otimes\bullet},M)$ and
+\begin{equation}
+        d^{\bullet} \coloneqq \sum_i (-1)^i d^{i,\bullet}
+    \end{equation}
+where
+\begin{equation}
+    (d^{i,n}f)(a_0, a_1, \cdots, a_n) :=
+    \begin{cases}
+     a_0 f(a_1, a_2,\cdots , a_n) & \text{if } i=0 \\
+     f(a_0, a_1, \cdots , a_i a_{i+1} , \cdots , a_n) & \text{if } 0<i<n \\
+     f(a_0, a_1, \cdots, a_{n-1}) a_n & \text{if } i=n
+    \end{cases}\,.
+\end{equation}
+This complex looks like
+\begin{equation}
+    0 \xrightarrow{d^{0}} M \xrightarrow{d^1} \text{Hom}_k(A, M) \xrightarrow{d^2} \text{Hom}_k(A \otimes A, M) \xrightarrow{d^3} \dots
+\end{equation}
+\end{definition}
+
+\begin{definition}
+    The \textit{Hochschild (co)homology} is then defined as
+    \begin{equation*}
+        HH^{\bullet}(A,M) \coloneq\text{ker}(d^\bullet)/\text{im}(d^{\bullet -1}) \text{ and } HH_{\bullet}(A,M) \coloneqq\text{ker}(\partial_\bullet)/\text{im}(\partial_{\bullet +1})\,,
+    \end{equation*}
+    with $d^\bullet$ and $\partial_\bullet$ as defined above.\\
+
+We also write %http://hannesthiel.org/wp-content/OtherWriting/CyclicHomology.pdf
+\begin{equation}
+    HH^{\bullet}(A) \coloneqq HH^{\bullet}(A,A^*) \text{ and } HH_{\bullet}(A) \coloneqq HH_{\bullet}(A,A)\,.
+\end{equation}
+\end{definition}
+Notice that the $C^{\bullet}(A) \coloneqq C^{\bullet}(A,A^*)$ in the complex associated to the Hochschild cohomology $HH^{\bullet}(A)$ satisfy
+\begin{equation*}
+    C^{\bullet}(A) = \text{Hom}_k(A^{\otimes \bullet},A^*) \cong \text{Hom}_k(A^{\otimes (\bullet+1)},k)\,.
+\end{equation*}
+
+\begin{definition}
+We introduce the operator $t_n$ which generates the cyclic action of $\bZ_n$ on the $n$-th tensor product of $A$:
+\begin{equation*}
+    t_n : A^{\otimes n} \to A^{\otimes n}: a_1 \otimes \dots \otimes a_n \mapsto (-1)^{n-1} a_n \otimes a_1 \otimes \dots \otimes a_{n-1} \,.
+\end{equation*}
+    The \textit{Connes complex} is then defined as the chain complex $(C_\bullet^\lambda(A), d)$ with $C_\bullet^\lambda(A) \coloneqq C^\bullet(A)/\langle 1 - t_{\bullet+1} \rangle$. This is a subcomplex of the Hochschild complex. ... %\hs{Perhaps the use of notation $HC^\bullet$ for the groups in the Hochschild complex here is confusing?}
+\end{definition}
+
+\subsubsection{$HH_{\bullet}(\bC[\theta])$}
+\hs{\underline{Caveat}: we are working with \textbf{graded} algebras $\rightarrow$ extra minus signs!}\\
+We would like to construct the Hochschild cohomology of
+$\bC[\theta] = \text{Span}\{1,\theta\}$ explicitely. Notice first that we are working with a differential graded algebra (or $DG$-algebra for short), i.e.~$\bC[\theta] = A_0 \oplus A_1$ where the elements in $A_0 = \bC$ and $A_1 = \bC \theta$ have (Koszul) degree $0,1$ respectively. This $DG$-algebra is endowed with a degree $-1$ differential $\delta: A_1 \to A_0$ for which
+\begin{equation}
+    \forall a,b \in \bC[\theta]: \delta(ab) = \delta a . b + (-1)^{|a|} a . \delta b
+\end{equation}
+holds. This gives rise to a complex
+\begin{equation}
+    \bC \xleftarrow{\delta} \bC \theta \,,
+\end{equation}
+whose homology we denote by $H_*(\bC[\theta],\delta)$.\\
+
+The Hochschild complex associated to this $DG$-algebra, is a complex of complexes%by definition the total complex of the bicomplex...
+\begin{equation}
+    0 \xleftarrow{\partial_{-1}} (\bC[\theta],\delta) \xleftarrow{\partial_0} (\bC[\theta],\delta)^{\otimes 2} \xleftarrow{\partial_1} (\bC[\theta],\delta)^{\otimes 3}\xleftarrow{\partial_2} \dots
+\end{equation}
+The boundary map is given by $\partial_n \coloneqq \sum (-1)^i \partial_{i,n}\,$, where
+%:(\bC,\delta)^{\otimes n+1} \to (\bC,\delta)^{\otimes n+1}
+\begin{equation}
+    \partial_{i,n}(a_0 , a_1 \cdots , a_n) \coloneqq 
+    \begin{cases}
+     (a_0, a_1 , \cdots , a_i a_{i+1} , \cdots, a_n) & \text{if } 0\leq i<n \\
+     % (-1)^{|a_n|(|a_1| + \dots + |a_{n-1}|)}(a_n a_0, a_1 , \cdots , a_{n-1}) & \text{if } i=n
+     \pm(a_n a_0, a_1 , \cdots , a_{n-1}) & \text{if } i=n
+    \end{cases}\,.
+\end{equation}
+Here, $\pm \coloneqq (-1)^{|a_n|(|a_0| + \dots + |a_{n-1}|)}$ following the Koszul-Quillen sign convention. In other words, we possibly get an extra minus sign in the final term of $\partial_n$ because of the ``cost'' of bringing the $a_n$ to the front, thereby having to be careful in its (anti-)commutation with the other $a$.\\
+
+% Another way to look at this structure, is to turn it into a bicomplex
+% \begin{equation}
+% \begin{tikzcd}
+% \vdots \arrow{d}{\partial} & \vdots \arrow{d}{\partial} \\
+% (A^{\otimes 3})_{\bullet,0} \arrow{d}{\partial}
+% & (A^{\otimes 3})_{\bullet,1} \arrow{l}{\delta} \arrow{d}{\partial}
+% & \arrow{l}{\delta} \dots \\
+% (A^{\otimes 2})_{\bullet,0} \arrow{d}{\partial}
+% & (A^{\otimes 2})_{\bullet,1} \arrow{l}{-\delta} \arrow{d}{\partial}
+% & \arrow{l}{-\delta} \dots \\
+% A_{\bullet,0}
+% & A_{\bullet,1} \arrow{l}{\delta}  
+% & \arrow{l}{\delta} \dots
+% \end{tikzcd}
+% \end{equation}
+
+
+% % \begin{equation}
+% %     \bC[\theta] = \bigoplus A_{p,q}
+% % \end{equation}
+
+% We denote its homology by $HH_{\bullet,*}(\bC[\theta],\partial \pm \delta)$. ...\\\\
+
+
+Let us see what the elements of 
+\begin{equation*}
+    \bC[\theta] \otimes \bC[\theta] = \text{Span}\{1\otimes 1,  1 \otimes \theta, \theta \otimes 1, \theta \otimes \theta\}
+\end{equation*} 
+get mapped to, one by one:
+\begin{itemize}
+    \item $1 \otimes 1 \mapsto 11-11 = 0$
+    \item $1 \otimes \theta \mapsto 1\theta-\theta1 = 1\theta-1\theta = 0$
+    \item $\theta \otimes 1 \mapsto \theta 1-1\theta = \theta1-\theta1 = 0$
+    \item $\theta \otimes \theta \mapsto \theta \theta + \theta \theta = 0$
+\end{itemize}
+This means that $\partial_0 = 0$. Now, we do the same thing for the elements in
+\begin{align*}
+    \bC[\theta] \otimes \bC[\theta] \otimes \bC[\theta] &= \text{Span}\{1\otimes 1 \otimes 1,  1 \otimes 1 \otimes \theta, 1 \otimes \theta \otimes 1, \theta \otimes 1 \otimes 1, \\& 1\otimes \theta \otimes \theta, \theta \otimes 1 \otimes \theta, \theta \otimes \theta \otimes 1, \theta \otimes \theta \otimes \theta\}\,.
+\end{align*} 
+We find that
+\begin{itemize}
+    \item $1\otimes 1 \otimes 1 \mapsto 11\otimes 1 -1\otimes11 + 1 1\otimes 1 = 1 \otimes 1$
+    \item $1 \otimes 1 \otimes \theta \mapsto 11\otimes \theta-1 \otimes 1\theta + \theta 1 \otimes 1 = \theta \otimes 1$
+    \item $1 \otimes \theta \otimes 1 \mapsto 1\theta \otimes 1-1 \otimes \theta1 + 11 \otimes \theta = \theta \otimes 1$
+    \item $\theta \otimes 1 \otimes 1  \mapsto \theta 1\otimes 1-\theta \otimes 11 + 1\theta  \otimes 1 = \theta \otimes 1$
+    \item $\theta \otimes \theta \otimes 1  \mapsto \theta \theta \otimes 1-\theta \otimes \theta 1 + 1\theta  \otimes \theta = 0$
+    \item $\theta \otimes 1 \otimes \theta  \mapsto \theta 1 \otimes \theta-\theta \otimes 1 \theta -\theta \theta  \otimes 1 = 0$
+    \item $1 \otimes \theta \otimes \theta  \mapsto 1 \theta \otimes \theta-1 \otimes \theta \theta - \theta 1  \otimes \theta = 0$
+    \item $\theta \otimes \theta \otimes \theta  \mapsto \theta \theta \otimes \theta- \theta \otimes \theta \theta + \theta \theta  \otimes \theta = 0$
+\end{itemize}
+% This means that for $a,b,c \in \bC[\theta]$
+% \begin{equation}
+% \partial_1(a \otimes b \otimes c) = 
+%     \begin{cases}
+%         1\otimes 1 &\text{if } (a,b,c)=(1,1,1)\\
+%         \theta \otimes 1 &\text{if } (a,b,c) = (\theta,1,1)^{\bZ_3}\\
+%         0 & \text{if } (a,b,c) = (\theta,\theta,1)^{\bZ_3} \text{ or } (\theta,\theta,\theta)
+%     \end{cases}\,.
+% \end{equation}
+meaning
+\begin{equation}
+    \text{im}(\partial_1) = \text{Span}\{1 \otimes 1, \theta \otimes 1\}\,.
+\end{equation}
+Recall that the first homology group $HH_1(\bC[\theta])$ is given by
+\begin{equation}
+    HH_1(\bC[\theta]) \coloneqq \text{ker}(\partial_0)/\text{im}(\partial_1) \,.
+\end{equation}
+Since $\text{ker}(\partial_0) = \bC[\theta] \otimes \bC[\theta]$, 
+% and $\text{im}(\partial_1) = \text{Span}\{1\otimes 1, \theta \otimes 1\}$. \\\\Consequently, 
+the elements in $HH_1(\bC[\theta])$ hence satisfy
+\begin{equation}
+    a \otimes b \sim a \otimes b + \alpha(1\otimes 1) + \beta(\theta \otimes 1) ~~~~\forall \alpha,\beta \in \bC \,.
+\end{equation}
+
+%\al{To answer your question, you found no $a$ s.t. $\partial_0 a = \gamma (1 \otimes \theta)$, so it should not be used in the equivalence :). Also, it is cute to note at this point that given the equivalence you wrote, and given that any element in $A\otimes A$ can be written as $a = a_{11} 1\otimes 1  + a_{\theta1}  \theta\otimes 1 +  a_{1\theta} 1\otimes \theta +  a_{\theta\theta} \theta\otimes \theta$, then, you can always tune $\alpha$ and $\beta$ to set the first two components of $a$ to zero, that is, $a$ is equivalent to: $a \sim a_{1\theta} 1\otimes \theta + a_{\theta\theta} \theta\otimes \theta$ by choosing $\alpha = -a_{11}$ and $\beta = -a_{\theta1}$. Said differently, for any equivalence class $[a]$ in $HH_0(A)$, you can find a representative $a$, s.t. $a = a_{1\theta} 1\otimes \theta + a_{\theta\theta} \theta\otimes \theta$}
+
+From this it follows that
+\begin{equation}
+     HH_1(\bC[\theta]) = \text{Span}\{1\otimes\theta,\theta \otimes \theta\} = \bC[\theta] \otimes \bC\theta\,.
+\end{equation}
+
+However, we can write this differently by using the canonical isomorphism for \hs{(graded?)} commutative $DG$-algebras (or $CDG$-algebras for short)
+\begin{equation}
+\label{eq:DG_iso}
+     S(V) \otimes \overline{\bigwedge}^{\,n} V \cong \overline{\Omega}^n_{S(V)|k}, a_0 \otimes \dots \otimes a_n \mapsto a_0 \text{d} a_1 \overline{\wedge} \dots \overline{\wedge} a_n
+\end{equation}
+where
+\begin{equation}
+    \overline{\Omega}^n_{A|k} = \overline{\bigwedge}^{\,n}_{A} \Omega^1_{A|k} \,.
+\end{equation}
+(In the case where $V$ is a finite dimensional free module over field $k$ with basis $\{x_1, \dots, x_n \}$, its symmetric algebra $S(V)$ is simply $k[x_1, \dots, x_n]$.) The bar on the wedges emphasizes the fact that we have to the Koszul sign into account, i.e.
+\begin{equation}
+    \text{d}x \overline{\wedge} \text{d} y = -(-1)^{|x||y|} \text{d}y \overline{\wedge} \text{d} x \,.
+\end{equation}
+Notice that because of this extra sign, terms such as $\text{d}\theta \overline{\wedge} \text{d} \theta$ will not be zero.\\
+%\al{From what I said before, you can conclude: $HH_0(\bC[\theta]) \cong \text{Span}\{1\otimes\theta, \theta\otimes\theta\}$} \hs{Thank you Adrian!}
+
+% We will now rewrite the expressions for the zeroth Hochschild (co)homology by using the canonical isomorphism
+% \begin{equation}
+% S(V) \otimes V \cong \Omega^1_{S(V)|k}, a \otimes v \mapsto a dv\,,
+% \end{equation}
+% where $V$ is a free module over a field $k$ and $A \coloneqq S(V)$ the symmetric algebra of $V$. If $V$ is finite dimensional with basis $\{x_1, \dots, x_n\}$, $S(V) = k[x_1, \dots, k_n]$. \\\\
+
+%ref: https://www.math.univ-paris13.fr/~vallette/GdT/Cyclic%20Homology%20-%20Loday.pdf (p.42)
+% In our case, this means we can map
+% \begin{align}
+%     1 \otimes 1 &\mapsto 0\\
+%     1 \otimes \theta &\mapsto \text{d}\theta\\
+%     \theta \otimes 1 &\mapsto 0\\
+%     \theta \otimes \theta &\mapsto \theta \text{d}\theta
+% \end{align}
+
+So for the first homology group, we find 
+\begin{equation}
+    HH_{1}(\bC[\theta]) = \text{Span}\{1\otimes \theta,\theta \otimes \theta \} \cong \text{Span}\{\text{d}\theta,\theta\text{d}\theta\} \,.
+\end{equation}
+Similarly, 
+\begin{equation}
+    HH_{n}(\bC[\theta]) = \text{Span}\{1\otimes \theta \otimes \theta \dots \theta, \theta \otimes \dots \otimes \theta\} \cong \text{Span}\{(\text{d}\theta)^n, \theta(\text{d}\theta)^n  \}
+\end{equation}
+and
+\begin{equation}
+    HH_0(\bC[\theta]) = \text{Span}\{1,\theta\} = \bC[\theta] \,.
+\end{equation}
+Putting everything together, we get
+\begin{equation}
+    HH_{\bullet}(\bC[\theta]) \cong \overline{\Omega}^{\bullet}_{\bC[\theta]|\bC} = \bC[\theta, \text{d}\theta]
+\end{equation}
+% = \bigoplus^n_{i=0} HH_{i}(\bC[\theta])
+\subsubsection{$HH^\bullet(\bC[\theta])$}
+% Now we would like to get a sense of what the Hochschild cohomology looks like for general order. Let us look at the homology first again. Recall that
+% \begin{align}
+% \partial_n(a_0, a_1, \dots, a_{n}) &= (a_0 a_1, a_2, \cdots , a_n) - (a_0, a_1 a_2 , \cdots , a_n) \\
+%     &+ \dots + (-1)^{n+1} (a_n a_0, a_1 , \cdots , a_{n-1})
+% \end{align}
+% with $a,b,c \in \bC[\theta]$. ...
+
+Now let us construct explicitely the Hochschild cohomology of $\bC[\theta]$ by considering the dual of the homology. Our expectation is that
+\begin{equation}
+    HH^{\bullet}(\bC[\theta]) \cong \bC[\theta^*, \partial_{\theta}]\,,
+\end{equation}
+where $\theta^*$ is the dual of $\theta$ (and $\partial_{\theta}$ is the dual of $\text{d}\theta$).\\
+
+
+The dual of the first homology group is
+\begin{equation}
+     HH^*_1(\bC[\theta]) = (\bC[\theta] \otimes \bC\theta)^* \cong \bC[\theta]^* \otimes (\bC \theta)^* = \text{Span}\{\hat{e}_1 \otimes \hat{f}, \hat{e}_2 \otimes \hat{f} \}\,,
+\end{equation}
+where
+\begin{align}
+    &\hat{e}_1: 
+    \begin{cases}
+        1 \mapsto 1\\
+        \theta \mapsto 0
+    \end{cases}\\
+    &\hat{e}_2: 
+    \begin{cases}
+        1 \mapsto 0\\
+        \theta \mapsto 1
+    \end{cases}\\
+    &\hat{f}: 
+        \theta \mapsto 1 \,.
+\end{align}
+Here, $\{\hat{e}_1,\hat{e}_2\}$ are the basis elements of $\bC[\theta]^*$ and $\{\hat{f}\}$ of $(\bC \theta)^*$. It follows that
+\begin{align}
+    (\hat{e}_1 \otimes \hat{f})(1\otimes \theta) &= 1\\
+    (\hat{e}_1 \otimes \hat{f})(\theta\otimes \theta) &= 0\\
+    (\hat{e}_2 \otimes \hat{f})(\theta \otimes \theta) &= 1 \\
+    (\hat{e}_2 \otimes \hat{f})(1\otimes \theta) &= 0
+\end{align}
+which shows these functions are indeed the dual basis vectors to $HH_1(\bC[\theta])$. They are homomorphisms from $HH_1(\bC[\theta])$ to $\bC$, i.e.~$(\hat{e}_i \otimes \hat{f})(a \otimes b)= \hat{e}_i(a) \cdot \hat{f}(b)$ with $i =1,2$ and $\cdot$ the ordinary multiplication on $\bC$.\\
+If we now may assume that homology and cohomology are dual, then
+\begin{equation}
+    HH^1(\bC[\theta]) = \text{Span}\{\hat{e}_1 \otimes \hat{f}, \hat{e}_2 \otimes \hat{f} \}\,.
+\end{equation}
+
+\hs{Is there an isomorphism that relates these tensor products of functions to (poly)vectors, like Eq.~\eqref{eq:DG_iso} related tensor products to forms? I expect $\hat{f} \mapsto \theta^*$ under such an isomorphism.}
+
+Similarly,
+\begin{equation}
+    HH^n(\bC[\theta]) = \text{Span}\{\hat{e}_1 \otimes \hat{f} \otimes \dots \otimes \hat{f}, \hat{e}_2 \otimes \hat{f} \otimes \dots \otimes \hat{f} \}\,?
+\end{equation}
+
+
+\subsection{BRST complex}
+Let us take a moment to make explicit the form of the BRST complex we are working with here. Normally, what happens in BRST is that instead of taking an integral over $V/G$ where $V$ is the vector space of fields and $G$ is the gauge group, we consider $V$ as a $G$-module. Suppose for example that $V \equiv \bC[\mathcal{F}]$ where $\mathcal{F}$ are the fields. Then we have the following mathematical result
+\begin{equation}
+    \bC[\mathcal{F}/G] \cong \bC[\mathcal{F}]^G \cong \bC[\mathcal{F}] \otimes \bigwedge\nolimits^\bullet \mathfrak{g}^*\,. 
+\end{equation}
+Concretely, what this will do is replace $V/G$ by $\bC[\mathcal{F}\oplus \mathfrak{g}[1]]$ in the original integral. We can define 
+\begin{equation}
+    \mathcal{F}_{\mathrm{BRST}} \equiv \bC[\mathcal{F}\oplus \mathfrak{g}[1]]\,.
+\end{equation}
+The BRST charge $Q_{\mathrm{BRST}}$ will then take ... functions on $\mathcal{F}_{\mathrm{BRST}}$ of ghost degree $i$ to functions on $\mathcal{F}_{\mathrm{BRST}}$ of ghost degree $i+1$. For example,
+\begin{equation}
+    0 \xrightarrow{Q_{\mathrm{BRST}}} \mathcal{C}^{\infty}_0(\mathcal{F}_{\mathrm{BRST}}) \xrightarrow{Q_{\mathrm{BRST}}} \mathcal{C}^{\infty}_1(\mathcal{F}_{\mathrm{BRST}})  
+    \xrightarrow{Q_{\mathrm{BRST}}} \dots
+\end{equation}
+Although in our case, I expect this to be more like
+\begin{equation}
+    0 \xrightarrow{Q_{\mathrm{BRST}}} \mathrm{Hol}_0(\mathcal{F}_{\mathrm{BRST}}) \xrightarrow{Q_{\mathrm{BRST}}} \mathrm{Hol}_1(\mathcal{F}_{\mathrm{BRST}})  
+    \xrightarrow{Q_{\mathrm{BRST}}} \dots
+\end{equation}
+
+% \subsection{$HH_\bullet(\hat{A}_2)$}
+% We would like to generalize the previous calculations to quivers, starting with the $\hat{A}_2$ quiver. Recall that the algebra corresponding to this quiver is
+% \begin{equation}
+%        \mathrm{Mat}_{2\times 2}[\theta_1,\theta_2]^{\bZ_2} = \mathrm{Span}_{\bC} \left\{ 
+%        \begin{bmatrix}
+%         1,\theta_1\theta_2 & \theta_1,\theta_2 \\ \theta_1,\theta_2 & 1,\theta_1\theta_2
+%        \end{bmatrix}
+%        \right\}\,.
+% \end{equation} 
+
+% Let us see what these elements get mapped to under $\partial_0$ and $\partial_1$. Mathematica tells us that
+% \begin{align}
+%     \text{ker}(\partial_0) = A_{\Gamma} \otimes A_{\Gamma} \setminus \mathrm{Span}_{\bC}& \Biggl\{ 
+%        \begin{bmatrix}
+%         0 & \theta_1 \\ 0 & 0
+%        \end{bmatrix}
+%        \otimes
+%        \begin{bmatrix}
+%         0 & \theta_2\\ 0 & 0
+%        \end{bmatrix},
+%        \begin{bmatrix}
+%         0 & \theta_2 \\ 0 & 0
+%        \end{bmatrix}
+%        \otimes
+%        \begin{bmatrix}
+%         0 & \theta_1\\ 0 & 0
+%        \end{bmatrix},\\
+%        &
+%        \begin{bmatrix}
+%         0 & 0 \\ \theta_1 & 0
+%        \end{bmatrix}
+%        \otimes
+%        \begin{bmatrix}
+%         0 & 0\\ \theta_2 & 0
+%        \end{bmatrix},
+%        \begin{bmatrix}
+%         0 & 0\\ \theta_2 & 0
+%        \end{bmatrix}
+%        \otimes
+%        \begin{bmatrix}
+%         0 & 0\\ \theta_1 & 0
+%        \end{bmatrix}
+%        \Biggr\}\,
+% \end{align}
+% \hs{Something went wrong here...}\\
+% and
+% \begin{equation}
+%     \text{im}(\partial_0) = \mathrm{Span}_{\bC} \left\{ 
+%        \begin{bmatrix}
+%         0 & \theta_1\theta_2 \\ 0 & 0
+%        \end{bmatrix},
+%        \begin{bmatrix}
+%         0 & 0\\ \theta_1\theta_2 & 0
+%        \end{bmatrix}
+%        \right\}\,.
+% \end{equation}
+% We also have that
+% \begin{equation}
+%     \text{im}(\partial_1) = \mathrm{Span}_{\bC} \left\{ \left[\begin{array}{c|c|c|c} 
+% 1, \theta_1\theta_2 &\theta_1,\theta_2,\theta_1 \theta_2 & \theta_1, \theta_2,\theta_1 \theta_2 & 0\\ 
+%         \hline
+%         \theta_1,\theta_2,\theta_1 \theta_2 &1, \theta_1\theta_2& 0& \theta_1,\theta_2,\theta_1 \theta_2\\
+%         \hline
+%         \theta_1,\theta_2,\theta_1 \theta_2 &0&1, \theta_1\theta_2& \theta_1,\theta_2,\theta_1 \theta_2 \\
+%         \hline
+%         0 &\theta_1,\theta_2,\theta_1 \theta_2&\theta_1,\theta_2,\theta_1 \theta_2& 1, \theta_1\theta_2\\ 
+% \end{array}\right]
+% \right\}\,,
+% \end{equation}
+% or
+% \begin{align}
+%     \text{im}(\partial_1) = \mathrm{Span}_{\bC} \Biggl\{& 
+%        \begin{bmatrix}
+%         1,\theta_1\theta_2 & 0 \\ 0 & 1,\theta_1\theta_2
+%        \end{bmatrix}
+%        \otimes
+%        \begin{bmatrix}
+%         1,\theta_1\theta_2 & \theta_1,\theta_2,\theta_1\theta_2\\ \theta_1,\theta_2,\theta_1\theta_2 & 1,\theta_1\theta_2
+%        \end{bmatrix},\\
+%        &\begin{bmatrix}
+%         0 & \theta_1,\theta_2 \\ \theta_1,\theta_2 & 0
+%        \end{bmatrix}
+%        \otimes
+%        \begin{bmatrix}
+%         1,\theta_1\theta_2 & \theta_1 \theta_2\\ \theta_1 \theta_2 & 1,\theta_1\theta_2
+%        \end{bmatrix}
+%        \Biggr\}\,
+% \end{align}
+% \hs{Not entirely sure of the second expression for $\text{im}(\partial_1)$... Code is shaky. Perhaps thinking about physical interpretation will help.}
+
+% \include{Hanne/Towers}
+
+\end{document}

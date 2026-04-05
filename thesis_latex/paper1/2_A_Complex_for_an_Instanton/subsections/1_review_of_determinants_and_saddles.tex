@@ -1,0 +1,56 @@
+The basic determinant operators we make use of in this work take the form
+
+\begin{equation}
+	\det \left(m + Z(z;u) \right) \qquad\text{with} \qquad Z(z;u)=X(z) + u Y(z)
+\end{equation}
+
+Insertions of these correspond in the large N limit to the presence of probe D1-branes. This may be argued heuristically from a 't Hooft expansion perspective by writing the determinant as an integral:
+
+\begin{align}\label{eq:fermionized_determinant}
+	\int d \bar \psi d \psi e^{\bar \psi \left(m + Z \right)\psi}
+\end{align}
+
+with auxiliary fermionic degrees of freedom $\psi$ and $\psibar$ which, being in the fundamental and anti-fundamental representation of the gauge group, provide worldsheet boundaries in a large $N$ ribbon graph expansion.
+
+This correspondence was made precise in \cite{giant_gravitons_kasia}, where they were able to map a correlation function of determinant operators to a 2d surface in $SL_2(\bC)$ i.e. the corresponding dual brane. 
+
+The first step in their construction uses techniques developed in pedagogical detail by \cite{Komatsu_2020}, that allow to recast expectation values of determinant operators as integrals over auxiliary matrix degrees of freedom which are then amenable to a saddle point analysis. 
+
+Summarizing quickly \cite{Komatsu_2020}'s procedure, one first writes the determinants as fermionic integrals as in \eqref{eq:fermionized_determinant} and integrates out the $X$ and $Y$ fields:
+
+\begin{align}
+\prod_\alpha \det \left(m_\alpha + Z(z_\alpha;u_\alpha) \right) &= \int d \bar \psi d \psi \,e^{\sum_\alpha \bar \psi^\alpha \left(m_\alpha + Z(z_\alpha;u_\alpha) \right)\psi_\alpha }\,\\
+&= \int d \bar \psi d \psi e^{-\frac{1}{N} \sum_{\alpha<\beta} \frac{u_\alpha-u_\beta}{z_\alpha - z_\beta}\bar \psi^\beta\psi_\alpha \, \bar \psi^\alpha\psi_\beta}
+\end{align}
+
+One then ``factorizes" the quartic $\psi$ interaction as one mediated by a cubic interaction through an auxiliary field matrix $\rho$:
+
+\begin{align}
+\prod_\alpha &\det \left(m_\alpha + Z(z_\alpha; u_\alpha) \right) = \\
+&\left[\prod_{\alpha < \beta} \frac{1}{2 \pi i } \frac{u_\alpha-u_\beta}{z_\alpha - z_\beta}\right]\int d \bar \psi d \psi d \rho\,  e^{N \sum_{\alpha<\beta} \frac{z_\alpha - z_\beta}{u_\alpha-u_\beta} \rho^\alpha_\beta \rho^\beta_\alpha + \sum_{\alpha\neq \beta} \rho^\alpha_\beta \bar \psi^\beta\psi_\alpha }
+\end{align}
+
+and finally, one integrates out the fermions:
+
+\begin{align}\label{eq:integrate_out_psis}
+\prod_\alpha &\det \left(m_\alpha + X(z_\alpha) + u_\alpha Y(z_\alpha) \right) = \\
+&\left[\prod_{\alpha < \beta}\frac{1}{2 \pi i } \frac{u_\alpha-u_\beta}{z_\alpha - z_\beta}\right]\int  d \rho \, e^{N \log \rho + N \sum_{\alpha<\beta} \frac{z_\alpha - z_\beta}{u_\alpha-u_\beta} \rho^\alpha_\beta \rho^\beta_\alpha}
+\end{align}
+
+Performing a saddle point analysis in the large N limit, we find this last integral is dominated by $\rho$'s which satisfy the saddle equation:
+
+\begin{equation}\label{eq:U(N)_saddle_eq}
+(u_\alpha-u_\beta) (\rho^{-1})^\alpha_\beta + (z_\alpha - z_\beta) \rho^\alpha_\beta =0 
+\end{equation}
+
+which may be expressed as a matrix equation:
+
+\begin{equation}\label{eq:U(N)_saddle_eq}
+[\zeta,\rho] + [\mu,\rho^{-1}] = 0
+\end{equation}
+
+in terms of the diagonal matrices: 
+
+\begin{equation}\label{eq:saddle_eq}
+\mu^\alpha_\beta = u_\alpha \delta^\alpha_\beta \qquad \text{and} \qquad \zeta^\alpha_\beta = z_\alpha \delta^\alpha_\beta
+\end{equation}

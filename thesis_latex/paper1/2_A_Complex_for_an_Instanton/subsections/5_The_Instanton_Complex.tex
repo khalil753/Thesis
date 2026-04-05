@@ -1,0 +1,48 @@
+
+The expectation value of normal ordered products of such operators can be computed as before. The contractions between $I$'s and $J$'s will now contribute the extra terms: 
+\begin{equation}
+	\bra\prod_i \mathcal{O}_i\ket = \int[\dd\psibar][\dd\psi]  e^{\cdots \,+ \sum_{i\neq j} \frac{1}{z_i-z_j}   \epsilon^i \bar\epsilon_j \psibar_i  \psi^j }
+\end{equation}
+one then may perform the same Hubbard-Stratonovich transformation and integrate out the $\psibar \psi$'s
+
+\begin{equation}
+	\bra\prod_i \mathcal{O}_i\ket = \frac{1}{Z_\rho}\int [\dd\rho ]\exp\left(\frac{N}{2}\sum_{i\neq j}\frac{z_i - z_j}{u_i - u_j}\rho^i_j\rho^j_i + N\Tr\left(\ln \left(\rho + \frac{1}{z-z}\epsilon\bar\epsilon\right)\right)\right)\\
+\end{equation}
+which after a shift $\rho^i_j \mapsto \rho^i_j - \frac{1}{z_i - z_j} \epsilon^i\bar\epsilon_j$, leads to a modified saddle equation:
+\begin{equation}
+(z_i - z_j)\rho^i_j + (u_i- u_j)(\rho^{-1})^i_j  = \epsilon^i\bar\epsilon_j \quad \text{equivalently} \quad [\zeta,\rho] + [\mu, \rho^{-1}] = \epsilon\bar\epsilon
+ \label{eq:SEflavour}
+\end{equation}
+
+with $\zeta$ and $\mu$ the same diagonal matrices with eigenvalues $z_i$ and $u_i$ respectively. Note these equations may only hold if the BRST condition $\epsilon^i\bar\epsilon_i$=0 is satisfied.
+
+If we write as before 
+\begin{align}
+B(a) &= a \mu -  \rho\\
+C(a) &= a \zeta + \rho^{-1} 
+\end{align}
+then $B$ and $C$ no longer commute. Instead, they satisfy 
+\begin{equation}
+	[B(a), C(a)] = a \epsilon\bar\epsilon
+\end{equation}
+which resembles the F-term constraints on the data of an ADHM construction of an instanton configuration. 
+
+The corresponding ADHM  construction would use a complex of the form 
+\begin{equation}
+	\bC^f \xrightarrow{d_1} \bC^{f} \oplus \bC^{f} \oplus \bC^{F|F} \xrightarrow{d_2} \bC^f
+\end{equation}
+
+with maps $d_1$ and $d_2$ which satisfy $d_2 d_1=0$. We find that the natural choice extending \eqref{eq:brane_complex} and \eqref{eq:brane_differentials}
+\begin{align}
+d_1 &= 
+\begin{pmatrix}
+-\rho^{-1}(\mu c - d) + \zeta \\
+\,\,\,\,\,\rho^{-1}(\mu a -b) - 1\\
+-\bar\epsilon
+\end{pmatrix}\\
+d_2 &= \left(\mu a - b -\rho \quad \mu c -d -\zeta\rho \quad \epsilon\right)
+\end{align}
+gives precisely such a complex.
+
+We therefore propose this as our candidate D-brane system \al{instanton somewhere?} holographic dual to a specific saddle for the correlation function of generalized determinants. 
+{\bf How can we test this proposal? Can we compute the variation of an action? Single trace 1-pt functions?}

@@ -1,0 +1,65 @@
+The previous presentation obfuscates a bit the $SL(2)_L \times SL(2)_R$ symmetries of the problem \al{I have to define them more explicitly if I use this sentence}, simply because it gives the $a$ coordinate a preferential treatment. It is one of the main results of this work to provide a construction that respects these symmetries.
+
+To do so let's rewrite the condition that the $B,C,D$ matrices have a common eigenvector as the statement that the set of matrices 
+\begin{align}
+B(a)-b &= \mu a -b - \rho \cr
+C(a)-c &= \zeta a -c + \rho^{-1} \cr
+D(a)-d &= \mu \zeta a -d - \zeta \rho + \rho^{-1} \mu 
+\end{align}
+
+have a common null vector. If we multiply the second matrix by $\mu$ on the right and subtract it from the third we get a more symmetric pair of matrices 
+\begin{align}\label{eq:new_matrices}
+M_1 &\coloneqq \mu a -b - \rho \cr
+M_2 &\coloneqq \mu c -d - \zeta \rho 
+\end{align}
+which are co-variant under $SL(2)_L \times SL(2)_R$ and have a common null vector on the spectral curve. Had we used the equivalent expression for $D(a) = \mu \zeta a - \rho \zeta  + \mu \rho^{-1} $, and instead multiplied $C-c$ with $\mu$ from the left, we would've obtained the matrix 
+\begin{align}
+M_2' \coloneqq \mu c -d - \rho \zeta
+\end{align}
+
+We'll make use of $M_2'$ momentarily.
+
+Conversely, if $M_1$ and $M_2$ have a common null vector then we must have common eigenvector for $B$ by definition of $M_1$ and $C$ since 
+\begin{equation}	
+cM_1 - aM_2  = c(\mu a -b - \rho ) - a(\mu c -d - \zeta \rho) = ( \zeta a -c + \rho^{-1})\rho =(C(a)-c)\rho
+\end{equation}
+
+So we conclude that the $B,C,D$ matrices have a common eigenvector iff  $M_1$ and $M_2$  have a common null vector with the latter giving a more symmetric presentation of the spectral curve. 
+
+Finally, a D-brane in the B-model is not uniquely characterized by its support: that information should be supplemented by a line bundle or vector bundle on the worldvolume. 
+A candidate line bundle was guessed in \cite{giant_gravitons_kasia}, however a better way to present a D-brane is as a complex of coherent sheaves which we proceed to do. 
+
+Denote as $l$ the number of determinant insertions. There is a reasonably standard way to build a complex for a spectral curve \al{Maybe write down the complex in terms of $B$ and $C$, and say the following is quasi-isomorphic}:  
+\begin{equation}\label{eq:brane_complex}
+\bC^{l} \xrightarrow{d_1} \bC^{l} \oplus \bC^{l} \xrightarrow{d_2} \bC^{l}
+\end{equation}
+
+with maps $d_1$ and $d_2$ given in terms of the $M_1$, $M_2$ and $M_2'$ matrices \al{WRONG COMPLEX CHECK YOUR IPAD}
+\begin{align}
+d_1 &= {-\rho^{-1} M_2'\choose  \,\,\,\,\,\rho^{-1}M_1} \\
+d_2 &= \left(M_1 \quad  M_2\right) 
+\end{align}
+
+explicitly
+\begin{align}\label{eq:brane_differentials}
+d_1 &= {-\rho^{-1}(\mu c - d) + \zeta \choose \,\,\,\,\,\rho^{-1}(\mu a -b) - 1}\\
+d_2 &= \left(\mu a - b -\rho \quad \mu c -d -\zeta\rho\right)
+\end{align}
+
+and condition $d_2 d_1=0$ guaranteed by the fact that $\rho$ is a saddle
+\begin{align}
+d_2 d_1 = M_1\rho^{-1}M_2' - M_2 \rho^{-1} M_1 = [\zeta, \rho]+ [\mu, \rho^{-1}]
+\end{align}
+
+The complex is a very natural candidate to define the D1 brane dual to a given saddle. \al{Are there any checks needed?}
+
+
+% The condition that $B,C$, and therefore $D$, were mutually commuting was guaranteed by virtue of $\rho$ being a saddle
+% \begin{align}
+% [B(a),C(a)] = a([\zeta, \rho]+ [\mu, \rho^{-1}])
+% \end{align}
+
+% One may find a third equivalent statement in terms of $M_1, M_2$ and $M_2'$ by substituting $B$ and $C$ in the expression above:
+% \begin{align}
+% M_1 \rho^{-1} M_2' - M_2 \rho^{-1} M_1 = [\zeta, \rho]+ [\mu, \rho^{-1}]
+% \end{align}

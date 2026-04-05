@@ -1,0 +1,87 @@
+%=============================================================
+% PAPER 1: D-Brane Systems in Twisted Holography and SO/Sp Chiral Algebras
+% Authors: Adrián López-Raven
+%=============================================================
+
+\chapter{D-Brane Systems in Twisted Holography and \texorpdfstring{$SO$/$Sp$}{SO/Sp} Chiral Algebras}
+
+\chaptermark{D-Brane Systems in Twisted Holography}
+
+\begin{quote}
+\textit{Abstract.} We study correlation functions of baryon and determinant operators for the chiral algebras obtained from the twist of $\mathcal{N}=4$ SYM with $U(N)$ gauge group. In the context of Twisted Holography, we conjecture that a dual description should involve a D1-D5 brane system, and we construct from the correlators a candidate dual brane in the form of a derived coherent sheaf in $SL_2(\bC)$. Extending this analysis, we compute similar baryon/determinant correlators of chiral algebras in symmetric and antisymmetric representations of $SO$ and $Sp$ gauge groups and construct the candidate dual branes. These branes exhibit $\mathbb{Z}_2$ identifications consistent with conjectures relating $SO/Sp$ chiral algebras to Kodaira-Spencer theory on $SL_2(\mathbb{C})/\mathbb{Z}_2$ and the Type I topological string on $SL_2(\mathbb{C})$.
+\end{quote}
+
+\section{Introduction}
+
+In 2018, Costello and Gaiotto introduced a novel holographic correspondence known as Twisted Holography. This duality, already foreshadowed in \cite{Gopakumar:1998ki} as a B-model analog to Gopakumar-Vafa duality, and partially explored in \cite{Bonetti:2016nma}, was formulated precisely in \cite{costello2021twistedholography}\footnote{A holographic setup similar in spirit to \cite{costello2021twistedholography} can also be found in \cite{Ishtiaque:2018str_topological_holography}.}. A concise summary of the topic can be found in \cite{Budzik:2023nnx_non_conformal_vacua}, which highlights how Twisted Holography emerges as the supersymmetric twist of the standard Maldacena holography.
+
+Twisted Holography can also be understood as the application of a Maldacena-type construction to the B-model. Specifically, one considers a stack of \( N \) D-branes placed along a \( \mathbb{C} \) subspace of a \( \mathbb{C}^3 \) bulk. In the large-\( N \) limit, the worldvolume theory on the D-brane stack is found to be holographically dual to the bulk gravity theory in a backreacted background. For the B-model, the stack supports a two-dimensional chiral algebra as its worldvolume theory. On the other hand, the bulk theory corresponds to Kodaira-Spencer theory \cite{Bershadsky:1993cx_Kodaira_Spencer_Vafa}, also known as BCOV theory \cite{costello2012quantumbcovtheorycalabiyau}, defined in a backreacted geometry that transitions from $\mathbb{C}^3$ to $SL_2(\mathbb{C})$.\\
+
+In this work we propose a novel entry in the Twisted Holography correspondence, matching baryonic operators in the boundary chiral algebra and D1-D5 brane systems in the bulk. \\
+
+A family of D1 branes was found in \cite{giant_gravitons_kasia}, arising in the bulk from the insertion of determinant operators in the boundary. More specifically, starting from determinant insertions in the boundary chiral algebra, they identified the surface in the bulk wrapped by the dual D1 brane and the associated Chan-Paton bundle.
+
+As for the space-filling D5's, they were originally introduced in \cite{costello2021twistedholography} and conjectured to be in correspondence with the introduction of additional boundary ``quarks", $J(z), I(z)$, living in the fundamental and antifundamental representation of the gauge group.
+
+This dictionary
+\begin{align}
+\det(\mathcal{O})   &\xleftrightarrow{\qquad} \text{D1-Branes}\\
+I(z),J(z) &\xleftrightarrow{\qquad} \text{D5-Branes}
+\end{align}
+motivated the driving question of this work: \emph{In the presence of both determinant operators and quarks, can one find novel instantonic deformations like those found in the physical theories in Dp-D(p-4) brane systems \cite{Witten:1994tz_instantons_D_brane_systems}\cite{Douglas:1996uz_gauge_fields_and_d_branes}\cite{Douglas:1995bn_branes_with_branes}? }
+
+The answer is in the affirmative: By recasting the  determinants as integrals over 0d fermionic fields
+\begin{align}
+\det(\mathcal{O}) = \int [d\psi d\psibar] e^{\psibar \mathcal{O}\psi}
+\end{align}
+
+one may add an additional deformation mixing both the $I,J$ fields with $\psi$ and $\bar\psi$
+\begin{align}
+\int [d\psi d\psibar] e^{\psibar \mathcal{O}\psi +  I\psi + \bar\psi J}
+\end{align}
+For these operators, we are able to construct a candidate dual brane system, in the form of a derived coherent sheaf. That is, we construct a chain complex that encodes both the data of the deformed space wrapped by the brane and the associated Chan-Paton bundle\footnote{We make brief remarks of why these complexes encode the data of a brane in Section \ref{sec:a_brane_as_a_complex}. A detailed introduction to branes as derived coherent sheaves can be found in \cite{Sharpe:2003dr_D_branes_and_sheaves} and \cite{Pietromonaco:2017xup_derived_category_of_coherent_sheaves}.}. Moreover, our construction subsumes the giant graviton construction from \cite{giant_gravitons_kasia} as a subcase, and provides for it a more symmetric presentation.
+
+This work arose from an effort to identify instantonic deformations in the chiral algebra where matter fields are in the antisymmetric representation of an \( Sp(2N) \) gauge group. The question naturally emerged as the presence of quarks is required to avoid gauge anomalies.
+
+The second half of this work studies the instanton deformations for this chiral algebra and other cases involving symmetric and antisymmetric representations of both gauge groups $Sp$ and $SO$. In all cases, we construct the candidate dual branes as a derived coherent sheaf. In contrast with the $U(N)$ chiral algebra, these branes exhibit identifications between the Chan-Paton bundle and its dual bundle, in addition to $\bZ_2$ identifications relating different points of the brane. These findings provide evidence for conjectures in the literature \cite{Jake_Abajian:2024rjq} relating these $SO/Sp$ chiral algebras to Kodaira-Spencer theory on $SL_2(\mathbb{C})/\mathbb{Z}_2$ and the Type I Topological String \cite{costello2020anomalycancellationtopologicalstring} on $SL_2(\mathbb{C})$.
+
+\subsection{Structure of the Paper}
+
+In Section \ref{sec:On_the_Bulk_Geometry_and_its_Symmetries}, we review the construction of the asymptotic boundary of $SL_2(\bC)$ and discuss some of its symmetries. Section \ref{sec:gauged_chiral_algebras} introduces the $U(N)$ chiral algebra relevant for twisted holography and examines certain aspects of its BRST cohomology. In Section \ref{sec:A_Complex_for_an_Instanton}, we define the brayon and determinant operators for which we propose a conjectural dual brane system, and present the main construction of this work: the dual brane in the form of a derived coherent sheaf. Section \ref{sec:SO_Sp} introduces the chiral algebras with $SO(N)$ and $Sp(2N)$ gauge groups and constructs the corresponding complexes for their dual branes. Additionally, we demonstrate how these branes exhibit $\bZ_2$ identifications, providing evidence for conjectures about the holographic duals of the $SO$ and $Sp$ chiral algebras.
+
+\section{On the Bulk Geometry and its Symmetries}\label{sec:On_the_Bulk_Geometry_and_its_Symmetries}
+\input{paper1/0_On_the_Bulk_Geometry_and_its_Symmetries/0_On_the_Bulk_Geometry_and_its_Symmetries}
+
+\section{Lightning Review of Gauged Chiral Algebras and their BRST Cohomology}\label{sec:gauged_chiral_algebras}
+\input{paper1/1_CAs_and_their_cohos/CAs_and_their_cohos}
+
+\section{A Complex for a Brane}\label{sec:A_Complex_for_an_Instanton}
+\input{paper1/2_A_Complex_for_an_Instanton/A_Complex_for_an_Instanton}
+
+\section{Twisted Holography with \texorpdfstring{$SO$ and $Sp$}{SO and Sp} gauge group}\label{sec:SO_Sp}
+\input{paper1/3_SO_Sp/SO_Sp}
+
+\section{Conclusions}
+
+In \cite{giant_gravitons_kasia}, the authors were able to construct, from correlators of determinant operators in the $U(N)$ chiral algebra, the corresponding dual brane in the bulk. In this work, we improved upon their construction by expressing the data of the brane in terms of a complex of coherent sheaves, a more natural way to define branes in the B-model.
+For correlators  mixing determinant and baryon operators
+\begin{align}\label{eq:instanton_deformations_conclusions}
+\int [d\psi d\psibar] e^{\psibar Z\psi + \psibar J \epsilon + \bar\epsilon I\psi}
+\end{align}
+our approach generalizes naturally, producing a new derived coherent sheaf. We propose that this sheaf encodes the data of a conjectural dual D-brane system, that mixes the determinant D1 brane and the space-filling D5 brane.
+
+We further extended this construction to chiral algebras with $SO$ and $Sp$ gauge groups in symmetric and antisymmetric representations. The resulting brane systems exhibit $\bZ_2$ identifications consistent with conjectures of the holographic dual theories \cite{Jake_Abajian:2024rjq}. Specifically, for chiral algebras in the adjoint representation, the holographic dual is conjectured to be Kodaira-Spencer theory on $SL_2(\mathbb{C})/\mathbb{Z}_2$. Our candidate dual brane naturally incorporates the required orientifold identifications.
+
+For chiral algebras where $X$ and $Y$ lie in the antisymmetric representation of $Sp(2N)$ or the symmetric representation of $SO(N)$, the dual theory is conjectured to be the Type I topological string on $SL_2(\mathbb{C})$. In this case as well, the Chan-Paton bundle of the candidate dual brane possesses the identifications necessary to match the dual theory.
+
+\section{Acknowledgments}
+
+I am grateful to Davide Gaiotto for suggesting the problem to me and to Kevin Costello and Jacob Abajian for insightful discussions about the dual theories of these chiral algebras. I also want to thank Kasia Budzik for her invaluable help during the early stages of this work.
+
+This research was supported in part by a grant from the Krembil Foundation. This work is supported by the NSERC Discovery Grant program and by the Perimeter Institute for Theoretical Physics. Research at Perimeter Institute is supported in part by the Government of Canada through the Department of Innovation, Science and Economic Development Canada and by the Province of Ontario through the Ministry of Colleges and Universities.
+
+\appendix
+
+\section{In detail calculation of \texorpdfstring{$SO(N)$ and $Sp(N)$}{SO(N) and Sp(N)} determinants}\label{app:detailed_SO_Sp_calculation}
+
+\input{paper1/Appendix/in_detail_calculation}

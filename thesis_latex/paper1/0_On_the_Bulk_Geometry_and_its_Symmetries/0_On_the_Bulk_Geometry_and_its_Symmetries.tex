@@ -1,0 +1,81 @@
+All the chiral algebras we study in this work have as their holographic dual the Kodaira-Spencer theory on an \( SL_2(\mathbb{C}) \) background (or a related orientifold theory). However, in this work we do not make use of specific details of Kodaira-Spencer theory. Instead, we focus on reviewing key properties of the underlying \( SL_2(\mathbb{C}) \) geometry, which facilitate elementary holographic matches with the boundary chiral algebra.  
+
+% All the chiral algebras we'll study will have as holographic \dg{typo} dual the Kodaira-Spencer Theory on an $SL_2(\bC)$ (or some orientifold theorof) background. We'll have nothing to say about Kodaira-Spencer in this work. Instead, we review some properties of the underlying $SL_2(\bC)$ geometry that provide some elementary holograhic matches to the boundary chiral algebra. \al{improve} \dg{Improve presentation}
+
+First, we review how to construct the conformal boundary of $SL_2(\bC)$. $SL_2(\bC)$ is defined as the space of matrices that satisfy the relation:
+\begin{align}
+ad - bc = 1
+\end{align}
+
+% All the chiral algebra we'll study have two $SL(2)$ symmetries we'll make frequent use of \al{maybe change sentence}: Global conformal transformations and an $SL(2)$ R-symmetry\footnote{This symmetry is a remnant of the R-symmetry of the original untwisted theory}  mixing $X$ and $Y$. These two find a natural holographic correspondence, respectively, on the left and right actions of $SL_2(\bC)$ on itself, which constitute symmetries of the bulk theory. Following \cite{costello2021twistedholography}, we refer to these as $SL_L(2)$ and $SL_R(2)$.
+
+To construct its conformal boundary, we apply analogous heuristics to those used for defining the boundary of \( AdS \) \cite{witten1998antisitterspaceholography}. To make \( a \), \( b \), \( c \), and \( d \) approach infinity, we scale them simultaneously by a constant factor \( k \):
+\begin{align}
+k^2(ad - bc) = 1
+\end{align}
+
+and then take the limit as \( k \to \infty \). In this limit, the points at infinity must satisfy the condition
+\begin{align}\label{eq:conformal_boundary_equation}
+ad - bc = 0
+\end{align}
+
+where, having allowed ourselves an arbitrary scaling in the limit to find \eqref{eq:conformal_boundary_equation}, we take it that $a,b,c,d$ are defined up to a simultaneous rescaling\footnote{This approach can be made more rigorous, as discussed in section 7 of \cite{costello2021twistedholography}, by noting that a natural compactification of \( SL_2(\mathbb{C}) \) is the projective variety \( \{(A:B:C:D:V) \mid AD - BC = V^2 \} \). The original \( SL_2(\mathbb{C}) \) corresponds to the patch \( V \neq 0 \), while the points with \( V = 0 \), i.e., \( \{(A:B:C:D) \mid AD - BC = 0 \} \), define the conformal boundary.}. Thus we conclude, that the conformal boundary of $SL_2(\bC)$ consists of matrices of rank 1 defined up to scaling. Additionally, these matrices can be factorized
+\begin{align}
+\begin{pmatrix}
+a & b\\
+c & d
+\end{pmatrix}=
+\begin{pmatrix}
+q_1\\
+q_2
+\end{pmatrix}(p_1 \quad p_2)
+\end{align}
+
+where each factor is separately defined up to scaling. This leads to the punchline
+\begin{equation}
+\partial SL_2(\bC) \cong (\bC^2 \times \bC^2) / \text{Scale} \cong \bC P^1\times\bC P^1
+\end{equation}
+
+The chiral algebra we introduce in the next section consist of (forgetting ghosts) two fields $X(z)$ and $Y(z)$. The first $\bC P^1$ is their base space, while the second is their target. 
+
+To parametrize the $\bC P^1$'s, we use the coordinates
+\begin{align}\label{eq:boundary_CP1_coordinates}
+z \coloneqq \frac{q_2}{q_1} = \frac{c}{a} = \frac{d}{b} \quad \text{and} \quad u \coloneqq \frac{p_2}{p_1} = \frac{b}{a} = \frac{d}{c}
+\end{align}
+
+Having described the boundary, we now highlight two symmetries of $SL_2(\bC)$ that find a natural match with symmetries of our chiral algebras.  $SL_2(\bC)$ may act on itself via group multiplication from the left and from the right. Following \cite{costello2021twistedholography}, we denote these two actions as $SL_L(2)$ and $SL_R(2)$. Their actions on bulk and boundary are:
+
+For \( SL_L(2) \):
+\begin{align}\label{eq:SL2L_definition}
+\begin{pmatrix}
+a & b\\
+c & d
+\end{pmatrix}\mapsto
+\begin{pmatrix}
+\alpha & \beta\\
+\gamma & \delta
+\end{pmatrix}
+\begin{pmatrix}
+a & b\\
+c & d
+\end{pmatrix};\quad z \mapsto \frac{\delta z + \gamma}{\beta z + \alpha};\quad
+u \mapsto u
+\end{align}    
+
+For $SL_R(2)$: 
+\begin{align}\label{eq:SL2R_definition}
+\begin{pmatrix}
+a & b\\
+c & d
+\end{pmatrix}\mapsto
+\begin{pmatrix}
+a & b\\
+c & d
+\end{pmatrix}
+\begin{pmatrix}
+\alpha & \beta\\
+\gamma & \delta
+\end{pmatrix};\quad
+z \mapsto z;\quad
+u \mapsto \frac{\delta u + \beta}{\gamma u + \alpha}
+\end{align}
