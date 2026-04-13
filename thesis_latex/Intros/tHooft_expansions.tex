@@ -1,0 +1,146 @@
+\subsection{The Large \texorpdfstring{$N$}{N} Expansion and Ribbon Graphs}
+\label{subsec:tHooft_expansion}
+
+The simplest setting in which 't Hooft's ideas~\cite{tHOOFT1974} can be illustrated is in Gaussian matrix integrals. We will show that just by studying correlation functions of traces of matrices, one can quickly arrive at what seems like a string theory expansion. 
+
+Let $M$ be an $N \times N$ Hermitian matrix, with probability measure
+\begin{equation}\label{eq:gaussian_measure}
+    d\mu(M) \;=\; \frac{1}{Z}\, [dM] \; e^{-\frac{1}{\hbar}\,\Tr M^2}
+\end{equation}
+where $Z$ is the appropriate normalization factor.
+
+A typical problem in physics consists in calculating expectation values of traces of powers $M$ in the limit that $\hbar \to 0$ 
+\begin{equation}\label{eq:correlator_of_traces}
+    \left\langle \frac{1}{\hbar}\Tr M^{n_1} \cdots \frac{1}{\hbar}\Tr M^{n_k} \right\rangle
+\end{equation}
+where the answer is a Laurent series in $\hbar$. Given the gaussian measure, the correlator is easily computed via Wick contractions, which means the calculation may be expressed in terms of Feynman diagrams. The $\frac{1}{\hbar}$ normalization factor in front of each trace guarantees that the $\hbar$ expansion is controlled by the number of loops in the corresponding Feynman diagram. 
+
+In 't Hooft expansions, however, one considers not just the semiclassical limit $\hbar \to 0$, but the so-called 't Hooft limit, in which $\hbar$ tends to zero while simultaneously the rank of the matrix, $N$, tends to infinity, while holding their product $\hbar N = \lambda$ fixed. In this limit, standard Feynman diagrams must be modified to account for the new combinatorics arising at large $N$. This modification leads to the elegant graphical language of ribbon (also called fat) graphs, which naturally organize the expansion and reveal its connection to topology and string theory. We now proceed to introduce these diagrammatic techniques.
+
+The two-point function of the gaussian theory is given by
+\begin{equation}
+\label{eq:two_point_function}
+    \langle M^a{}_b\, M^c{}_d \rangle \coloneqq \int d\mu(M) M^a{}_b\, M^c{}_d \;=\; \hbar\,\delta^a{}_d\,\delta^c{}_b
+\end{equation}
+where $a,b,c,d \in \{1,\ldots,N\}$ are matrix indices. higher $n$-point funtions are determined via wick contractions, which we denote by 
+\begin{align*}
+    \wick{\c1 M^a{}_b\, \c1  M^c{}_d} \coloneqq \langle M^a{}_b\, M^c{}_d \rangle \;=\; \hbar\,\delta^a{}_d\,\delta^c{}_b
+\end{align*}
+
+We'll represent this two point function graphically, via the \emph{double-line} notation:
+\begin{equation*}
+\begin{aligned}
+\left\langle
+\begin{tikzpicture}[baseline=0, scale=1, thick]
+    % four vertical legs (centered)
+    \foreach \x/\lab/\dir in {
+    0/a/1,
+    0.8/b/-1,
+    2/c/1,
+    2.8/d/-1
+    }{
+    % endpoints
+    \fill (\x,0.5) circle (2pt);
+    \node[above] at (\x,0.5) {$\lab$};
+
+    % lines with alternating orientation
+    \ifnum\dir=1
+        \draw[midarrow] (\x,-0.5) -- (\x,0.5);
+    \else
+        \draw[midarrow] (\x,0.5) -- (\x,-0.5);
+    \fi
+    }
+\end{tikzpicture}
+\right\rangle
+&\;=\;
+\begin{tikzpicture}[baseline=0, yshift= 0.1cm, scale=1, thick]
+    \def\sep{0.35}
+
+    % nodes
+    \foreach \x/\y in {0/\sep, 2/\sep, 0/-\sep, 2/-\sep} {
+        \fill (\x,\y) circle (2pt);
+    }
+
+    % labels
+    \node[left]  at (0,\sep) {$b$};
+    \node[right] at (2,\sep) {$c$};
+    \node[left]  at (0,-\sep) {$a$};
+    \node[right] at (2,-\sep) {$d$};
+
+    % strands
+    \draw[midarrow] (0,\sep) -- (2,\sep);
+    \draw[midarrow] (2,-\sep) -- (0,-\sep);
+\end{tikzpicture}\\[0.5cm] 
+\langle M^a{}_b\, M^c{}_d \rangle &\;=\; \hbar\,\delta^a{}_d\,\delta^c{}_b
+\end{aligned}
+\end{equation*}
+
+\noindent where:
+\begin{itemize}\item Each pair of lines is one of the $M$ matrices.
+    \item Each line keeps track of an index.
+    \item The arrows indicate whether it is an upper or lower index.
+    \item Taking correlation functions generates Kronecker deltas, which we represent graphically as gluing lines making sure arrows glue compatibly.    
+\end{itemize}
+
+Traces can also be represented in this graphical notation. Take $\Tr M^3$ as an example
+\begin{equation*}
+\Tr M^3 = M^a{}_b\,M^b{}_c\,M^c{}_a =\raisebox{-0.45\height}{\includegraphics[height=7em]{Intros/Figures/trace M cubed.pdf}}
+\end{equation*}
+Here each spoke is a matrix $M$ and each shared line a contracted index, with arrows distinguishing upper indices from lower ones. 
+
+Now we show how Riemann surfaces emerge from the study of correlators for this simple theory, starting from $\langle \frac{1}{\hbar}\Tr M^4 \rangle$ to illustrate ideas.
+
+By Wick's theorem, the correlator $\langle \frac{1}{\hbar}\Tr M^4 \rangle$ is a sum over all ways of wick contracting the $M$s  
+\begin{equation}
+\left\langle \frac{1}{\hbar}\Tr M^4 \right\rangle = \frac{2}{\hbar}\wick{\textcolor{NavyBlue}{\Tr \c1 M  \c1 M \c2 M \c2 M}} + \frac{2}{\hbar}\wick{\textcolor{orange}{\Tr \c1 M  \c2 M \c1 M \c2 M}}
+\end{equation}
+Representing the wick contractions with gluing in double line notation, and omitting arrows in the graphs to avoid cluttering, we can write the last equation as
+\begin{equation}\label{eq:ribbon_graphs}
+\raisebox{-0.45\height}{\includegraphics[height=7em]{Intros/Figures/quartic_ribbons.pdf}}
+\end{equation}
+
+Let a circle in the graph, be a line that joins of itself. In our example, the blue graph has three circles, while the orange one has one. Here comes the key observation: Every circle in the graph comes with an accompanying factor of $N$. The reason being that, as one wick contracts indices, one concatenates kronecker deltas, $\delta^a{}_b\delta^b{}_c = \delta^a{}_c$. Once the line closes on itself, we end up with a kronecker delta summed over itself, $\delta^a{}_a = N$. Each circle generates one of these factors. 
+All else being equal, this means the blue diagram in the large $N$ limit, will get an enhancement w.r.t. the orange one by virtue of having more circles, and should be dominant in the large $N$ limit.  
+
+% Let us count explicitly for both diagrams. Each has $V = 1$ vertex (one trace insertion, costing $\hbar^{-1}$) and $E = 2$ edges (two Wick contractions, each costing $\hbar$). The planar diagram has $F = 3$ faces, the non-planar one has $F = 1$. Their contributions are therefore
+% \begin{equation}
+%     \text{planar:} \quad \hbar^{E-V} \cdot N^F = \hbar^{1} \cdot N^3, \qquad
+%     \text{non-planar:} \quad \hbar^{1} \cdot N^1.
+% \end{equation}
+% Notice that the exponent of $N$ is $F - E + V = 3 - 2 + 1 = 2$ for the planar diagram and $1 - 2 + 1 = 0$ for the non-planar one. These are not arbitrary numbers: they are the Euler characteristics $\chi = 2 - 2g$ of the sphere ($g=0$) and the torus ($g=1$), respectively. The planar diagram lives on the sphere; the non-planar one requires a torus. The power of $N$ is a topological invariant of the surface the diagram is drawn on.
+Instead of determining exactly the specific order in $\hbar$ and $N$ of the diagrams in the previous example, it'll prove more illuminating to do so for an arbitrary ribbon graph in an arbitrary correlator of traces $\left\langle \frac{1}{\hbar}\Tr M^{n_1} \cdots \frac{1}{\hbar}\Tr M^{n_k} \right\rangle$.
+
+For each trace in the correlation function, we get the normalization factor of $\frac{1}{\hbar}$. We'll denote the total number of traces with $V$ for vertices, as each trace is a vertex in the ribbon graph. Moreover, from Eq. \eqref{eq:two_point_function}, we see each wick contraction contributes a factor of $\hbar$. We denote the total number number of these contractions with $E$, as we have one such contraction for each edge in the ribbon graph. Finally, we get a factor of $N$ for each circle in the ribbon graph. We denote the number of these as $F$ for reasons that will become clear momentarily. We conclude that a given ribbon graph is of order $O(\hbar^{E - V} N^F)$. 
+
+'t Hooft's stroke of genius, comes from taking $N$ to be of order $1/\hbar$, which implies that the order of a given ribbon graph is instead  
+\begin{equation}
+    O(\hbar^{E - V - F}) = O(\hbar^{-\chi})
+\end{equation}
+
+where we find the famous formula $F - E + V$ for the Euler characteristic $\chi$. 
+
+By gluing a disk to each circle of the ribbon graph, it's easy to convince oneself that one may ``fill in" the graph and turn it into a Riemann surface\footnote{More precisely the ribbon graph provides a cellular decompositions of this surface.}; $\chi$ is the Euler characteristic of this surface. For the ribbon graphs from above (Eq.~\eqref{eq:ribbon_graphs}) we get
+\begin{equation}
+    \raisebox{-0.45\height}{\includegraphics[height=7em]{Intros/Figures/riemann_surfaces.pdf}}
+\end{equation}
+where the disks were glued disks are represented by the colored regions.
+
+We conclude that the observables of our theory decompose as a sum over marked/punctured Riemann surfaces, where we have a mark for each trace in the correlator (see marks also in example above)
+\begin{align}
+    \bigg\langle \frac{1}{\hbar}\Tr M^{n_1} \cdots \frac{1}{\hbar}&\Tr M^{n_k} \bigg\rangle = \sum_\Sigma \hbar^{\chi(\Sigma)} \mathcal{A}_\Sigma \label{eq:genus_expansion}\\
+    &=\;  \raisebox{-0.45\height}{\includegraphics[height=5em]{Intros/Figures/genus_expansion.pdf}}\nonumber
+\end{align}
+
+But this is precisely how observables in string theory are defined. What these surfaces have to do with propagations of strings becomes clear if one turns the punctures into tubes extending to infinity   
+\begin{figure}[!h]
+    \centering\includegraphics[height=15em]{Intros/Figures/string_process.pdf}
+\end{figure}
+
+The surfaces represent string scattering processes, where strings come in, join and split a number of times, to then scatter off. Quantum mechanics prescribes that quantum amplitudes are given by sums over all ways a given process can happen. The sum over surfaces above should tentatively be one such decomposition.
+
+Even though the presented arguments were made in the context of the gaussian matrix theory, they relied only on basic combinatorics of matrix indices, so they transfer mutatis mutandis to any QFT with matrix valued fields. Whether one can find a dual worldsheet theory that generates the correct amplitude, $\mathcal{A}_\Sigma$ in \eqref{eq:genus_expansion}, for a given Riemann surface $\Sigma$, is not known. Part of the underlying theme of the second part of this work will be to hint at the possibility of \emph{defining} said worldsheet theory from the data of the large $N$ matrix theory, rendering the duality tautological.
+
+For specific cases like the celebrated duality between $\mathcal{N}=4$ SYM and Type IIB in $AdS_5\times S^5$, the precise dual theory is known.  
+
+We will focus in the bulk of our work, to the example of Twisted Holography, for which we now dedicate a few introductory remarks.
+

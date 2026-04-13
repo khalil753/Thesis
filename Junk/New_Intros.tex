@@ -1,0 +1,105 @@
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% NEW GLOBAL INTRODUCTION
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{New Main Introduction}
+
+It is over 50 years since 't Hooft's discovery \cite{tHOOFT1974} that gauge theories in the large $N$ limit define a worldsheet genus expansion \footnote{see \cite{Tong:GaugeTheory} for an introduction}. In what sense \emph{any} field theory of matrices in the large $N$ limit defines a string theory remains an open question, yet famously, there exist specific examples where the precise String Theory dual is known. The paradigmatic example being the Large $N$ limit of $SU(N)$ Super Yang-Mills theory, conjectured to be dual to Type IIB String Theory on $AdS_5 \times S^5$ \cite{maldacena1999large}. More pertinent to this work will be the twist of the aforementioned example, that is, the holographic setup in the B-model String Theory, obtained by backreacting a stack of branes wrapping a $\bC$ inside $\bC^3$. This holographic duality goes by the name of \emph{Twisted Holography}.
+
+Twisted Holography can be understood as the application of a Maldacena-type construction to the B-model. Specifically, one considers a stack of \( N \) D-branes placed along a \( \mathbb{C} \) subspace of a \( \mathbb{C}^3 \) bulk. In the large-\( N \) limit, the worldvolume theory on the D-brane stack is found to be holographically dual to the bulk gravity theory in a backreacted background. For the B-model, the stack supports a two-dimensional chiral algebra as its worldvolume theory. On the other hand, the bulk theory corresponds to Kodaira-Spencer theory \cite{Bershadsky:1993cx_Kodaira_Spencer_Vafa}, also known as BCOV theory \cite{costello2012quantumbcovtheorycalabiyau}, defined in a backreacted geometry that transitions from $\mathbb{C}^3$ to $SL_2(\mathbb{C})$. This framework, introduced by Costello and Gaiotto \cite{costello2021twistedholography}, foreshadowed in \cite{Gopakumar:1998ki} and partially explored in \cite{Bonetti:2016nma}, provides the setting for the work in this thesis.
+
+The 't Hooft expansion itself is key to the holographic dictionary whenever the gravitational side of the duality involves String Theory \cite{maldacena1999large, Witten:1998qj}. Standard weakly-curved ten-dimensional String Theories emerge at large values of the 't Hooft coupling $\lambda \equiv \hbar N$. The duality is still expected to hold at small $\lambda$, but the dual String Theory background is strongly curved or perhaps non-geometric. This ``weak coupling'' regime in holography is of great interest but poorly understood. More generally, our inability to define non-geometric String Theory backgrounds hampers many potential applications of the 't Hooft expansion, such as the formulation of a String Theory dual to $SU(N)$ Yang-Mills theory. A priori, it is not even known if a generic quantum field theory which admits a 't Hooft expansion should always admit a String Theory dual description, in the sense of a specific world-sheet theory whose genus expansion matches the 't Hooft expansion of the QFT, with boundary conditions matching all possible D-brane-like objects.
+
+This work compiles two parallel efforts undergone during my PhD work in this context:
+
+\begin{itemize}
+  \item Extending the existing dictionary of Twisted Holography to include certain families of D-brane systems in the bulk. In particular, we match baryonic operators in the boundary chiral algebra to D1-D5 brane systems in the bulk, constructing their candidate dual branes as derived coherent sheaves. We further extend these constructions to chiral algebras with $SO$ and $Sp$ gauge groups, finding evidence for conjectures relating these theories to Kodaira-Spencer theory on $SL_2(\mathbb{C})/\mathbb{Z}_2$.
+  \item Broadly extending the family of chiral algebras for which we have a holographic dual description. By organizing the 't Hooft expansion data into dg-categories of D-branes, we construct novel dual non-commutative Calabi-Yau geometries for general two-dimensional chiral gauge theories.
+\end{itemize}
+
+The second effort, importantly, has as an additional underlying goal of setting the foundations of what ultimately hopes to be a general framework for defining the String Theory dual to \emph{any} field theory of matrices in the large $N$ limit.
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% NEW PAPER 1 INTRODUCTION
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{New Introduction to D-Brane Systems in TH}
+
+In this work we propose a novel entry in the Twisted Holography correspondence, matching baryonic operators in the boundary chiral algebra and D1-D5 brane systems in the bulk. \\
+
+A family of D1 branes was found in \cite{giant_gravitons_kasia}, arising in the bulk from the insertion of determinant operators in the boundary. More specifically, starting from determinant insertions in the boundary chiral algebra, they identified the surface in the bulk wrapped by the dual D1 brane and the associated Chan-Paton bundle.
+
+As for the space-filling D5's, they were originally introduced in \cite{costello2021twistedholography} and conjectured to be in correspondence with the introduction of additional boundary ``quarks", $J(z), I(z)$, living in the fundamental and antifundamental representation of the gauge group.
+
+This dictionary
+\begin{align}
+\det(\mathcal{O})   &\xleftrightarrow{\qquad} \text{D1-Branes}\\
+I(z),J(z) &\xleftrightarrow{\qquad} \text{D5-Branes}
+\end{align}
+motivated the driving question of this work: \emph{In the presence of both determinant operators and quarks, can one find novel instantonic deformations like those found in the physical theories in Dp-D(p-4) brane systems \cite{Witten:1994tz_instantons_D_brane_systems}\cite{Douglas:1996uz_gauge_fields_and_d_branes}\cite{Douglas:1995bn_branes_with_branes}? }
+
+The answer is in the affirmative: By recasting the  determinants as integrals over 0d fermionic fields
+\begin{align}
+\det(\mathcal{O}) = \int [d\psi d\psibar] e^{\psibar \mathcal{O}\psi}
+\end{align}
+
+one may add an additional deformation mixing both the $I,J$ fields with $\psi$ and $\bar\psi$
+\begin{align}
+\int [d\psi d\psibar] e^{\psibar \mathcal{O}\psi +  I\psi + \bar\psi J}
+\end{align}
+For these operators, we are able to construct a candidate dual brane system, in the form of a derived coherent sheaf. That is, we construct a chain complex that encodes both the data of the deformed space wrapped by the brane and the associated Chan-Paton bundle\footnote{We make brief remarks of why these complexes encode the data of a brane in Section \ref{sec:a_brane_as_a_complex}. A detailed introduction to branes as derived coherent sheaves can be found in \cite{Sharpe:2003dr_D_branes_and_sheaves} and \cite{Pietromonaco:2017xup_derived_category_of_coherent_sheaves}.}. Moreover, our construction subsumes the giant graviton construction from \cite{giant_gravitons_kasia} as a subcase, and provides for it a more symmetric presentation.
+
+This work arose from an effort to identify instantonic deformations in the chiral algebra where matter fields are in the antisymmetric representation of an \( Sp(2N) \) gauge group. The question naturally emerged as the presence of quarks is required to avoid gauge anomalies.
+
+The second half of this work studies the instanton deformations for this chiral algebra and other cases involving symmetric and antisymmetric representations of both gauge groups $Sp$ and $SO$. In all cases, we construct the candidate dual branes as a derived coherent sheaf. In contrast with the $U(N)$ chiral algebra, these branes exhibit identifications between the Chan-Paton bundle and its dual bundle, in addition to $\bZ_2$ identifications relating different points of the brane. These findings provide evidence for conjectures in the literature \cite{Jake_Abajian:2024rjq} relating these $SO/Sp$ chiral algebras to Kodaira-Spencer theory on $SL_2(\mathbb{C})/\mathbb{Z}_2$ and the Type I Topological String \cite{costello2020anomalycancellationtopologicalstring} on $SL_2(\mathbb{C})$.
+
+\subsection{Structure of the Paper}
+
+In Section \ref{sec:On_the_Bulk_Geometry_and_its_Symmetries}, we review the construction of the asymptotic boundary of $SL_2(\bC)$ and discuss some of its symmetries. Section \ref{sec:gauged_chiral_algebras} introduces the $U(N)$ chiral algebra relevant for twisted holography and examines certain aspects of its BRST cohomology. In Section \ref{sec:A_Complex_for_an_Instanton}, we define the brayon and determinant operators for which we propose a conjectural dual brane system, and present the main construction of this work: the dual brane in the form of a derived coherent sheaf. Section \ref{sec:SO_Sp} introduces the chiral algebras with $SO(N)$ and $Sp(2N)$ gauge groups and constructs the corresponding complexes for their dual branes. Additionally, we demonstrate how these branes exhibit $\bZ_2$ identifications, providing evidence for conjectures about the holographic duals of the $SO$ and $Sp$ chiral algebras.
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% NEW PAPER 2 INTRODUCTION
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{New Introduction to Categorical 't Hooft Expansion and Chiral Algebras}
+
+Certain families of gauge theories with classical gauge groups admit a 't Hooft expansion~\cite{tHOOFT1974}: a reorganization of the perturbative expansion where the rank $N$ of the gauge group is treated as being of order $\hbar^{-1}$. The resulting expansion is in many ways analogous to the genus expansion of a String Theory.
+In particular, it naturally includes the analogue of D-branes and open string sectors associated to pairs of D-branes.
+
+We would like to conjecture that any quantum field theory admitting a 't Hooft expansion should also admit a String Theory dual description, and furthermore that there is a systematic way to translate the QFT data into the definition of a worldsheet theory. We will refer to this as the conjecture that String Theory is ``'t Hooft complete''.\footnote{One could perhaps distinguish a strong and weak forms of the conjecture, requiring the $\lambda$ expansion to always converge or allowing perturbative-in-$\lambda$ constructions.}
+
+The notion of 't Hooft completeness poses a conceptual challenge: it requires the existence of world-sheet theories which can systematically reproduce the infinite variety of Feynman diagram expansions which may occur in large $N$ QFTs. There have been several attempts to
+do so for specific theories \cite{Gopakumar:2003ns,Itzhaki:2004te,Razamat:2008zr,Gopakumar:2011ev,Gopakumar:2004qb,Gopakumar:2005fx}, sometimes with partial success, but no general prescription is known.
+
+Typically, the constructions rely on a conformal gauge perspective: the worldsheet theory is described as the BRST reduction of a 2d CFT coupled to a ghost system. We suspect that this assumption may be problematic. At the very least, we find it hard to imagine how the combinatorial data of the Feynman diagrams could be universally reorganized into the data of 2d CFTs.
+
+Strictly speaking, the standard String Theory formalism only requires the world-sheet theory to be a ``dg-TQFT'', i.e. a quantum field theory whose stress-tensor is BRST-exact (sometimes denoted as CohFT) \cite{Witten:1990bs}. Via descent relations, such a dg-TQFT can be used to define integrands for a consistent collection of String Theory amplitudes.\footnote{Assuming that a prescription can be found to deal with ``IR'' divergences from the boundaries of the integration region.}
+
+Unitary, non-cohomological TQFTs such as 3d Chern-Simons theory often admit alternative algebraic/categorical definitions which dispense with local degrees of freedom. For conciseness, we will refer to such definitions as ``TFTs''. The algebraic and categorical structures which can occur in a dg-TQFTs are more intricate and mathematically very rich, but a ``dg-TFT'' description or definition is still possible using tools from Homological Algebra \cite{Kontsevich:1994qz,costello2007topological,2005math......9264C,2006math......5647C}.
+
+A general theme in TFT is that a theory which admits a topological boundary condition can be (re)constructed from data associated to the boundary condition alone. For example, a 3d Turaev-Viro TFT \cite{Turaev2016,TuraevViro1992} can be presented by giving a fusion category of boundary lines.
+
+Crucially, 2d dg-TFT can be associated to an ($A_\infty$) category of dg-topological boundary conditions, aka D-branes \cite{costello2007topological}. For example, the B-model \cite{witten1988topological,witten1991mirror} with a target space $X$ is associated to the derived category of coherent sheaves on $X$ \cite{kontsevich1995homological}. More general dg-categories have been proposed as descriptions of ``non-commutative'' target spaces or, more precisely, non-geometric 2d dg-TQFTs \cite{Ginzburg:2006fu, Kontsevich2008NotesOA,kontsevich2021pre}.
+
+This suggests a general strategy: use the 't Hooft expansion of the QFT to build the category of D-branes for the conjectural dual String Theory and use that category to define or at least constrain the corresponding worldsheet theory as a dg-TFT. Such a construction may potentially lead to a universal dictionary for weak-coupling holography.
+
+As a cautionary note, we should recall that IR divergences plague the integrals which define actual String Theory amplitudes.  In Topological String Theory, it is not uncommon for important contributions to be pushed to the boundary of the integration region \cite{Bershadsky:1993cx,bershadsky1993holomorphic}. A universal combinatorial description of the world-sheet correlation functions and integrands is thus not enough: we also need a universal combinatorial treatment of the IR divergences. In this paper we will focus on the planar ($\hbar \to 0$) limit of the 't Hooft expansion and on the construction of a classical String Theory dual theory, which allows us to mostly ignore this aspect.
+
+One of the main objectives of this paper is to test 't Hooft-completeness of String Theory in the context of two-dimensional chiral gauge theories, generalizing examples which arise as protected sub-sectors of four-dimensional ${\cal N}=2$ Superconformal Gauge Theories \cite{Beem:2013sza}.
+
+In particular, we will learn how to build categories of D-branes from the 't Hooft expansion data, which in known twisted holography examples \cite{Costello:2018zrm} match the coherent sheaves in the dual B-model geometries. For general 2d chiral gauge theories, the resulting categories {\it define} novel dual non-commutative three-dimensional Calabi-Yau geometries.
+
+Schematically, we show that any 2d chiral gauge theory which admits a 't Hooft expansion can always be associated to a ``two-dimensional non-commutative (nc) Calabi Yau cone'' $X_2$. The cone can be promoted to a 3d nc Calabi-Yau geometry in the form of a fibration
+\begin{equation}
+    X_3(0) \equiv X_2(-1) \to \mathbb{C}P^1\,.
+\end{equation}
+A geometric transition gives a family of 3d nc Calabi-Yau geometries $X_3(\lambda)$ depending on the 't Hooft coupling $\lambda$. Intuitively, $X_2$ is a cone over a non-geometric ``space'' $X_2/\mathbb{R}$ akin to $S^3$, and $X_3(\lambda)$ is schematically $AdS_3 \times X_2/\mathbb{R}$.
+
+We claim that the 't Hooft expansion of the 2d chiral gauge theory matches Topological String Theory with target $X_3(\lambda)$. The nc-CY geometries are encoded in 3d Calabi-Yau dg-categories with a direct QFT definition.
+
+\begin{figure}[h]
+    \centering
+\includegraphics[width=0.7\linewidth]{paper2/Figures/Dualities.png}
+    \caption{Top row: canonical twisted holography example, connecting a 2d gauged $\beta \gamma$ system supported on a stack of D-branes and B-model topological strings on $SL(2,\bC)$ \cite{Costello:2018zrm}. Bottom row: generalization studied in this paper, connecting general 2d chiral algebras supported on branes in a 2d nc-CY cone target space and topological strings on a 3d nc-CY geometry.}
+    \label{fig:enter-label}
+\end{figure}

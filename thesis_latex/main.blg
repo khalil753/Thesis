@@ -5,48 +5,44 @@ Reallocating 'name_of_file' (item size: 1) to 5 items.
 The style file: JHEP.bst
 Reallocating 'name_of_file' (item size: 1) to 5 items.
 Database file #1: mono.bib
-Warning--empty booktitle in Sharpe:2003dr_D_branes_and_sheaves
-Warning--can't use both author and editor fields in Segal1988
-Warning--can't use both volume and number fields in beem2020secondary
-You've used 101 entries,
+You've used 3 entries,
             2148 wiz_defined-function locations,
-            1115 strings with 17327 characters,
-and the built_in function-call counts, 28687 in all, are:
-= -- 3005
-> -- 705
+            524 strings with 3730 characters,
+and the built_in function-call counts, 878 in all, are:
+= -- 94
+> -- 16
 < -- 0
-+ -- 285
-- -- 184
-* -- 2101
-:= -- 3894
-add.period$ -- 115
-call.type$ -- 101
-change.case$ -- 94
++ -- 7
+- -- 4
+* -- 61
+:= -- 127
+add.period$ -- 3
+call.type$ -- 3
+change.case$ -- 3
 chr.to.int$ -- 0
-cite$ -- 104
-duplicate$ -- 1623
-empty$ -- 2892
-format.name$ -- 184
-if$ -- 7403
+cite$ -- 3
+duplicate$ -- 45
+empty$ -- 84
+format.name$ -- 4
+if$ -- 221
 int.to.chr$ -- 0
-int.to.str$ -- 101
-missing$ -- 361
-newline$ -- 316
-num.names$ -- 101
-pop$ -- 389
+int.to.str$ -- 3
+missing$ -- 11
+newline$ -- 12
+num.names$ -- 3
+pop$ -- 8
 preamble$ -- 1
 purify$ -- 0
 quote$ -- 0
-skip$ -- 1064
+skip$ -- 33
 stack$ -- 0
-substring$ -- 1624
-swap$ -- 670
+substring$ -- 69
+swap$ -- 20
 text.length$ -- 0
 text.prefix$ -- 0
 top$ -- 0
 type$ -- 0
-warning$ -- 3
-while$ -- 244
-width$ -- 104
-write$ -- 1019
-(There were 3 warnings)
+warning$ -- 0
+while$ -- 8
+width$ -- 4
+write$ -- 31

@@ -54,6 +54,7 @@
 %----------------------------------------------------------------------
 \usepackage{graphicx}
 \usepackage{float}
+\usepackage{svg}
 
 %----------------------------------------------------------------------
 % Colours and annotation (kept for author comments in papers)
@@ -86,7 +87,14 @@
 \usepackage{tikz-cd}
 \usepackage{simpler-wick}
 \usepackage{textgreek}
-
+\usepackage[most]{tcolorbox}
+\tcbset{mygreybox/.style={
+  colback=gray!10!white, % background color
+  colframe=gray!80!black, % border color
+  arc=4mm,                % corner rounding
+  boxrule=0.5pt,          % border thickness
+  left=1em, right=1em, top=0.5em, bottom=0.5em,
+}}
 %----------------------------------------------------------------------
 % Bibliography style  (JHEP format)
 %----------------------------------------------------------------------
@@ -212,6 +220,31 @@
 \newtheorem{theorem}{Theorem}
 \theoremstyle{definition}
 \newtheorem{definition}{Definition}[section]
+
+\usetikzlibrary{decorations.markings}
+
+
+\tikzset{
+  midarrow/.style={
+    postaction={
+      decorate,
+      decoration={
+        markings,
+        mark=at position 0.5 with {\arrow{>}}
+      }
+    }
+  },
+  rarrow/.style={
+    postaction={
+      decorate,
+      decoration={
+        markings,
+        mark=at position 0.5 with {\arrow{>}}
+      }
+    }
+  }
+}
+
 
 %======================================================================
 % DOCUMENT
@@ -348,19 +381,18 @@ This research was supported in part by a grant from the Krembil Foundation, by t
 \addcontentsline{toc}{chapter}{Introduction}
 \markboth{Introduction}{Introduction}
 
-
-
+\input{Intros/New_New_Intros.tex}
 %----------------------------------------------------------------------
 % PAPER 1
 %----------------------------------------------------------------------
 \label{chap:paper1}
-\input{paper1}
+% \input{paper1}
 
 %----------------------------------------------------------------------
 % PAPER 2
 %----------------------------------------------------------------------
 \label{chap:paper2}
-\input{paper2}
+% \input{paper2}
 
 %======================================================================
 % APPENDICES
@@ -390,4 +422,3 @@ This research was supported in part by a grant from the Krembil Foundation, by t
 \bibliography{mono}
 
 \end{document}
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
