@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex main"] 1776109065.92922 "main.aux" "main.bbl" "main" 1776109268.09281 0
+["bibtex main"] 1776109065.92922 "main.aux" "main.bbl" "main" 1776109493.81685 0
   "./JHEP.bst" 1774992890 19999 c86b5f93a8c5d838a263135b613681a4 ""
   "./mono.bib" 1775751537 37164 7feee9dc31d020f7ba3504d20b94bd4c ""
-  "main.aux" 1776109266 8607 8a1c8e7c8069cb52b51d0554746433c5 "pdflatex"
+  "main.aux" 1776109491 8607 8a1c8e7c8069cb52b51d0554746433c5 "pdflatex"
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["pdflatex"] 1776109263.58931 "c:/Users/alopezraven/Documents/Claude/Projects/Thesis/thesis_latex/main.tex" "main.pdf" "main" 1776109268.09491 0
+["pdflatex"] 1776109489.18604 "c:/Users/alopezraven/Documents/Claude/Projects/Thesis/thesis_latex/main.tex" "main.pdf" "main" 1776109493.81847 0
   "C:/Users/alopezraven/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1775942314 81068 299f700eb05b1217173e62b88b513bd0 ""
   "C:/Users/alopezraven/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ecbx1200.pk" 1775321911 31952 a3eace08eb41f3e55004d7500ae76bd1 ""
   "C:/Users/alopezraven/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ecbx1440.pk" 1775321891 40136 7866c854071060e122c201b6a879c999 ""
@@ -285,17 +285,17 @@
   "Intros/Figures/riemann_surfaces.pdf" 1775782058 374600 8f080730b6062437d791a031bf4e5064 ""
   "Intros/Figures/string_process.pdf" 1775830086 111471 7ab0e52d9cf3904b886ea5a3b5feeaf6 ""
   "Intros/Figures/trace M cubed.pdf" 1775700837 37563 f4d79362942f1c1cbbc83769fe5b06ff ""
-  "Intros/New_New_Intros.tex" 1776109262 9581 bdf67e9fada9c575e6cab460f63b3d47 ""
+  "Intros/New_New_Intros.tex" 1776109488 9605 bc5e51b6efe04d373d2d5fc7392c829d ""
   "Intros/Twisted_Holography_Intro.tex" 1776109055 8035 a1af0beea605bbc5436fcc74fc4f6230 ""
   "Intros/tHooft_expansions.tex" 1776109055 10943 7383d0dbc46511ef1dfe46c4985ce214 ""
   "c:/Users/alopezraven/Documents/Claude/Projects/Thesis/thesis_latex/main.tex" 1775942334 15079 f0b7da8eb54acdcbf8269df89b41395d ""
-  "main.aux" 1776109266 8607 8a1c8e7c8069cb52b51d0554746433c5 "pdflatex"
+  "main.aux" 1776109491 8607 8a1c8e7c8069cb52b51d0554746433c5 "pdflatex"
   "main.bbl" 1776109066 647 3f903d663c50d53e6363b4f1809add40 "bibtex main"
-  "main.lof" 1776109266 20 f06013b926d20d994f242e1f23baff30 "pdflatex"
-  "main.lot" 1776109266 20 f06013b926d20d994f242e1f23baff30 "pdflatex"
-  "main.out" 1776109266 3236 f206adf8ef02a129cb69e33c7e6f0930 "pdflatex"
+  "main.lof" 1776109491 20 f06013b926d20d994f242e1f23baff30 "pdflatex"
+  "main.lot" 1776109491 20 f06013b926d20d994f242e1f23baff30 "pdflatex"
+  "main.out" 1776109491 3236 f206adf8ef02a129cb69e33c7e6f0930 "pdflatex"
   "main.tex" 1775942334 15079 f0b7da8eb54acdcbf8269df89b41395d ""
-  "main.toc" 1776109266 2101 1083c19bf740c839fb592d2c7097119d "pdflatex"
+  "main.toc" 1776109491 2101 1083c19bf740c839fb592d2c7097119d "pdflatex"
   "paper1/Appendix/in_detail_calculation.tex" 1774992891 16467 baee35258ad4d5c6d87b16508c5b2dd6 ""
   (generated)
   "main.aux"
