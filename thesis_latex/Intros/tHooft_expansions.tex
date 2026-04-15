@@ -1,4 +1,5 @@
-\subsection{The Large \texorpdfstring{$N$}{N} Expansion and Ribbon Graphs}
+\section*{The Large \texorpdfstring{$N$}{N} Expansion and Ribbon Graphs}
+\addcontentsline{toc}{section}{The Large \texorpdfstring{$N$}{N} Expansion and Ribbon Graphs}
 \label{subsec:tHooft_expansion}
 
 The simplest setting in which 't Hooft's ideas~\cite{tHOOFT1974} can be illustrated is in Gaussian matrix integrals. We will show that just by studying correlation functions of traces of matrices, one can quickly arrive at what seems like a string theory expansion. 
@@ -22,12 +23,12 @@ The two-point function of the gaussian theory is given by
 \label{eq:two_point_function}
     \langle M^a{}_b\, M^c{}_d \rangle \coloneqq \int d\mu(M) M^a{}_b\, M^c{}_d \;=\; \hbar\,\delta^a{}_d\,\delta^c{}_b
 \end{equation}
-where $a,b,c,d \in \{1,\ldots,N\}$ are matrix indices. higher $n$-point funtions are determined via wick contractions, which we denote by 
+where $a,b,c,d \in \{1,\ldots,N\}$ are matrix indices. Higher $n$-point functions are determined via Wick contractions, which we denote by
 \begin{align*}
     \wick{\c1 M^a{}_b\, \c1  M^c{}_d} \coloneqq \langle M^a{}_b\, M^c{}_d \rangle \;=\; \hbar\,\delta^a{}_d\,\delta^c{}_b
 \end{align*}
 
-We'll represent this two point function graphically, via the \emph{double-line} notation:
+We represent this two-point function graphically via the \emph{double-line} notation:
 \begin{equation*}
 \begin{aligned}
 \left\langle
@@ -90,17 +91,17 @@ Here each spoke is a matrix $M$ and each shared line a contracted index, with ar
 
 Now we show how Riemann surfaces emerge from the study of correlators for this simple theory, starting from $\langle \frac{1}{\hbar}\Tr M^4 \rangle$ to illustrate ideas.
 
-By Wick's theorem, the correlator $\langle \frac{1}{\hbar}\Tr M^4 \rangle$ is a sum over all ways of wick contracting the $M$s  
+By Wick's theorem, the correlator $\langle \frac{1}{\hbar}\Tr M^4 \rangle$ is a sum over all ways of Wick-contracting the $M$'s
 \begin{equation}
 \left\langle \frac{1}{\hbar}\Tr M^4 \right\rangle = \frac{2}{\hbar}\wick{\textcolor{NavyBlue}{\Tr \c1 M  \c1 M \c2 M \c2 M}} + \frac{2}{\hbar}\wick{\textcolor{orange}{\Tr \c1 M  \c2 M \c1 M \c2 M}}
 \end{equation}
-Representing the wick contractions with gluing in double line notation, and omitting arrows in the graphs to avoid cluttering, we can write the last equation as
+Representing the Wick contractions as gluings in double-line notation, and omitting arrows to avoid clutter, we can write the above as
 \begin{equation}\label{eq:ribbon_graphs}
 \raisebox{-0.45\height}{\includegraphics[height=7em]{Intros/Figures/quartic_ribbons.pdf}}
 \end{equation}
 
-Let a circle in the graph, be a line that joins of itself. In our example, the blue graph has three circles, while the orange one has one. Here comes the key observation: Every circle in the graph comes with an accompanying factor of $N$. The reason being that, as one wick contracts indices, one concatenates kronecker deltas, $\delta^a{}_b\delta^b{}_c = \delta^a{}_c$. Once the line closes on itself, we end up with a kronecker delta summed over itself, $\delta^a{}_a = N$. Each circle generates one of these factors. 
-All else being equal, this means the blue diagram in the large $N$ limit, will get an enhancement w.r.t. the orange one by virtue of having more circles, and should be dominant in the large $N$ limit.  
+Let a circle in the graph be a line that after gluing closes on itself. In our example, the blue graph has three circles, while the orange one has one. Here comes the key observation: Every circle in the graph comes with an accompanying factor of $N$. The reason being that, as one Wick-contracts indices, one concatenates Kronecker deltas, $\delta^a{}_b\delta^b{}_c = \delta^a{}_c$. Once the line closes on itself, we end up with a Kronecker delta traced over itself, $\delta^a{}_a = N$. Each circle generates one of these factors. 
+All else being equal, the blue diagram will get an enhancement with respect to the orange one by virtue of having more circles, and should be dominant in the large $N$ limit.  
 
 % Let us count explicitly for both diagrams. Each has $V = 1$ vertex (one trace insertion, costing $\hbar^{-1}$) and $E = 2$ edges (two Wick contractions, each costing $\hbar$). The planar diagram has $F = 3$ faces, the non-planar one has $F = 1$. Their contributions are therefore
 % \begin{equation}
@@ -108,9 +109,10 @@ All else being equal, this means the blue diagram in the large $N$ limit, will g
 %     \text{non-planar:} \quad \hbar^{1} \cdot N^1.
 % \end{equation}
 % Notice that the exponent of $N$ is $F - E + V = 3 - 2 + 1 = 2$ for the planar diagram and $1 - 2 + 1 = 0$ for the non-planar one. These are not arbitrary numbers: they are the Euler characteristics $\chi = 2 - 2g$ of the sphere ($g=0$) and the torus ($g=1$), respectively. The planar diagram lives on the sphere; the non-planar one requires a torus. The power of $N$ is a topological invariant of the surface the diagram is drawn on.
-Instead of determining exactly the specific order in $\hbar$ and $N$ of the diagrams in the previous example, it'll prove more illuminating to do so for an arbitrary ribbon graph in an arbitrary correlator of traces $\left\langle \frac{1}{\hbar}\Tr M^{n_1} \cdots \frac{1}{\hbar}\Tr M^{n_k} \right\rangle$.
 
-For each trace in the correlation function, we get the normalization factor of $\frac{1}{\hbar}$. We'll denote the total number of traces with $V$ for vertices, as each trace is a vertex in the ribbon graph. Moreover, from Eq. \eqref{eq:two_point_function}, we see each wick contraction contributes a factor of $\hbar$. We denote the total number number of these contractions with $E$, as we have one such contraction for each edge in the ribbon graph. Finally, we get a factor of $N$ for each circle in the ribbon graph. We denote the number of these as $F$ for reasons that will become clear momentarily. We conclude that a given ribbon graph is of order $O(\hbar^{E - V} N^F)$. 
+Instead of determining the precise order in $\hbar$ and $N$ for the diagrams in the previous example, it'll prove more illuminating to do so for an arbitrary ribbon graph in an arbitrary correlator of traces $\left\langle \frac{1}{\hbar}\Tr M^{n_1} \cdots \frac{1}{\hbar}\Tr M^{n_k} \right\rangle$.
+
+For each trace in the correlation function we get the normalization factor of $\frac{1}{\hbar}$. We denote the total number of traces with $V$ for vertices, as each trace is a vertex in the ribbon graph. Moreover, from Eq. \eqref{eq:two_point_function}, we see each Wick contraction contributes a factor of $\hbar$. We denote the total number of these contractions with $E$, as we have one such contraction for each edge in the ribbon graph. Finally, we get a factor of $N$ for each circle in the ribbon graph. We denote the number of these as $F$ for reasons that will become clear momentarily. We conclude that a given ribbon graph is of order $O(\hbar^{E - V} N^F)$. 
 
 't Hooft's stroke of genius, comes from taking $N$ to be of order $1/\hbar$, which implies that the order of a given ribbon graph is instead  
 \begin{equation}
@@ -123,7 +125,7 @@ By gluing a disk to each circle of the ribbon graph, it's easy to convince onese
 \begin{equation}
     \raisebox{-0.45\height}{\includegraphics[height=7em]{Intros/Figures/riemann_surfaces.pdf}}
 \end{equation}
-where the disks were glued disks are represented by the colored regions.
+where the glued disks are represented by the colored regions.
 
 We conclude that the observables of our theory decompose as a sum over marked/punctured Riemann surfaces, where we have a mark for each trace in the correlator (see marks also in example above)
 \begin{align}

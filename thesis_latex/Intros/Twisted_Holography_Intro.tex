@@ -1,67 +1,66 @@
-\subsection{Twisted Holography: A Lightning Review}
+\mysection{A Brief Review of Twisted Holography}
 
-\subsubsection{Brief remarks about Open-Closed Duality}
+\mysubsection{Twisted Holography as Open-Closed Duality}
 
-In QED, there are two ways one can include the effect of being in the presence of a heavy particle\footnote{By heavy we mean a particle whose trajectory is fixed and non-dynamical; $x^\mu(\tau)$ is a God given input to the problem. Intuitively, heavy things are hard to deviate from their trajectories.}, say a proton:
+In QED, there are two ways one can include the effect of being in the presence of a heavy particle\footnote{By heavy we mean a particle whose trajectory is fixed and non-dynamical; $x^\mu(\tau)$ is a God given input to the problem. Intuitively, heavy things are hard to move.}, say a proton:
 
-\paragraph{Option 1:} Study the joint action of QED coupled to the worldline of the particle, $S = S_{QED} + \int A_\mu \dot{x}^\mu d\tau$, which means calculations will involve Feynman diagrams that exchange photons with the wordline:
+\paragraph{Option 1:} Study the joint action of QED coupled to the particle, $S = S_{QED} + \int A_\mu \dot{x}^\mu d\tau$, which means calculations will involve Feynman diagrams that exchange photons with the particle's worldline:
 \begin{align*}
 \raisebox{-0.45\height}{\includegraphics[height=10em]{Intros/Figures/feynman_diagram_heavy_particle.pdf}}
 \end{align*}
 
-\paragraph{Option 2:} Solve the equations of motion in the presence of the particle $\partial_\mu F^{\mu \nu}_\text{background}(x) = \int \dot{x}^\nu\delta^4(x -x(\tau))$ where $j^\nu_{\text{particle}}$, and expand our theory around the background, $A^{\mu}_\text{background}$ sourced by the particle. 
+\paragraph{Option 2:} Solve the equations of motion in the presence of the particle $\partial_\mu F^{\mu \nu}_\text{background}(x) = \int \dot{x}^\nu\delta^4(x -x(\tau))$  and expand our theory around the background, $A^{\mu}_\text{background}$, sourced by the particle. 
 
-Said succinctly, one can either perform calculations keeping the particle around, or integrate it out, and study the theory in the presence of the coulomb potential it leaves behind.
+In short, one can either perform calculations keeping the particle around or integrate it out and study the theory in the presence of the coulomb potential it leaves behind.
 
-An analogous things happens in String Theory, where one has not only heavy charged objects supported along a worldline, but also supported along surfaces of different dimensionality along space. These heavy objects go by the name of branes.
+An analogous thing happens in String Theory, where one has not only heavy charged objects supported along a worldline, but also supported along surfaces of different dimensionality along space. These heavy objects go by the name of branes.
 
 In the same way that one may study a proton by either keeping track of its Feynman diagrams or integrating it out, one may study String Theory in the presence of branes from two perspectives: Either study the joint system of branes and closed strings, or integrate out the branes and study the closed strings in the backreacted background. Schematically:
 \begin{equation}
-    \text{Branes + Closed Strings}_\text{flat background} = \text{Closed Strings}_\text{backreacted background}
+    \text{Branes + Closed Strings}_\text{ flat background} = \text{Closed Strings}_\text{ backreacted background}
 \end{equation}  
 
 This correspondence goes by the name of \emph{Open-Closed duality}\footnote{From the perspective of a worldsheet theory, observables of string theory in the presence of branes are given by sums over Riemann surfaces with boundaries $\mathcal{A} = \sum_{B,g} \mathcal{A}_{B,g}$. Open-Closed duality is the statement that one may re-sum the boundary contributions, $\sum_{B,g} \mathcal{A}_{B,g} = \sum_{g} \tilde{\mathcal{A}}_{g}$, and the expansion on $\tilde{\mathcal{A}}_g$ provides a \emph{closed} string expansion in the presence of the backreacted background.}.
 
-Applying Open-Closed duality to the B-model in $\bC^3$, with a stack of $N$ D-branes supported in a $\bC$ inside $\bC^3$, in the limit of $N$ going to infinity, leads to the conjecture of Twisted Holography:
+Twisted Holography is essentially Open-Closed duality for the B-model String. In this case, one studies the large $N$ limit\footnote{The fact that we need this limit for the branes to backreact is a subtle consequence of the fact that the closed string coupling is the square of the open string one. If we denote the open string coupling by $g_o$, the action for the joint system is $S = \frac{1}{g_o^2} S_\text{B-model} + \frac{N}{g_o} S_\text{Brane}$. In the 't Hooft limit $N\sim \frac{1}{g_o}$ so both actions are of the same order and therefore the branes may source a background geometry. For comparison, recall that in the QED-plus-proton example, both contributions were controlled by the same ``coupling", $\hbar$, avoinding the need for this subtlety.} of a stack of $N$ D-branes supported along a $\bC = \{(z,0,0)\}$ inside the ambient $\bC^3$ where the B-model propagates. As the physics should be independent on whether one integrates out the brane or not, one arrives to the conjecture of Twisted Holography:
 
 \begin{equation}
-\text{Large $N$ limit of Branes} = \text{B-model in the back reacted geometry $SL(2,\bC)$}
+\text{Large $N$ limit of Branes} = \text{B-model in the backreacted geometry}
 \end{equation}
 
-We'll show momentarily how to calculate this backreaction.
-\subsubsection{The B-model String, a Theory on Complex Structures}
 
-\al{FIND TRANSITION}
-Here we provide an executive summary on the Closed String Field Theory of the B-model. See chapter 3 of \cite{costello2021twistedholography} for a more detailed albeit more abstract introduction.\al{IMPROVE AND FIND BETTER REFERENCE}
+\mysubsection{The B-model String as a Theory of Complex Structures}
 
-In the same way that the physical strings are theories of metrics, the B-model string is a theory of deformations of complex structures. By complex structure we'll mean a dolbeault operator, $\dbar$, which provides a suitable notion of antiholomorphic derivative that squares to zero, $\dbar^2 = 0$.\al{IMPROVE}
+To study the backreaction of the geometry, we must first review a few aspects of the bulk field theory for the B-model. For a more thorough, albeit more abstract treatment, see Section 3 of \cite{costello2021twistedholography}.
 
-Momentarily, we will be interested in studying the B-model in $\bC^3$, in which case the dolbeault operator is $\dbar = \frac{\partial}{\partial\bar{z}_1} d\zbar_1 + \frac{\partial}{\partial \bar{z}_2} d\zbar_2 + \frac{\partial}{\partial \bar{z}_3} d\zbar_3$. The fields of the B-model are given by deformations of this anti-holomorphic derivative $\bar{D}_\beta = \dbar + \beta$, where $\beta$ is a vector field valued form $\beta = \beta^i_j \partial^j d\zbar_i$, as is the original $\dbar$ operator. For this deformation to be a valid complex structure, $\bar{D}_\beta$ must square to zero, which implies $\beta$ must satisfy the the Kodaira-Spencer equation
+In the same way that the physical strings are theories of metrics, the B-model string is a theory of deformations of complex structures. By complex structure we mean a Dolbeault operator, $\dbar$, which provides a suitable notion of antiholomorphic derivative that squares to zero, $\dbar^2 = 0$.
+
+For Twisted Holography we start from the B-model in $\bC^3$, in which case the Dolbeault operator is $\dbar = \frac{\partial}{\partial\bar{z}_1} d\zbar_1 + \frac{\partial}{\partial \bar{z}_2} d\zbar_2 + \frac{\partial}{\partial \bar{z}_3} d\zbar_3$. The fields of the B-model are given by deformations of this anti-holomorphic derivative $\bar{D}_\beta = \dbar + \beta$, where $\beta$ is a vector-field-valued form $\beta = \beta^i_j \partial^j d\zbar_i$, just like $\dbar$. 
+
+For the deformation to define a valid complex structure, $\bar{D}_\beta$ must square to zero, which implies $\beta$ must satisfy the Kodaira-Spencer equation
 \begin{equation}
     \dbar \beta + \frac 1 2 \{\beta, \beta\} = 0
 \end{equation} 
 
-where $\{\cdot,\cdot\}$ is the Lie-bracket on vector fields. 
+with $\{\cdot,\cdot\}$ the Lie-bracket on vector fields. 
 
-These are the equations of motion for the B-model string.
+These are the equations of motion for the B-model String Field Theory.
 
-\subsubsection{The Theory on the Brane wrapping $\bC$ inside $\bC^3$}
+\mysubsection{The Theory on the Brane wrapping \texorpdfstring{$\bC$}{C} inside \texorpdfstring{$\bC^3$}{C3}}
 
-We review in more detail the gauge theory living on the brane in sections \al{ADD SECTIONS!!}.
-
-Here we just remark that it is a $U(N)$-gauge theory with action 
+We review in more detail the gauge theory living on the brane in sections \ref{sec:gauged_chiral_algebras} and \ref{sec:example}. Here we just remark that it is a $U(N)$-gauge theory with action 
 \begin{equation}
 S_\text{Brane} = \int_\bC dz \Tr ( X \dbar_A Y)
 \end{equation}
-where $\dbar_A$ is the covariant derivative $\dbar + [A,\cdot]$. $X$ and  $Y$ are two fields in the adjoint representation, that heuristically parametrize the directions orthogonal to the brane. We omit the interaction terms coupling the brane to the B-model fields, as we will not be making use of them.
+where $\dbar_A$ is the covariant derivative $\dbar + [A,\cdot]$. $X$ and  $Y$ are two fields in the adjoint representation, that heuristically parametrize the directions orthogonal to the brane. We omit the interaction terms coupling the brane to the B-model fields as we will not be making use of them.
 
-\subsubsection{Backreaction and Twisted Holography}
+\mysubsection{Backreaction and Twisted Holography}
 
 To integrate out the branes wrapping $\bC = \{(z,w_1=0,w_2=0)\} \subset \bC^3$, we have to solve the B-model equations of motion in the presence of a source supported at the location of the brane:
 \begin{equation}
     \dbar \beta + \frac 1 2 \{\beta, \beta\} = \hbar N \; \delta^{(4)}(w_i) \; d\bar{w}_1\wedge d\bar{w}_2\, \frac{\partial}{\partial z}
 \end{equation}
-One could derive the source term starting from the action of the brane coupled to the B-model field, however on can deduce it based on symmetry alone:
+One could derive the source term starting from the action of the brane coupled to the B-model field, however one can deduce it based on symmetry alone:
 \begin{itemize}
     \item It is sourced by a brane wrapping a $\bC$ in $\bC^3$, ergo the delta supported exclusively on this region.
     \item The left hand side is a vector field and there is only one direction singled out by the brane: the tangential one; ergo the $\frac{\partial}{\partial z}$.

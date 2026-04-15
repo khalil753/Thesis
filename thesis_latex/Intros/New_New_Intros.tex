@@ -1,77 +1,22 @@
-\section{Main Introduction}
-
 This thesis presents the bulk of the research conducted during my Ph.D. studies.
 
-The work exists at the intersection of, on the one side, the fundamental observation of 't Hooft's \cite{tHOOFT1974} that every gauge theory formally defines a String Theory; and on the other, Maldacena's famous conjecture of Holography\cite{maldacena1999large}.
 
-This work sits at the intersection of two fundamental insights: 't Hooft's large $N$ expansions~\cite{tHOOFT1974} and Maldacena's Holography~\cite{maldacena1999large}.
+This work sits at the intersection of two fundamental insights: 't Hooft's large $N$ expansions~\cite{tHOOFT1974} and Maldacena's Holographic dualities~\cite{maldacena1999large}.
 
-The former, points out that observables in any gauge theory in the large $N$ limit\footnote{Or more precisely, the 't Hooft limit $\hbar \to 0, N \to \infty$ with $\hbar N = \lambda$ held fixed.} decompose as a genus expansion, suggesting and underlying String Theory dual. It is an open question to what degree any gauge theory has a String Theory description, yet it will be an animating theme of the second part of this work, to hint at the possibility that from a given large $N$ gauge theory, one may suitably extract the data defining a String Theory dual, rendering such duality tautological.
+The former points out that observables in any gauge theory in the large $N$ limit\footnote{Or more precisely, the 't Hooft limit $\hbar \to 0, N \to \infty$ with $\hbar N = \lambda$ held fixed.} decompose as a genus expansion, suggesting an underlying String Theory dual. It is an open question to what degree any gauge theory has a String Theory description. Nevertheless, an animating hope of the second part of this work is to hint at the possibility that from a given large $N$ gauge theory, one may suitably extract the data defining a String Theory dual, rendering such a duality tautological.
 
-Maldacena's insight of Holography\cite{maldacena1999large}, instead showed us that this duality had concrete instances, having the String Theory dual living in some $AdS$ gravitational bulk, with the large $N$ gauge theory living in the conformal boundary of said $AdS$ spacetime. The most famous such correspondences is the paradigmatic duality between $\mathcal{N}=4\; SU(N)$ Super Yang-Mills Theory, and Type IIB String Theory living in $AdS_5\times S^5$. More relevant for this work, will be the duality of Twisted Holography \cite{costello2021twistedholography} which proposes that the B-model String in $SL(2,\bC)$ (which is diffeomorphic to $AdS_3\times S^3$) should be dual to a certain chiral gauge theory living in the boundary of said space.
+Maldacena's insight of Holography\cite{maldacena1999large} instead showed us that 't Hooft's duality had concrete instantiations, with the striking feature that both theories don't live in the same space: the String Theory dual lives in some $AdS$ gravitational bulk, while the large $N$ gauge theory lives in the conformal boundary of the $AdS$ spacetime. The most famous holographic correspondence is the paradigmatic duality between $\mathcal{N}=4\; SU(N)$ Super Yang-Mills Theory, and Type IIB String Theory living in $AdS_5\times S^5$. More relevant for this work is the duality of Twisted Holography~\cite{costello2021twistedholography}, which proposes that the B-model String in $SL(2,\bC)$ (diffeomorphic to $AdS_3\times S^3$) is dual to a certain chiral gauge theory living on the boundary of this space.
 
-Before summarizing the main results of this work, we provide an executive summary of these two founding insights upon which this work elaborates.
-
-\al{Maybe add something about SFT in the guise of homological algebra???}
-
-
-% It is over fifty years since ’t Hooft's lesson\cite{tHOOFT1974} that the perturbative expansion of gauge theories in the large $N$ limit organizes itself into a genus expansion, suggesting an underlying String Theory dual description. What is the precise String Theory dual for an arbitrary gauge theory remains an untractable question, yet in special cases, the precise dual theory is (conjecturally) known, with the paradigmatic example being the large $N$ limit of $\mathcal{N}=4$ $SU(N)$ Super Yang Mills theory, believed to be dual to Type IIB String Theory on \(AdS_5 \times S^5\) \cite{maldacena1999large}. However, the example that will busy us for the remainder of this work is the twist\footnote{To twist a supersymmetric QFT means essentially to restrict oneself to operators invariant under certain supersymmetries. Perhaps surprisingly, the output of this process is yet another QFT. We refrain from elaborating on the topic as we make no use of the concept in the bulk of the thesis, yet we refer the reader to the introduction of \cite{Budzik:2023nnx_non_conformal_vacua} for further remarks and references on the topic.} of the previous setup, which goes by the name of Twisted Holography \cite{costello2021twistedholography}, and conjectures that the large $N$ of a specific 2d chiral gauge theory is dual to the B-model Topological String in $SL_2(\bC)$. 
-
-% This duality can also be arrived at from Maldacena-like construction for the B-model String, where one considers a stack of \(N\) D-branes wrapping a $\bC$ inside \(\mathbb{C}^3\). In the limit where the number of branes of the stack, $N$, goes to infinity, one obtains two possible descriptions of the setup, one in terms of the large $N$ limit of the worldvolume theory on the stack, and one in which the branes are instead integrated out and one is left with the B-model on the backreacted geometry, \(SL_2(\mathbb{C})\). The equality between these two descriptions is the conjecture of Twisted Holography.
-
-% In this context, we present the two contributions of this work:
-
-% \begin{itemize}
-%     \item On the one side, we introduced a new entry in the holographic dictionary
-% \end{itemize}
-% However, such examples rely on highly symmetric settings and often require strong coupling to access a geometric string background. Away from this regime, the putative dual descriptions are expected to be strongly curved or non-geometric, and remain poorly understood.
-
-
-% While this observation underlies much of modern holography, a basic question remains unresolved: to what extent does a generic large \(N\) quantum field theory define a string theory?
-
-
-
-
-% This construction provides a controlled realization of holography in which both sides of the duality admit precise mathematical formulations. At the same time, it retains key structural features of the general large \(N\) problem: a genus expansion, a spectrum of branes, and a nontrivial bulk geometry emerging from backreaction.
-
-% From this perspective, two complementary problems naturally arise. First, one may ask how to extend the holographic dictionary to include a broader class of observables and branes. Second, one may attempt to invert the logic of holography and reconstruct a candidate string dual directly from large \(N\) data, without assuming a pre-existing geometric background.
-
-% The present work develops both directions.
-
-% The first part refines the Twisted Holography correspondence by identifying new brane sectors. In particular, we relate baryonic operators in the boundary chiral algebra to D1--D5 brane configurations in the bulk. Their dual realization is constructed in terms of derived coherent sheaves, providing a geometric description of these states. This analysis is further extended to theories with orthogonal and symplectic gauge groups, where additional discrete identifications arise.
-
-% The second part addresses the more structural problem of reconstructing dual geometries from field theory data. By organizing the ’t Hooft expansion into dg-categories interpreted as categories of branes, we construct noncommutative Calabi--Yau geometries associated to broad classes of two-dimensional chiral gauge theories. This approach suggests a framework in which the existence of a string dual is encoded directly in categorical data extracted from the large \(N\) expansion.
-
-% Taken together, these results aim at a more general understanding of holography beyond conventional geometric regimes, and toward a formulation of string duality applicable to arbitrary large \(N\) matrix theories.
-
-% \section{D-Brane Systems Intro}
-
-% Within Twisted Holography, the holographic dictionary relates operators in a boundary chiral algebra to branes in a bulk BCOV theory. While this correspondence is explicit in simple cases, extending it to more general sectors---particularly those involving nontrivial D-brane configurations---requires additional structure.
-
-% A natural entry point is provided by baryonic operators. In standard holographic dualities, such operators are associated with extended brane configurations, such as giant gravitons \cite{giant_gravitons_kasia}. This suggests that an analogous picture should hold in the twisted setting. Indeed, existing results \cite{costello2021twistedholography} indicate that determinant operators in the chiral algebra behave as sources for D1 branes, while additional matter fields give rise to D5 branes. The expected correspondence can be schematically summarized as
-% \[
-% \det(O) \leftrightarrow \text{D1}, \qquad I(z), J(z) \leftrightarrow \text{D5}.
-% \]
-
-% The main goal of this work is to make this dictionary precise and to understand how these operators deform the bulk theory.
-
-% Our approach is to reformulate baryonic operators in terms of auxiliary fermionic degrees of freedom. Writing the determinant as a fermionic path integral,
-% \[
-% \det(O) = \int \mathcal{D}\psi \, \mathcal{D}\bar{\psi} \; e^{\bar{\psi} O \psi},
-% \]
-% allows one to treat these insertions within the standard formalism of the chiral algebra. This perspective also makes it natural to introduce couplings of the form
-% \[
-% I \cdot \psi + \bar{\psi} \cdot J,
-% \]
-% which encode the presence of additional branes.
-
-% We show that these deformations admit a precise bulk interpretation: they correspond to modifying BCOV theory by sources associated to a D1--D5 system. Moreover, the resulting configurations can be described geometrically in terms of derived coherent sheaves, providing a concrete realization of these branes within the B-model.
-
-% This construction extends naturally to other gauge groups. For orthogonal and symplectic theories, the structure of baryonic operators is altered by discrete symmetries, leading to corresponding modifications in the dual brane configurations. We analyze these cases and argue that the associated bulk theories are described by BCOV theory on suitable \(\mathbb{Z}_2\) quotients of \(SL_2(\mathbb{C})\).
-
-% These results provide a systematic extension of the Twisted Holography dictionary to a broader class of brane systems, and offer further evidence that the B-model framework captures nontrivial sectors of large \(N\) holography beyond the simplest observables.
-
-% The remainder of the paper is organized as follows. % keep your structure paragraph
+Before presenting the main results, we briefly review these two foundational insights to provide necessary background and context.
 
 \input{Intros/tHooft_expansions.tex}
 \input{Intros/Twisted_Holography_Intro.tex}
+
+\mysection{Summary of the Thesis}
+
+This thesis presents the following two contributions:
+
+\begin{itemize}
+    \item The first extends the holographic dictionary of Twisted Holography to include certain D-brane systems. Previous work had already matched D1-branes and space-filling branes with specific operator insertions on the boundary. It was also known that in the physical theories when multiple branes are present, instantonic deformations arise that ``meld'' the different branes together. In this work, we identify the boundary deformations that precisely match this fusing of a D1-D5 brane system. Furthermore, we apply this construction to chiral algebras with $SO$ and $Sp$ gauge group, finding that the dual branes have $\bZ_2$ identifications consistent with conjectures in the literature relating these chiral algebras to orientifolds of the B-model.   
+    \item  The boundary theory of Twisted Holography is a $\beta\gamma$-system with a $U(N)$ gauge symmetry. The second contribution generalizes this: it studies a broad family of boundary theories with several $\beta\gamma$-systems and multiple $U(N_i)$ gauge symmetries. This family encompasses the boundary theories arising from the twist of quiver-gauge theories, but also new examples whose hypothetical holographic dual B-model propagates in novel non-commutative geometries. We say hypothetical, as it is not obvious how to define a worldsheet sigma model valued in such non-commutative spaces, let alone the String Field Theory living over them. To circumvent this, we adopt a different perspective on what a worldsheet theory is: rather than a sigma model, it is a Topological Field Theory, and the latter admit algebraic definitions that bypass Lagrangian descriptions. In the work, we extract part of this algebraic data ranging from closed string states to algebras of boundary local operators of the worldsheet, and we track how they get deformed under backreaction.    
+\end{itemize}

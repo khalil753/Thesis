@@ -1,25 +1,133 @@
-\contentsline {chapter}{Author's Declaration}{i}{chapter*.1}%
-\contentsline {chapter}{Statement of Contributions}{ii}{chapter*.2}%
-\contentsline {chapter}{Abstract}{iii}{chapter*.3}%
-\contentsline {chapter}{Acknowledgements}{iv}{chapter*.4}%
-\contentsline {chapter}{List of Figures}{vi}{chapter*.6}%
-\contentsline {chapter}{List of Tables}{vii}{chapter*.7}%
-\contentsline {chapter}{Introduction}{1}{chapter*.8}%
-\contentsline {section}{\numberline {0.1}Main Introduction}{1}{section.0.1}%
-\contentsline {subsection}{\numberline {0.1.1}The Large $N$ Expansion and Ribbon Graphs}{2}{subsection.0.1.1}%
-\contentsline {subsection}{\numberline {0.1.2}Twisted Holography: A Lightning Review}{6}{subsection.0.1.2}%
-\contentsline {subsubsection}{Brief remarks about Open-Closed Duality}{6}{section*.9}%
-\contentsline {paragraph}{Option 1:}{6}{section*.10}%
-\contentsline {paragraph}{Option 2:}{6}{section*.11}%
-\contentsline {subsubsection}{The B-model String, a Theory on Complex Structures}{7}{section*.12}%
-\contentsline {subsubsection}{The Theory on the Brane wrapping $\mathbb {C}$ inside $\mathbb {C}^3$}{8}{section*.13}%
-\contentsline {subsubsection}{Backreaction and Twisted Holography}{8}{section*.14}%
-\contentsline {chapter}{\numberline {A}Appendix to Paper 1: Detailed Calculations}{10}{appendix.A}%
-\contentsline {section}{\numberline {A.1}In detail calculation of $SO(N)$ and $Sp(N)$ determinants}{10}{section.A.1}%
-\contentsline {subsection}{\numberline {A.1.1}Wick Contracting the $Z$ fields}{11}{subsection.A.1.1}%
-\contentsline {subsection}{\numberline {A.1.2}Applying the Hubbard-Stratonovich transformation}{13}{subsection.A.1.2}%
-\contentsline {subsection}{\numberline {A.1.3}Integrating out the fermions}{14}{subsection.A.1.3}%
-\contentsline {subsubsection}{integrating out the fermions for SO(N)}{14}{section*.15}%
-\contentsline {subsubsection}{Integrating out the fermions for Sp(N)}{15}{section*.16}%
-\contentsline {subsection}{\numberline {A.1.4}The Final $\rho $ Action}{15}{subsection.A.1.4}%
-\contentsline {subsection}{\numberline {A.1.5}Including Flavors}{17}{subsection.A.1.5}%
+\contentsline {chapter}{Examining Committee Membership}{i}{chapter*.1}%
+\contentsline {chapter}{Author's Declaration}{ii}{chapter*.2}%
+\contentsline {chapter}{Statement of Contributions}{iii}{chapter*.3}%
+\contentsline {chapter}{Abstract}{iv}{chapter*.4}%
+\contentsline {chapter}{Acknowledgements}{v}{chapter*.5}%
+\contentsline {chapter}{List of Figures}{xiii}{chapter*.7}%
+\contentsline {chapter}{List of Symbols}{xiv}{chapter*.8}%
+\contentsline {chapter}{Introduction}{1}{chapter*.9}%
+\contentsline {section}{The Large $N$ Expansion and Ribbon Graphs}{1}{section*.10}%
+\contentsline {section}{A Brief Review of Twisted Holography}{6}{section*.11}%
+\contentsline {subsection}{Twisted Holography as Open-Closed Duality}{6}{section*.12}%
+\contentsline {paragraph}{Option 1:}{6}{section*.13}%
+\contentsline {paragraph}{Option 2:}{6}{section*.14}%
+\contentsline {subsection}{The B-model String as a Theory of Complex Structures}{7}{section*.15}%
+\contentsline {subsection}{The Theory on the Brane wrapping $\mathbb {C}$ inside $\mathbb {C}^3$}{8}{section*.16}%
+\contentsline {subsection}{Backreaction and Twisted Holography}{8}{section*.17}%
+\contentsline {section}{Summary of the Thesis}{9}{section*.18}%
+\contentsline {chapter}{\numberline {1}D-Brane Systems in Twisted Holography and $SO$/$Sp$ Chiral Algebras}{11}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Introduction}{11}{section.1.1}%
+\contentsline {subsection}{\numberline {1.1.1}Structure of the Paper}{13}{subsection.1.1.1}%
+\contentsline {section}{\numberline {1.2}On the Bulk Geometry and its Symmetries}{13}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Lightning Review of Gauged Chiral Algebras and their BRST Cohomology}{15}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}An easy way to build Q-closed operators}{17}{subsection.1.3.1}%
+\contentsline {section}{\numberline {1.4}A Complex for a Brane}{18}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}Review of Determinants and Saddles}{18}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}A Brane as a Spectral Curve}{20}{subsection.1.4.2}%
+\contentsline {subsection}{\numberline {1.4.3}A Brane as a Complex}{22}{subsection.1.4.3}%
+\contentsline {subsection}{\numberline {1.4.4}With Fundamentals come Baryons}{24}{subsection.1.4.4}%
+\contentsline {subsection}{\numberline {1.4.5}A Complex for a D-Brane System}{26}{subsection.1.4.5}%
+\contentsline {section}{\numberline {1.5}Twisted Holography with $SO$ and $Sp$ gauge group}{27}{section.1.5}%
+\contentsline {subsection}{\numberline {1.5.1}Chiral Algebras with $SO$ and $Sp$ Gauge Group}{28}{subsection.1.5.1}%
+\contentsline {subsection}{\numberline {1.5.2}Determinants and Baryons for $SO$ and $Sp$ }{30}{subsection.1.5.2}%
+\contentsline {subsection}{\numberline {1.5.3}A Complex for an $SO/Sp$ Brane System}{31}{subsection.1.5.3}%
+\contentsline {section}{\numberline {1.6}Conclusions}{34}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Acknowledgments}{35}{section.1.7}%
+\contentsline {chapter}{\numberline {2}Categorical 't Hooft Expansion and Chiral Algebras}{36}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Introduction}{36}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Homological Algebra and Beyond}{40}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}A fundamental enhancement}{41}{subsection.2.1.2}%
+\contentsline {subsection}{\numberline {2.1.3}Summary of main results}{43}{subsection.2.1.3}%
+\contentsline {subsection}{\numberline {2.1.4}Structure of the paper}{44}{subsection.2.1.4}%
+\contentsline {section}{\numberline {2.2}A rich example}{44}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}The chiral algebra}{45}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}Single-trace Local Operators and the Planar Limit}{47}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.3}Single-trace BRST cohomology}{50}{subsection.2.2.3}%
+\contentsline {subsection}{\numberline {2.2.4}The Global Symmetry Algebra of sphere correlation functions}{51}{subsection.2.2.4}%
+\contentsline {subsection}{\numberline {2.2.5}Fundamental matter and space-filling branes}{54}{subsection.2.2.5}%
+\contentsline {subsection}{\numberline {2.2.6}Mesonic GSA}{56}{subsection.2.2.6}%
+\contentsline {subsection}{\numberline {2.2.7}Open vs Closed}{57}{subsection.2.2.7}%
+\contentsline {subsection}{\numberline {2.2.8}Determinant operators}{58}{subsection.2.2.8}%
+\contentsline {subsection}{\numberline {2.2.9}Determinant modifications}{61}{subsection.2.2.9}%
+\contentsline {subsection}{\numberline {2.2.10}Open Modifications}{64}{subsection.2.2.10}%
+\contentsline {subsection}{\numberline {2.2.11}Conclusions}{66}{subsection.2.2.11}%
+\contentsline {section}{\numberline {2.3}Homological algebra and the B-model}{67}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}The B-model with target $\mathbb {C}$}{68}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}Distributional local operators}{69}{subsection.2.3.2}%
+\contentsline {subsection}{\numberline {2.3.3}Boundary conditions in the B-model with target $\mathbb {C}$}{70}{subsection.2.3.3}%
+\contentsline {subsection}{\numberline {2.3.4}Disc correlation functions}{70}{subsection.2.3.4}%
+\contentsline {subsection}{\numberline {2.3.5}Homological algebra and dg-TFT}{71}{subsection.2.3.5}%
+\contentsline {subsection}{\numberline {2.3.6}Bulk local operators as symmetries/deformations of the boundary data.}{72}{subsection.2.3.6}%
+\contentsline {subsection}{\numberline {2.3.7}Hochschild cohomology and Dirichlet boundary conditions}{74}{subsection.2.3.7}%
+\contentsline {subsection}{\numberline {2.3.8}Hochschild cohomology and Neumann boundary conditions}{75}{subsection.2.3.8}%
+\contentsline {subsection}{\numberline {2.3.9}Disc correlation functions and $\mathrm {HH}^\bullet (A,A^\vee )$}{76}{subsection.2.3.9}%
+\contentsline {subsection}{\numberline {2.3.10}Equivariant bulk local operators and $\mathrm {HC}^\bullet (A)$}{77}{subsection.2.3.10}%
+\contentsline {subsection}{\numberline {2.3.11}Branes, modules and tensor products}{78}{subsection.2.3.11}%
+\contentsline {subsection}{\numberline {2.3.12}B-model probe branes}{78}{subsection.2.3.12}%
+\contentsline {subsection}{\numberline {2.3.13}B-model on $\mathbb {C}^n$}{79}{subsection.2.3.13}%
+\contentsline {subsection}{\numberline {2.3.14}B-model with target $\mathbb {C}^2/\Gamma $}{81}{subsection.2.3.14}%
+\contentsline {section}{\numberline {2.4}Homological algebra in the $\lambda \to 0$ limit. }{83}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}The Global Symmetry Algebra at tree-level}{85}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {2.4.2}The mesons at $\lambda \to 0$.}{86}{subsection.2.4.2}%
+\contentsline {subsection}{\numberline {2.4.3}Determinants at $\lambda \to 0$.}{87}{subsection.2.4.3}%
+\contentsline {section}{\numberline {2.5}Two-dimensional chiral gauge theories at large $N$}{88}{section.2.5}%
+\contentsline {subsection}{\numberline {2.5.1}The large $N$ expansion of 2d chiral gauge theories}{89}{subsection.2.5.1}%
+\contentsline {subsection}{\numberline {2.5.2}A hidden algebra}{89}{subsection.2.5.2}%
+\contentsline {subsection}{\numberline {2.5.3}An algebra structure from the BRST differential}{92}{subsection.2.5.3}%
+\contentsline {subsection}{\numberline {2.5.4}Back to $\mathbb {C}^3$}{93}{subsection.2.5.4}%
+\contentsline {subsection}{\numberline {2.5.5}The ADE chiral algebra and the B-model}{93}{subsection.2.5.5}%
+\contentsline {subsection}{\numberline {2.5.6}A small generalization}{94}{subsection.2.5.6}%
+\contentsline {subsection}{\numberline {2.5.7}Algebras and branes}{94}{subsection.2.5.7}%
+\contentsline {section}{\numberline {2.6}Local operators at tree level and cyclic cohomology}{95}{section.2.6}%
+\contentsline {subsection}{\numberline {2.6.1}The first tower}{95}{subsection.2.6.1}%
+\contentsline {subsection}{\numberline {2.6.2}The second tower}{97}{subsection.2.6.2}%
+\contentsline {subsection}{\numberline {2.6.3}Operators with any number of derivatives}{99}{subsection.2.6.3}%
+\contentsline {subsection}{\numberline {2.6.4}A cohomology computation}{101}{subsection.2.6.4}%
+\contentsline {subsection}{\numberline {2.6.5}A tree-level holographic dictionary for local operators}{103}{subsection.2.6.5}%
+\contentsline {section}{\numberline {2.7}The global symmetry algebra}{104}{section.2.7}%
+\contentsline {subsection}{\numberline {2.7.1}The mode algebra}{106}{subsection.2.7.1}%
+\contentsline {subsection}{\numberline {2.7.2}Polyvector fields on $\mathbb {C}P^1$}{107}{subsection.2.7.2}%
+\contentsline {subsection}{\numberline {2.7.3}The action of general local operators}{108}{subsection.2.7.3}%
+\contentsline {subsection}{\numberline {2.7.4}A conformal-invariant presentation of the global symmetry algebra}{108}{subsection.2.7.4}%
+\contentsline {section}{\numberline {2.8}Tree Level Flavour}{110}{section.2.8}%
+\contentsline {subsection}{\numberline {2.8.1}Mesonic local operators}{111}{subsection.2.8.1}%
+\contentsline {subsection}{\numberline {2.8.2}Space-filling probe branes}{112}{subsection.2.8.2}%
+\contentsline {subsection}{\numberline {2.8.3}Open symmetry algebra}{112}{subsection.2.8.3}%
+\contentsline {section}{\numberline {2.9}Determinant-like local operators}{113}{section.2.9}%
+\contentsline {subsection}{\numberline {2.9.1}A BV algebra of mesons}{114}{subsection.2.9.1}%
+\contentsline {subsection}{\numberline {2.9.2}Open modifications}{115}{subsection.2.9.2}%
+\contentsline {section}{\numberline {2.10}A non-commutative example at tree-level}{115}{section.2.10}%
+\contentsline {section}{\numberline {2.11}Categorical Back-reaction}{118}{section.2.11}%
+\contentsline {subsection}{\numberline {2.11.1}Adding (anti)fundamental chiral fields}{120}{subsection.2.11.1}%
+\contentsline {subsection}{\numberline {2.11.2}Tree level}{120}{subsection.2.11.2}%
+\contentsline {subsection}{\numberline {2.11.3}Planar transformations}{121}{subsection.2.11.3}%
+\contentsline {subsection}{\numberline {2.11.4}Modules}{123}{subsection.2.11.4}%
+\contentsline {subsection}{\numberline {2.11.5}Planar modules}{124}{subsection.2.11.5}%
+\contentsline {section}{\numberline {2.12}The Planar global symmetry algebra}{125}{section.2.12}%
+\contentsline {subsection}{\numberline {2.12.1}The planar mode algebra}{126}{subsection.2.12.1}%
+\contentsline {subsection}{\numberline {2.12.2}The planar fundamental algebra}{126}{subsection.2.12.2}%
+\contentsline {section}{\numberline {2.13}The non-commutative algebra at planar level}{127}{section.2.13}%
+\contentsline {subsection}{\numberline {2.13.1}The global algebra of meson modes.}{127}{subsection.2.13.1}%
+\contentsline {subsection}{\numberline {2.13.2}Single traces}{131}{subsection.2.13.2}%
+\contentsline {subsection}{\numberline {2.13.3}Determinants and modules}{133}{subsection.2.13.3}%
+\contentsline {section}{\numberline {2.14}Conclusion and open questions}{135}{section.2.14}%
+\contentsline {chapter}{\numberline {A}Appendix to Paper 1}{138}{appendix.A}%
+\contentsline {section}{\numberline {A.1}In detail calculation of $SO(N)$ and $Sp(N)$ determinants}{138}{section.A.1}%
+\contentsline {subsection}{\numberline {A.1.1}Wick Contracting the $Z$ fields}{139}{subsection.A.1.1}%
+\contentsline {subsection}{\numberline {A.1.2}Applying the Hubbard-Stratonovich transformation}{141}{subsection.A.1.2}%
+\contentsline {subsection}{\numberline {A.1.3}Integrating out the fermions}{142}{subsection.A.1.3}%
+\contentsline {subsubsection}{integrating out the fermions for SO(N)}{142}{section*.20}%
+\contentsline {subsubsection}{Integrating out the fermions for Sp(N)}{143}{section*.21}%
+\contentsline {subsection}{\numberline {A.1.4}The Final $\rho $ Action}{143}{subsection.A.1.4}%
+\contentsline {subsection}{\numberline {A.1.5}Including Flavors}{145}{subsection.A.1.5}%
+\contentsline {chapter}{\numberline {B}Appendix to Paper 2}{146}{appendix.B}%
+\contentsline {section}{\numberline {B.1}The Planar Mode Action: An Expression for the Contour Integral}{146}{section.B.1}%
+\contentsline {section}{\numberline {B.2}Cyclic cohomology of a weighted algebra}{148}{section.B.2}%
+\contentsline {section}{\numberline {B.3}Global symmetry algebra}{150}{section.B.3}%
+\contentsline {section}{\numberline {B.4}Calabi-Yau algebra}{151}{section.B.4}%
+\contentsline {section}{\numberline {B.5}A lightning review of Maurer-Cartan equations and BRST anomalies}{153}{section.B.5}%
+\contentsline {section}{\numberline {B.6}Non-commutative Algebra From OPEs}{154}{section.B.6}%
+\contentsline {subsection}{\numberline {B.6.1}A useful Q-exact relation}{154}{subsection.B.6.1}%
+\contentsline {subsection}{\numberline {B.6.2}$u^{a_1}_{n_1}\cdot u^{a_2}_{n_2}$ from OPEs}{155}{subsection.B.6.2}%
+\contentsline {subsection}{\numberline {B.6.3}$u^{a_1a_2}_{n_1n_2}\cdot u^{a_3}_{n_3}$ from OPEs}{157}{subsection.B.6.3}%
+\contentsline {section}{\numberline {B.7}Generalizing to Symmetric and Anti-symmetric matrices}{160}{section.B.7}%

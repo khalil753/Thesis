@@ -215,6 +215,10 @@
 \newcommand{\hs}[1]{\textcolor{Plum}{\textbf{Hanne}: #1}}
 \newcommand{\hsc}[1]{\textcolor{Plum}{#1}}
 
+% sections wihout numbers
+\newcommand{\mysection}[1]{\section*{#1}\addcontentsline{toc}{section}{#1}\markboth{#1}{#1}}
+\newcommand{\mysubsection}[1]{\subsection*{#1}\addcontentsline{toc}{subsection}{#1}\markboth{#1}{#1}}
+
 % Theorem styles (from Paper 2)
 \theoremstyle{plain}
 \newtheorem{theorem}{Theorem}
@@ -296,6 +300,42 @@ Waterloo, Ontario, Canada, \the\year
 \end{center}
 \end{titlepage}
 
+%--- Examining Committee Membership ---
+\cleardoublepage
+\chapter*{Examining Committee Membership}
+\addcontentsline{toc}{chapter}{Examining Committee Membership}
+
+\noindent The following served on the Examining Committee for this thesis. The decision of the Examining Committee is by majority vote.
+
+\bigskip
+
+\noindent\begin{tabular}{@{}p{0.35\textwidth} p{0.60\textwidth}@{}}
+\textbf{Supervisor:} & Davide Gaiotto \\
+                     & Perimeter Institute for Theoretical Physics \\[1em]
+
+\textbf{Co-Supervisor:} & Robert Mann \\
+                         & Department of Physics and Astronomy \\
+                         & University of Waterloo \\[1em]
+
+\textbf{Internal Member:} & Niayesh Afshordi \\
+                           & Perimeter Institute for Theoretical Physics \\
+                           & Department of Physics and Astronomy\\
+                           & University of Waterloo \\[1em]
+
+\textbf{Internal/External Member:} & Elana Kalashnikov \\
+                                    & Department of Pure Mathematics \\
+                                    & University of Waterloo \\[1em]
+
+\textbf{Committee Member:}  & Spiro Karigiannis \\
+                            & Department of Pure Mathematics \\
+                            & University of Waterloo \\[1em]
+
+\textbf{External Examiner:} & David Skinner \\
+                             & Department of Applied Mathematics \\
+                             & \quad and Theoretical Physics \\
+                             & University of Cambridge \\
+\end{tabular}
+
 %--- Author's Declaration (page ii) ---
 \cleardoublepage
 \chapter*{Author's Declaration}
@@ -311,48 +351,92 @@ Waterloo, Ontario, Canada, \the\year
 \chapter*{Statement of Contributions}
 \addcontentsline{toc}{chapter}{Statement of Contributions}
 
-\noindent This thesis consists of two research chapters:
+\noindent \hyperref[chap:paper1]{Chapter~\ref{chap:paper1}} and \hyperref[app:paper1]{Appendix~\ref{app:paper1}} corresponds to the paper \cite{Lopez-Raven:2024vop}.
 
-\medskip
+% \medskip
 
-\textbf{Chapter 1: D-Brane Systems in Twisted Holography and $SO$/$Sp$ Chiral Algebras}
+% \noindent\textbf{D-Brane Systems in Twisted Holography and $SO$/$Sp$ Chiral Algebras}
 
-This chapter represents original research conducted by Adrián López-Raven as the sole author. The work was suggested by Davide Gaiotto, with insightful discussions provided by Kevin Costello and Jacob Abajian regarding the dual theories. Kasia Budzik provided valuable assistance during the early stages.
+% \noindent Adrián López-Raven
 
-\medskip
+% % \noindent This chapter is sole-authored original research.
 
-\textbf{Chapter 2: Categorical 't Hooft Expansion and Chiral Algebras}
+% % \bigskip
 
-This chapter represents collaborative research with significant contributions from all authors. Davide Gaiotto conceived the central framework and guided the investigation. Adrián López-Raven contributed major developments in the categorical constructions, the planar analysis, and the application to chiral algebras with $SO$ and $Sp$ gauge groups. Hanne Silverans contributed to the mathematical development of the non-commutative algebra structures. Keyou Zeng contributed to the formulation of the worldsheet theory and geometric aspects.
+\noindent \hyperref[chap:paper2]{Chapter~\ref{chap:paper2}} and \hyperref[app:paper2]{Appendix~\ref{app:paper2}} corresponds to the paper \cite{Gaiotto:2024dwrCategoricaltHooft}, written in collaboration with Davide Gaiotto, Hanne Silverans, Keyou Zeng.
 
-\medskip
+% \medskip
 
-The material in both chapters has been published or is under consideration for publication in peer-reviewed journals.
+% \noindent\textbf{Categorical 't Hooft Expansion and Chiral Algebras}
+
+
+
+% \noindent The contributions of Adrián López-Raven include calculations for the algebra with noncommutative dual geometry, and writing of various sections of the text.
 
 %--- Abstract (page iv or following) ---
 \cleardoublepage
 \chapter*{Abstract}
 \addcontentsline{toc}{chapter}{Abstract}
 
-This presents two works at the intersection of twisted holography, chiral algebras, and the categorical structures of the 't Hooft expansion.
+This thesis studies studies Holography and 't Hooft expansions in the context of Twisted Holography.
 
-The first part constructs novel entries in the Twisted Holography dictionary. Starting from baryon and determinant operators in chiral algebras arising as twists of $\mathcal{N}=4$ SYM, we conjecture dual D1-D5 brane systems and construct the candidate dual branes as derived coherent sheaves in $SL_2(\mathbb{C})$. We extend this to chiral algebras with $SO$ and $Sp$ gauge groups, obtaining branes with $\mathbb{Z}_2$ identifications consistent with conjectures relating these theories to Kodaira-Spencer theory on $SL_2(\mathbb{C})/\mathbb{Z}_2$ and the Type I topological string.
+The first part introduces a novel entry in the Twisted Holography dictionary, associating to certain boundary operators, bulk instantonic deformations of D1-D5 brane systems in $SL(2,\bC)$. From the boundary operators, we are able to extract the data of both the shape and Chan-Paton bundle of the dual brane, encoding it in the somewhat abstract notion of a derived coherent sheaf. We then apply this construction to chiral algebras with $SO$ and $Sp$ gauge groups, obtaining branes with $\mathbb{Z}_2$ identifications consistent with conjectures relating these chiral algebras to orientifolds of the bulk B-model theory.
 
-The second part develops a systematic framework for deriving holographic dual B-model backgrounds from the 't Hooft expansion of chiral algebras associated to four-dimensional $\mathcal{N}=2$ superconformal quiver gauge theories. A crucial tool is the matching of planar BRST anomalies, especially in the presence of probe D-branes. The construction is general and produces novel non-geometric holographic dual backgrounds for chiral algebras without a four-dimensional origin.
+The second part, extends the conjecture of Twisted Holography to a wide family of chiral algebras. In particular we study boundary theories containing several $\beta\gamma$-systems with several $U(N)$ gauge groups. Amongst these one finds known chiral algebras arising from the twist of quiver-gauge theories, but also new chiral algebras whose dual B-model lives in non-commutative backgrounds. Using techniques from String Field Theory and Homological Algebra, we extract from these chiral algebras algebraic properties of the conjectural dual worldsheet theories, and track how they deform under backreaction.  
 
 %--- Acknowledgements ---
 \cleardoublepage
 \chapter*{Acknowledgements}
 \addcontentsline{toc}{chapter}{Acknowledgements}
 
-I am grateful to Davide Gaiotto for his guidance and for suggesting the central ideas of both works in this thesis. I thank Kevin Costello, Jacob Abajian, Hanne Silverans, and Keyou Zeng for fruitful collaborations and insightful discussions.
-I also thank Kasia Budzik for her invaluable help during the early stages of this research.
+Few intellects at any given time have a reasonable claim of being a mind of a generation. It is therefore a rare privilege to interact with such gifted people. With Davide I had the privilege of not only interacting but being mentored by one such intellect. 
 
-This research was supported in part by a grant from the Krembil Foundation, by the NSERC Discovery Grant program, and by the Perimeter Institute for Theoretical Physics. Research at Perimeter Institute is supported in part by the Government of Canada through the Department of Innovation, Science and Economic Development Canada and by the Province of Ontario through the Ministry of Colleges and Universities.
+I still recall when we first met. I was preparing an impassioned speech of mine about potential and physics, intending to introduce myself to you and ask for a project, when you caught me off guard as you were leaving your office. Thrown on the spot, I proceeded with the speech anyway, which you answered with a ``my door is always open'' in your characteristically resonant voice. Thank you for opening that door despite my being only a random student with no claim to your time. 
 
-%--- Dedication (optional) ---
-% \cleardoublepage
+Moreover thank you for the teachings in String and Quantum Field Theory. Not only am I now armed with some of the most exquisite tools of the ``physical'' sciences, but our conversations, when resonating, were an incomparable source of scientific joy. I hope I get to live up to your scientific teachings.
 
+% There is a schizophrenic nature to the conversations at the end of ones knowledge.
+
+% For those who haven't had the experience, I describe it as rather jarring and schizophrenic in nature. There is a violence and dynamism to the flow of conversation, akin to what I imagine jiu-jitsu practitioners experience on the mat. One must react and push and flow and catch up. But like in any combat sport, that violence is part of the entrancing nature of the experience
+
+% There is a rather jarring and schizophrenic nature to interactions at the edge of knowledge. This was al the more true in my conversations with Davide, where one must enagage in a form of jiu-jitsu, reacting, pushing, flowing, catching up. 
+
+I also must also thank my Co-supervisor, Rob Mann. He took me on in spite of me being a complete stranger on the other side of the world. I will forever be grateful for granting me what may well prove a life-changing opportunity.
+
+Behind whatever success I have there is always an army of friends supporting me. For starters, there's Math Phys Fridays old guard, with Lukas and his eternally endearing nature; Roland and his unreachable culture and English humour; Alex who's both sensitivity and adventure maxing; Nikita and his mathematical intensity and humour underneath the shyness; and Seraphim with his comical amounts of testosterone. Thank you for welcoming me despite my initial foolish reluctance. 
+
+Then came the MPF reinforcements with Meri and her unique capacity to make me talk myself into tears, Yaroslav a wealth of intellectual and psychological wisdom, Sam and his uncanny religious and philosophical depth, and Selim with his impossible skill for seduction and charm. From before MPF I want to thank dear friends that in tougher times, gave me a reason to look forward to the day. Among those are Jake Barnett, Jake Abajian (and Cassie Alvarado) and Justin Kulp (and Nicole Kulp with her unbounded amounts of hospitality, kindness, and board game love). I also want to thank Eivind for making our weekend breakfasts a bonding ritual, Simon for his humorous bohemian being and sensitivity and Yuba for the always available wisdom, humour, and unbounded knowledge of culture. 
+
+Among the MPF reinforcements two deserve a special mention, Ryan Lanzetta and Connor Behan. You extend to me a degree of love and admiration that I can only hope to one day reciprocate. Your presence accentuated the colors of my days. 
+
+I also want to congratulate Sabrina Pasterski, the Faculty who's most successful at attending and bonding with the lower downs. I think it's within company bylaws if I call you my friend now.
+
+There is also an army spread around the world, whose love I've always felt despite the distance. Alberto, Leoncio, Felix, Silvio, Alessandro, Sebastian and David Arroyo from Venezuela; Irene, Chris, Matte, and specially to Euge and Laura who hold a special place in my heart.
+
+To all the friends I've mentioned, I love you, and I hold you dearly in my heart.
+
+Among my friends in Waterloo I must give special thanks to two people. First to Kelly Wurtz. You're a beacon of maturity and sensitivity. Masterful at saying no in a way that never hurts and an untirable workhorse of a human being. I know I have in you a loving and formidable friend for the rest of my life.
+
+Finally, Mykola Semenyakin. You're an absolute tower, man. A fucking badass, high powered, tireless soldier, who also bears an incredibly kind heart. I can't wait to see what your impossible capacity for work and planning makes of the world around you. I know you'll be an absolute honor to your country. Thank you for being there every Sunday.    
+
+Lastly, I have to thank the most important people in my life, my parents. If I ever get to manifest only a shadow of the love, courage, kindness and wisdom that you manifest in the world, then I will know I have been a good man. I hope your example forever shines through me and I hope I have the wisdom to live up to it. Thank you for putting me in this earth, and for continually showing me the love that entices one to live. This PhD wouldn't have been possible without you. Los amo hasta el infinito.
+
+
+% I am grateful to Davide Gaiotto for his guidance and for suggesting the central ideas of both works in this thesis. I thank Kevin Costello, Jacob Abajian, Hanne Silverans, and Keyou Zeng for fruitful collaborations and insightful discussions.
+% I also thank Kasia Budzik for her invaluable help during the early stages of this research.
+
+% This research was supported in part by a grant from the Krembil Foundation, by the NSERC Discovery Grant program, and by the Perimeter Institute for Theoretical Physics. Research at Perimeter Institute is supported in part by the Government of Canada through the Department of Innovation, Science and Economic Development Canada and by the Province of Ontario through the Ministry of Colleges and Universities.
+
+%--- Dedication ---
+\cleardoublepage
+\thispagestyle{empty}
+\vspace*{\fill}
+\begin{center}
+    \itshape
+    Dedicado a mis padres, Oscár Andrés López y Elizabeth Raven.\\[0.5em]
+    Los amo.
+\end{center}
+\vspace*{\fill}
 
 %--- Table of Contents ---
 \cleardoublepage
@@ -364,9 +448,20 @@ This research was supported in part by a grant from the Krembil Foundation, by t
 \addcontentsline{toc}{chapter}{List of Figures}
 
 %--- List of Tables ---
+% \cleardoublepage
+% \listoftables
+% \addcontentsline{toc}{chapter}{List of Tables}
+
+%--- List of Symbols ---
 \cleardoublepage
-\listoftables
-\addcontentsline{toc}{chapter}{List of Tables}
+\chapter*{List of Symbols}
+\addcontentsline{toc}{chapter}{List of Symbols}
+
+\noindent\textit{The following symbols are used in Chapter~\ref{chap:paper2}.}
+
+\bigskip
+
+\input{paper2/notation}
 
 %----------------------------------------------------------------------
 % MAIN MATTER
@@ -385,14 +480,12 @@ This research was supported in part by a grant from the Krembil Foundation, by t
 %----------------------------------------------------------------------
 % PAPER 1
 %----------------------------------------------------------------------
-\label{chap:paper1}
-% \input{paper1}
+\input{paper1}
 
 %----------------------------------------------------------------------
 % PAPER 2
 %----------------------------------------------------------------------
-\label{chap:paper2}
-% \input{paper2}
+\input{paper2}
 
 %======================================================================
 % APPENDICES
@@ -402,17 +495,16 @@ This research was supported in part by a grant from the Krembil Foundation, by t
 %----------------------------------------------------------------------
 % APPENDICES FOR PAPER 1
 %----------------------------------------------------------------------
-\chapter{Appendix to Paper 1: Detailed Calculations}
+\chapter{Appendix to Paper 1}
 \label{app:paper1}
-
-\section{In detail calculation of \texorpdfstring{$SO(N)$ and $Sp(N)$}{SO(N) and Sp(N)} determinants}\label{app:detailed_SO_Sp_calculation}
-
 \input{paper1/Appendix/in_detail_calculation}
 
 %----------------------------------------------------------------------
 % APPENDICES FOR PAPER 2
 %----------------------------------------------------------------------
-% (Paper 2 appendices would be added here if applicable)
+\chapter{Appendix to Paper 2}
+\label{app:paper2}
+\input{paper2/appendix}
 
 %----------------------------------------------------------------------
 % BIBLIOGRAPHY
