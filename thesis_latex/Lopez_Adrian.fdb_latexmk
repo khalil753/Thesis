@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex main"] 1776225941.35841 "main.aux" "main.bbl" "main" 1776226073.15226 0
+["bibtex Lopez_Adrian"] 1776266495.9498 "Lopez_Adrian.aux" "Lopez_Adrian.bbl" "Lopez_Adrian" 1776608357.32457 0
   "./JHEP.bst" 1774992890 19999 c86b5f93a8c5d838a263135b613681a4 ""
-  "./mono.bib" 1776224044 37593 802b1b40e0c3641329f84090d65deabc ""
-  "main.aux" 1776226070 59396 972ddaec8b8ffc8cf38984cc78524230 "pdflatex"
+  "./mono.bib" 1776226810 38013 8765abf76b43ef26406350420f2eeaad ""
+  "Lopez_Adrian.aux" 1776608353 59481 b787372dfe4b463ccdb6a52c9d0b0460 "pdflatex"
   (generated)
-  "main.bbl"
-  "main.blg"
+  "Lopez_Adrian.bbl"
+  "Lopez_Adrian.blg"
   (rewritten before read)
-["pdflatex"] 1776226063.26589 "c:/Users/alopezraven/Documents/Claude/Projects/Thesis/thesis_latex/main.tex" "main.pdf" "main" 1776226073.15519 0
+["pdflatex"] 1776608343.86728 "c:/Users/alopezraven/Documents/Claude/Projects/Thesis/thesis_latex/Lopez_Adrian.tex" "Lopez_Adrian.pdf" "Lopez_Adrian" 1776608357.32622 0
   "C:/Users/alopezraven/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1775942314 81068 299f700eb05b1217173e62b88b513bd0 ""
   "C:/Users/alopezraven/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ecbx1200.pk" 1775321911 31952 a3eace08eb41f3e55004d7500ae76bd1 ""
   "C:/Users/alopezraven/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ecbx1440.pk" 1775321891 40136 7866c854071060e122c201b6a879c999 ""
@@ -315,13 +315,13 @@
   "Intros/New_New_Intros.tex" 1776180139 3879 743067422e51d96680413a81d8600e5e ""
   "Intros/Twisted_Holography_Intro.tex" 1776179005 8719 a72b3a0f22b6f25e3308d255ba480227 ""
   "Intros/tHooft_expansions.tex" 1776179227 10964 1cb14391d3aef453d585a783f1ba2563 ""
-  "c:/Users/alopezraven/Documents/Claude/Projects/Thesis/thesis_latex/main.tex" 1776226062 22087 38511e5c1821eebe61fc0833308fbf35 ""
-  "main.aux" 1776226070 59396 972ddaec8b8ffc8cf38984cc78524230 "pdflatex"
-  "main.bbl" 1776225942 21981 6d4b6edffbf47f632d262fb9b7d5fb38 "bibtex main"
-  "main.lof" 1776226070 2088 d5af63affa6a6b76eaa3c87ebf2082eb "pdflatex"
-  "main.out" 1776226070 28371 d2bb54d1cb759fd495345cc35baf6825 "pdflatex"
-  "main.tex" 1776226062 22087 38511e5c1821eebe61fc0833308fbf35 ""
-  "main.toc" 1776226070 12953 366be58bf26ded73a025118f3d80a130 "pdflatex"
+  "Lopez_Adrian.aux" 1776608353 59481 b787372dfe4b463ccdb6a52c9d0b0460 "pdflatex"
+  "Lopez_Adrian.bbl" 1776266496 22160 0f03745f6016ac921fc6663a6ce87694 "bibtex Lopez_Adrian"
+  "Lopez_Adrian.lof" 1776608353 2088 d5af63affa6a6b76eaa3c87ebf2082eb "pdflatex"
+  "Lopez_Adrian.out" 1776608353 28371 d2bb54d1cb759fd495345cc35baf6825 "pdflatex"
+  "Lopez_Adrian.tex" 1776608338 22909 482a783dfa058cd6fecac54aa4ba5181 ""
+  "Lopez_Adrian.toc" 1776608353 12952 97c9c961f9264949a4ab06ee0b7d6117 "pdflatex"
+  "c:/Users/alopezraven/Documents/Claude/Projects/Thesis/thesis_latex/Lopez_Adrian.tex" 1776608338 22909 482a783dfa058cd6fecac54aa4ba5181 ""
   "paper1.tex" 1776223771 10432 f523b820d2ab6595c0d75ca833490d85 ""
   "paper1/0_On_the_Bulk_Geometry_and_its_Symmetries/0_On_the_Bulk_Geometry_and_its_Symmetries.tex" 1775409576 4689 0aeae2e57bba05d2a68d66f58f2b1e0c ""
   "paper1/1_CAs_and_their_cohos/CAs_and_their_cohos.tex" 1776181933 9963 5c4151f1745250d87d80711a03d676e3 ""
@@ -329,7 +329,7 @@
   "paper1/2_A_Complex_for_an_Instanton/Figures/branes_figure_cropped.pdf" 1774992891 33842 193c72c64f055e075973abb2db3bbb57 ""
   "paper1/3_SO_Sp/SO_Sp.tex" 1774992891 18081 34b80e459d4a4132b526d4074ee16b8f ""
   "paper1/Appendix/in_detail_calculation.tex" 1776220933 16608 84550a6e3f77f8340fac1c5545e1e717 ""
-  "paper2.tex" 1776225930 262040 81e01040785b5dd470d4bd388891b6f5 ""
+  "paper2.tex" 1776608293 262040 81e01040785b5dd470d4bd388891b6f5 ""
   "paper2/Figures/Bracket_QL_plus.png" 1774992891 181075 ad3154837cb4ba44524db404f58a3e7b ""
   "paper2/Figures/Dualities.png" 1774992892 689242 0372834afafe756e94d11f868b1fc513 ""
   "paper2/Figures/Open_modifications.png" 1774992892 30231 08850858ac2d3c9b6a588aa802eba3c0 ""
@@ -339,10 +339,10 @@
   "paper2/appendix.tex" 1776220607 64804 8e309912a5eb806c3ad61647cfcf3b90 ""
   "paper2/notation.tex" 1776223443 1628 e5f8f3d3c03784aaac84e136a36c07a5 ""
   (generated)
-  "main.aux"
-  "main.lof"
-  "main.log"
-  "main.out"
-  "main.pdf"
-  "main.toc"
+  "Lopez_Adrian.aux"
+  "Lopez_Adrian.lof"
+  "Lopez_Adrian.log"
+  "Lopez_Adrian.out"
+  "Lopez_Adrian.pdf"
+  "Lopez_Adrian.toc"
   (rewritten before read)
